@@ -1,0 +1,2116 @@
+<html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الجملة الاسمية: المبتدأ والخبر وأحكامهما — دروس النحو</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cairo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#081828',
+              900: '#0F2942',
+              800: '#163A5C',
+              700: '#1E4D78',
+              100: '#E6EEF6',
+              50: '#F2F6FA'
+            },
+            teal: {
+              700: '#0F766E',
+              600: '#0D9488',
+              500: '#14B8A6',
+              100: '#CCFBF1',
+              50: '#F0FDFA'
+            },
+            gold: {
+              700: '#B45309',
+              600: '#D97706',
+              500: '#F59E0B',
+              100: '#FEF3C7',
+              50: '#FFFBEB'
+            },
+            cream: '#FAF8F4',
+            sand: '#F2EDE4'
+          },
+          fontFamily: {
+            sans: ['Cairo', 'system-ui', 'sans-serif'],
+            quran: ['Amiri', 'Traditional Arabic', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF8F4;
+      color: #0F2942;
+      font-family: 'Cairo', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    .font-quran {
+      font-family: 'Amiri', 'Traditional Arabic', serif;
+      line-height: 1.9;
+    }
+    .hero-pattern {
+      background-color: #0F2942;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(13, 148, 136, 0.25) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(217, 119, 6, 0.2) 0%, transparent 40%);
+    }
+    .geometric-overlay {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M30 0l8.5 14.5L55 15l-8 15 8 15-16.5.5L30 60l-8.5-14.5L5 45l8-15-8-15 16.5-.5L30 0zm0 12l-5.5 9.5H14l5.5 8.5L14 38.5h10.5L30 48l5.5-9.5H46l-5.5-8.5L46 21.5H35.5L30 12z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .tab-btn {
+      transition: all 0.22s ease;
+    }
+    .tab-btn.active {
+      background-color: #0F2942;
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(15, 41, 66, 0.18);
+    }
+    .view-section {
+      animation: fadeSlideUp 0.28s ease-out;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .connector-highlight {
+      background: linear-gradient(120deg, #FEF3C7 0%, #FDE68A 100%);
+      color: #92400E;
+      border: 1.5px solid #D97706;
+      border-radius: 0.5rem;
+      padding: 0 0.35rem;
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
+      animation: softPulse 1.8s infinite ease-in-out;
+    }
+    @keyframes softPulse {
+      0%, 100% { box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.18); }
+      50% { box-shadow: 0 0 0 5px rgba(217, 119, 6, 0.32); }
+    }
+    .word-chip {
+      transition: all 0.18s ease;
+    }
+    .word-chip:hover {
+      transform: translateY(-2px);
+      border-color: #0D9488;
+      background-color: #F0FDFA;
+    }
+    .word-chip.selected {
+      background-color: #0F2942;
+      color: #FFFFFF;
+      border-color: #0F2942;
+      box-shadow: 0 6px 16px rgba(15, 41, 66, 0.2);
+    }
+    .word-chip.parsed-done:not(.selected) {
+      border-color: #0D9488;
+      background-color: #F0FDFA;
+      color: #0F766E;
+    }
+    .custom-scroll::-webkit-scrollbar {
+      height: 6px;
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 999px;
+    }
+    .tree-line {
+      position: relative;
+    }
+    @media (min-width: 768px) {
+      .tree-connector-h::before {
+        content: '';
+        position: absolute;
+        top: -16px;
+        left: 25%;
+        right: 25%;
+        height: 2px;
+        background: #CBD5E1;
+      }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Cairo, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-0{left:0px}.left-1\/2{left:50%}.top-0{top:0px}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-8{margin-top:2rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[460px\]{max-height:460px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-16{width:4rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-x-full{--tw-translate-x:-100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-stone-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(245 245 244 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-r-4{border-right-width:4px}.border-t{border-top-width:1px}.border-navy-100{--tw-border-opacity:1;border-color:rgb(230 238 246 / var(--tw-border-opacity, 1))}.border-stone-100{--tw-border-opacity:1;border-color:rgb(245 245 244 / var(--tw-border-opacity, 1))}.border-stone-200{--tw-border-opacity:1;border-color:rgb(231 229 228 / var(--tw-border-opacity, 1))}.border-stone-200\/80{border-color:rgb(231 229 228 / 0.8)}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.bg-cream{--tw-bg-opacity:1;background-color:rgb(250 248 244 / var(--tw-bg-opacity, 1))}.bg-gold-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-gold-50\/70{background-color:rgb(255 251 235 / 0.7)}.bg-gold-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-navy-100{--tw-bg-opacity:1;background-color:rgb(230 238 246 / var(--tw-bg-opacity, 1))}.bg-navy-50{--tw-bg-opacity:1;background-color:rgb(242 246 250 / var(--tw-bg-opacity, 1))}.bg-navy-50\/60{background-color:rgb(242 246 250 / 0.6)}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(15 41 66 / var(--tw-bg-opacity, 1))}.bg-navy-950\/40{background-color:rgb(8 24 40 / 0.4)}.bg-navy-950\/50{background-color:rgb(8 24 40 / 0.5)}.bg-navy-950\/60{background-color:rgb(8 24 40 / 0.6)}.bg-sand\/60{background-color:rgb(242 237 228 / 0.6)}.bg-sand\/80{background-color:rgb(242 237 228 / 0.8)}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity, 1))}.bg-stone-50{--tw-bg-opacity:1;background-color:rgb(250 250 249 / var(--tw-bg-opacity, 1))}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/60{background-color:rgb(240 253 250 / 0.6)}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-gradient-to-l{background-image:linear-gradient(to left, var(--tw-gradient-stops))}.from-navy-900{--tw-gradient-from:#0F2942 var(--tw-gradient-from-position);--tw-gradient-to:rgb(15 41 66 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-navy-800{--tw-gradient-to:#163A5C var(--tw-gradient-to-position)}.to-teal-400{--tw-gradient-to:#2dd4bf var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-3{padding-bottom:0.75rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.text-center{text-align:center}.text-right{text-align:right}.font-quran{font-family:Amiri, Traditional Arabic, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-gold-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-gold-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-gold-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-gold-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-navy-700{--tw-text-opacity:1;color:rgb(30 77 120 / var(--tw-text-opacity, 1))}.text-navy-800{--tw-text-opacity:1;color:rgb(22 58 92 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(15 41 66 / var(--tw-text-opacity, 1))}.text-navy-950{--tw-text-opacity:1;color:rgb(8 24 40 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-stone-500{--tw-text-opacity:1;color:rgb(120 113 108 / var(--tw-text-opacity, 1))}.text-stone-600{--tw-text-opacity:1;color:rgb(87 83 78 / var(--tw-text-opacity, 1))}.text-teal-300{--tw-text-opacity:1;color:rgb(94 234 212 / var(--tw-text-opacity, 1))}.text-teal-400{--tw-text-opacity:1;color:rgb(45 212 191 / var(--tw-text-opacity, 1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-stone-700{--tw-text-opacity:1;color:rgb(68 64 60 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.hover\:bg-gold-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-gold-100\/80:hover{background-color:rgb(254 243 199 / 0.8)}.hover\:bg-gold-600:hover{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-100:hover{--tw-bg-opacity:1;background-color:rgb(230 238 246 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-50:hover{--tw-bg-opacity:1;background-color:rgb(242 246 250 / var(--tw-bg-opacity, 1))}.hover\:bg-stone-100:hover{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.hover\:bg-stone-200:hover{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100\/80:hover{background-color:rgb(204 251 241 / 0.8)}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.group:hover .group-hover\:text-gold-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:flex{display:flex}.sm\:hidden{display:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:p-12{padding:3rem}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style><meta name="description" content="المبتدأ وصوره الثلاث، أنواع الخبر، المبتدأ النكرة وتقديم الخبر، ومختبر إعرابي — مع اختبار من ١٤ سؤالاً."><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230f3b2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23c8a24a%27 font-family=%27serif%27%3Eن%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style id="nahw-chrome">
+  :root{--nahw-green:#0f3b2e;--nahw-green-2:#14523f;--nahw-gold:#c8a24a;--nahw-cream:#f7f1e6;--nahw-ink:#1e2a24;}
+  #nahw-chrome-bar,#nahw-chrome-foot,#nahw-chrome-bar *,#nahw-chrome-foot *{box-sizing:border-box;}
+  #nahw-chrome-bar{background:#fffdf8;border-bottom:1px solid #e6dcc8;font-family:Cairo,"Segoe UI",system-ui,sans-serif;direction:rtl;}
+  #nahw-chrome-bar .nb-in{max-width:1180px;margin:0 auto;padding:9px 16px;display:flex;align-items:center;gap:12px;}
+  #nahw-chrome-bar .nb-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--nahw-green);font-weight:800;font-size:15px;line-height:1;}
+  #nahw-chrome-bar .nb-mark{width:28px;height:28px;border-radius:9px;background:var(--nahw-green);color:var(--nahw-gold);display:flex;align-items:center;justify-content:center;font-family:Amiri,serif;font-size:16px;font-weight:700;}
+  #nahw-chrome-bar .nb-sub{color:#7b6f5c;font-size:12px;font-weight:600;margin-inline-start:2px;}
+  #nahw-chrome-bar .nb-spacer{flex:1;}
+  #nahw-chrome-bar .nb-link{text-decoration:none;color:var(--nahw-green);font-size:13px;font-weight:700;border:1px solid #d9cdb4;border-radius:999px;padding:6px 13px;white-space:nowrap;transition:.15s;}
+  #nahw-chrome-bar .nb-link:hover{background:var(--nahw-cream);border-color:var(--nahw-gold);}
+  #nahw-chrome-foot{background:var(--nahw-cream);border-top:1px solid #e6dcc8;font-family:Cairo,"Segoe UI",system-ui,sans-serif;direction:rtl;margin-top:36px;padding:26px 16px 30px;}
+  #nahw-chrome-foot .nf-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;}
+  #nahw-chrome-foot .nf-btn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:14px;font-weight:700;border-radius:12px;padding:11px 18px;border:1px solid #d9cdb4;background:#fffdf8;color:var(--nahw-green);transition:.15s;}
+  #nahw-chrome-foot .nf-btn:hover{border-color:var(--nahw-gold);transform:translateY(-1px);}
+  #nahw-chrome-foot .nf-main{background:var(--nahw-green);color:#f7f1e6;border-color:var(--nahw-green);}
+  #nahw-chrome-foot .nf-main:hover{background:var(--nahw-green-2);}
+  #nahw-chrome-foot .nf-off{opacity:.35;pointer-events:none;}
+  #nahw-chrome-foot .nf-credit{max-width:1180px;margin:16px auto 0;text-align:center;color:#8a7d68;font-size:12px;}
+  @media (max-width:520px){
+    #nahw-chrome-bar .nb-sub{display:none;}
+    #nahw-chrome-foot .nf-btn{font-size:13px;padding:10px 13px;}
+  }
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+<div id="nahw-chrome-bar"><div class="nb-in">
+  <a class="nb-brand" href="index.html"><span class="nb-mark">ن</span><span>دروس النحو</span></a>
+  <span class="nb-sub">م. عزة فكري · الفرقة الثانية</span>
+  <span class="nb-spacer"></span>
+  <a class="nb-link" href="index.html">كل الدروس</a>
+</div></div>
+
+
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-500 flex items-center justify-center shrink-0 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open-text" class="lucide lucide-book-open-text w-5 h-5"><path d="M12 7v14"></path><path d="M16 12h2"></path><path d="M16 8h2"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path><path d="M6 12h2"></path><path d="M6 8h2"></path></svg>
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-base sm:text-lg font-extrabold text-navy-900 truncate leading-tight">منصة النحو التفاعلية</h1>
+            <p class="text-xs text-stone-500 truncate">محاضرة أ. عزة فكري · الفرقة الثانية</p>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2 shrink-0">
+          <div class="hidden sm:flex items-center gap-2 bg-sand/80 px-3 py-1.5 rounded-full border border-stone-200">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="award" class="lucide lucide-award w-4 h-4 text-gold-600"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+            <span class="text-xs font-bold text-navy-900" id="header-progress-text">الإنجاز: 6%</span>
+            <div class="w-16 h-2 bg-stone-200 rounded-full overflow-hidden">
+              <div id="header-progress-bar" class="h-full bg-teal-600 rounded-full transition-all duration-500" style="width: 6%;"></div>
+            </div>
+          </div>
+
+          <button id="open-guide-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-gold-50 hover:bg-gold-100 text-gold-700 border border-gold-200 text-xs sm:text-sm font-bold transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-4 h-4"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+            <span class="hidden sm:inline">دليل القواعد</span>
+            <span class="sm:hidden">القواعد</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl border border-stone-200 text-navy-900 hover:bg-stone-100 transition" aria-label="القائمة">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-5 h-5"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Tabs -->
+      <nav class="hidden lg:flex items-center gap-1.5 pb-3 pt-1 overflow-x-auto custom-scroll" aria-label="التنقل الرئيسي">
+        <button data-tab="overview" type="button" class="tab-btn active inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold text-navy-900 hover:bg-navy-50 whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="compass" class="lucide lucide-compass w-4 h-4"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path><circle cx="12" cy="12" r="10"></circle></svg>
+          الرئيسية والخريطة
+        </button>
+        <button data-tab="mubtada" type="button" class="tab-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold text-navy-900 hover:bg-navy-50 whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" class="lucide lucide-layers w-4 h-4"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg>
+          المبتدأ وصوره
+        </button>
+        <button data-tab="khabar" type="button" class="tab-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold text-navy-900 hover:bg-navy-50 whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="git-branch" class="lucide lucide-git-branch w-4 h-4"><line x1="6" x2="6" y1="3" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg>
+          أنواع الخبر
+        </button>
+        <button data-tab="lab" type="button" class="tab-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold text-navy-900 hover:bg-navy-50 whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flask-conical" class="lucide lucide-flask-conical w-4 h-4"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"></path><path d="M8.5 2h7"></path><path d="M7 16h10"></path></svg>
+          المختبر الإعرابي
+        </button>
+        <button data-tab="indefinite" type="button" class="tab-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold text-navy-900 hover:bg-navy-50 whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="scale" class="lucide lucide-scale w-4 h-4"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg>
+          المبتدأ النكرة والتقديم
+        </button>
+        <button data-tab="quiz" type="button" class="tab-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold text-navy-900 hover:bg-navy-50 whitespace-nowrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trophy" class="lucide lucide-trophy w-4 h-4"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+          الاختبار التفاعلي
+        </button>
+      </nav>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" class="hidden lg:hidden pb-3 pt-1 grid grid-cols-2 sm:grid-cols-3 gap-2 border-t border-stone-100 mt-1">
+        <button data-tab="overview" type="button" class="tab-btn active inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-navy-900 bg-stone-50">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="compass" class="lucide lucide-compass w-4 h-4"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path><circle cx="12" cy="12" r="10"></circle></svg> الرئيسية
+        </button>
+        <button data-tab="mubtada" type="button" class="tab-btn inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-navy-900 bg-stone-50">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" class="lucide lucide-layers w-4 h-4"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg> المبتدأ
+        </button>
+        <button data-tab="khabar" type="button" class="tab-btn inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-navy-900 bg-stone-50">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="git-branch" class="lucide lucide-git-branch w-4 h-4"><line x1="6" x2="6" y1="3" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg> أنواع الخبر
+        </button>
+        <button data-tab="lab" type="button" class="tab-btn inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-navy-900 bg-stone-50">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flask-conical" class="lucide lucide-flask-conical w-4 h-4"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"></path><path d="M8.5 2h7"></path><path d="M7 16h10"></path></svg> المختبر الإعرابي
+        </button>
+        <button data-tab="indefinite" type="button" class="tab-btn inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-navy-900 bg-stone-50">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="scale" class="lucide lucide-scale w-4 h-4"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg> المبتدأ النكرة
+        </button>
+        <button data-tab="quiz" type="button" class="tab-btn inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-navy-900 bg-stone-50">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trophy" class="lucide lucide-trophy w-4 h-4"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg> الاختبار
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ==================== TAB 1: OVERVIEW ==================== -->
+    <section id="view-overview" class="view-section space-y-8">
+      <!-- Hero Banner -->
+      <div class="hero-pattern rounded-3xl overflow-hidden shadow-xl relative text-white">
+        <div class="geometric-overlay absolute inset-0 pointer-events-none"></div>
+        <div class="relative p-6 sm:p-10 lg:p-12 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-gold-100 text-xs font-bold">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar" class="lucide lucide-calendar w-3.5 h-3.5 text-gold-500"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>
+              الفرقة الثانية · محاضرة السبت ٣ ظهراً · م. عزة فكري
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+              الجملة الاسمية: <span class="text-teal-400">المبتدأ والخبر</span> وأحكامهما كاملةً
+            </h2>
+            <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl">
+              منصة تعليمية تفاعلية تغطّي كافة نقاط المحاضرة: من تعريف الجملة الاسمية وصور المبتدأ (الصريح، المؤول، المبني)، مروراً بأنواع الخبر (المفرد، الجملة، شبه الجملة)، وصولاً لحالات مجيء المبتدأ نكرة وتقديم الخبر، مع مختبر إعرابي كلمة بكلمة واختبار ذكي.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button type="button" data-go="lab" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-bold text-sm shadow-lg transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flask-conical" class="lucide lucide-flask-conical w-4 h-4"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"></path><path d="M8.5 2h7"></path><path d="M7 16h10"></path></svg>
+                ابدأ المختبر الإعرابي
+              </button>
+              <button type="button" data-go="quiz" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trophy" class="lucide lucide-trophy w-4 h-4 text-gold-400"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+                اختبر فهمك (14 سؤالاً)
+              </button>
+            </div>
+          </div>
+
+          <!-- Progress Card -->
+          <div class="lg:col-span-4">
+            <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-5 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-bold text-white">تقدّمك في المحاضرة</span>
+                <span id="hero-progress-pct" class="text-lg font-extrabold text-gold-400">6%</span>
+              </div>
+              <div class="w-full h-3 bg-navy-950/60 rounded-full overflow-hidden">
+                <div id="hero-progress-bar" class="h-full bg-gradient-to-l from-gold-400 to-teal-400 rounded-full transition-all duration-500" style="width: 6%;"></div>
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-center pt-1">
+                <div class="bg-navy-950/40 rounded-xl p-2.5">
+                  <div id="stat-tabs" class="text-lg font-extrabold text-white">1/6</div>
+                  <div class="text-[11px] text-slate-300">أقسام زرتها</div>
+                </div>
+                <div class="bg-navy-950/40 rounded-xl p-2.5">
+                  <div id="stat-parsed" class="text-lg font-extrabold text-teal-300">0/30</div>
+                  <div class="text-[11px] text-slate-300">جمل معربة</div>
+                </div>
+                <div class="bg-navy-950/40 rounded-xl p-2.5">
+                  <div id="stat-quiz" class="text-lg font-extrabold text-gold-300">—</div>
+                  <div class="text-[11px] text-slate-300">أعلى درجة</div>
+                </div>
+              </div>
+              <p class="text-[11px] text-slate-300 leading-relaxed flex items-start gap-1.5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lightbulb" class="lucide lucide-lightbulb w-3.5 h-3.5 text-gold-400 shrink-0 mt-0.5"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path><path d="M9 18h6"></path><path d="M10 22h4"></path></svg>
+                <span>تذكير المعلمة الذهبي: <strong>«الإعراب فرع المعنى»</strong> — فكّر في المعنى أولاً ثم أعرب.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review: The Sentence -->
+      <div class="grid lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" class="lucide lucide-quote w-5 h-5"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+            </span>
+            <div>
+              <h3 class="text-lg font-extrabold text-navy-900">مراجعة: ما هي الجملة؟</h3>
+              <p class="text-xs text-stone-500">مدخل المحاضرة</p>
+            </div>
+          </div>
+          <blockquote class="bg-sand/60 border-r-4 border-teal-600 p-4 rounded-xl text-navy-900 font-semibold text-sm leading-relaxed">
+            «هي الكلام الذي يتركب من كلمتين أو أكثر وله معنى مفيد مستقل» — أي تعطي فائدة فعلية يقوم عليها مقصود الكلام.
+          </blockquote>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            ولهذا تُسمى الجملة: <strong class="text-navy-900 bg-gold-50 px-2 py-0.5 rounded-lg border border-gold-200">«ميدان علم النحو»</strong>؛ لأن داخل الجملة تتكون العلاقات بين الكلمات ثم بين الجمل.
+          </p>
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <div class="rounded-xl border border-teal-200 bg-teal-50/60 p-3.5">
+              <div class="text-xs font-bold text-teal-700 mb-1">1. جملة اسمية</div>
+              <div class="font-quran text-xl text-navy-900 font-bold">الصبرُ ضياءٌ</div>
+              <div class="text-[11px] text-stone-600 mt-1">وأمثلة شفهية: الشمس ساطعة، البحر واسع، السماء عالية.</div>
+            </div>
+            <div class="rounded-xl border border-navy-200 bg-navy-50/60 p-3.5">
+              <div class="text-xs font-bold text-navy-800 mb-1">2. جملة فعلية</div>
+              <div class="font-quran text-xl text-navy-900 font-bold">أصلِّي التراويحَ</div>
+              <div class="text-[11px] text-stone-600 mt-1">ومثال شفهي: أذهبُ إلى الدارِ.</div>
+            </div>
+          </div>
+          <p class="text-xs text-stone-500">تنبيه: الجملة العربية نوعان اثنان لا ثالث لهما (اسمية وفعلية).</p>
+        </div>
+
+        <!-- Definition of Nominal Sentence -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-5">
+          <div class="flex items-center justify-between gap-3 flex-wrap">
+            <div class="flex items-center gap-2.5">
+              <span class="w-9 h-9 rounded-xl bg-navy-100 text-navy-900 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="network" class="lucide lucide-network w-5 h-5"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-extrabold text-navy-900">الخريطة الذهنية للجملة الاسمية</h3>
+                <p class="text-xs text-stone-500">اضغط على أي فرع للانتقال مباشرة إلى شرحه التفاعلي</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-cream border border-stone-200 rounded-2xl p-4 sm:p-5 space-y-4">
+            <!-- Root -->
+            <div class="flex justify-center">
+              <div class="px-5 py-2.5 rounded-xl bg-navy-900 text-white font-extrabold text-sm sm:text-base shadow">
+                الجملة الاسمية (تبدأ باسم صريح أو مؤول)
+              </div>
+            </div>
+            <!-- Branch 1: Mubtada & Khabar -->
+            <div class="grid sm:grid-cols-2 gap-4 relative">
+              <!-- Mubtada -->
+              <div class="bg-white rounded-2xl border-2 border-teal-200 p-4 space-y-3 shadow-sm">
+                <button type="button" data-go="mubtada" class="w-full flex items-center justify-between text-right group">
+                  <div>
+                    <span class="text-xs font-bold text-teal-600">الركن الأول</span>
+                    <h4 class="text-base font-extrabold text-navy-900 group-hover:text-teal-700 transition">المبتدأ (مخبر عنه)</h4>
+                  </div>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" class="lucide lucide-arrow-left w-4 h-4 text-teal-600"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                </button>
+                <div class="space-y-1.5 text-xs">
+                  <button type="button" data-go="mubtada" data-sub="explicit" class="w-full text-right px-3 py-2 rounded-lg bg-teal-50/70 hover:bg-teal-100/80 text-navy-900 font-bold flex items-center justify-between transition">
+                    <span>1. اسم صريح</span>
+                    <span class="font-quran text-sm text-teal-800">المؤمنونَ إخوةٌ</span>
+                  </button>
+                  <button type="button" data-go="mubtada" data-sub="muawwal" class="w-full text-right px-3 py-2 rounded-lg bg-teal-50/70 hover:bg-teal-100/80 text-navy-900 font-bold flex items-center justify-between transition">
+                    <span>2. مصدر مؤول</span>
+                    <span class="font-quran text-sm text-teal-800">وأن تصوموا خيرٌ</span>
+                  </button>
+                  <button type="button" data-go="mubtada" data-sub="mabni" class="w-full text-right px-3 py-2 rounded-lg bg-teal-50/70 hover:bg-teal-100/80 text-navy-900 font-bold flex items-center justify-between transition">
+                    <span>3. اسم مبني</span>
+                    <span class="font-quran text-sm text-teal-800">نحن / أولئك</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Khabar -->
+              <div class="bg-white rounded-2xl border-2 border-gold-200 p-4 space-y-3 shadow-sm">
+                <button type="button" data-go="khabar" class="w-full flex items-center justify-between text-right group">
+                  <div>
+                    <span class="text-xs font-bold text-gold-600">الركن الثاني</span>
+                    <h4 class="text-base font-extrabold text-navy-900 group-hover:text-gold-700 transition">الخبر (يتمّ به المعنى)</h4>
+                  </div>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" class="lucide lucide-arrow-left w-4 h-4 text-gold-600"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                </button>
+                <div class="space-y-1.5 text-xs">
+                  <button type="button" data-go="khabar" data-sub="mufrad" class="w-full text-right px-3 py-2 rounded-lg bg-gold-50/70 hover:bg-gold-100/80 text-navy-900 font-bold flex items-center justify-between transition">
+                    <span>1. مفرد (كلمة واحدة)</span>
+                    <span class="font-quran text-sm text-gold-800">الرجالُ قوّامونَ</span>
+                  </button>
+                  <button type="button" data-go="khabar" data-sub="jumla-ismiyya" class="w-full text-right px-3 py-2 rounded-lg bg-gold-50/70 hover:bg-gold-100/80 text-navy-900 font-bold flex items-center justify-between transition">
+                    <span>2. جملة (اسمية / فعلية)</span>
+                    <span class="font-quran text-sm text-gold-800">تلاوتُهُ صحيحةٌ</span>
+                  </button>
+                  <button type="button" data-go="khabar" data-sub="shibh-jumla" class="w-full text-right px-3 py-2 rounded-lg bg-gold-50/70 hover:bg-gold-100/80 text-navy-900 font-bold flex items-center justify-between transition">
+                    <span>3. شبه جملة (جار/ظرف)</span>
+                    <span class="font-quran text-sm text-gold-800">فوقَ العدلِ</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Extra rule node -->
+            <button type="button" data-go="indefinite" class="w-full px-4 py-3 rounded-xl bg-navy-50 hover:bg-navy-100 border border-navy-200 text-navy-900 font-bold text-xs sm:text-sm flex items-center justify-between gap-2 transition">
+              <span class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="alert-circle" class="lucide lucide-alert-circle w-4 h-4 text-gold-600"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg>
+                تنبيه مهم: حالات مجيء المبتدأ نكرة وتأخيره (4 حالات)
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" class="lucide lucide-arrow-left w-4 h-4 text-navy-700 shrink-0"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formal Definition Card -->
+      <div class="bg-gradient-to-l from-navy-900 to-navy-800 text-white rounded-2xl p-6 shadow-md">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <span class="text-xs font-bold text-teal-300">تعريف الجملة الاسمية كما ورد في المحاضرة</span>
+            <p class="text-sm sm:text-base leading-relaxed text-slate-100">
+              «هي الجملة التي تبدأ باسم صريح أو مؤول، وهو ما يسمى <strong class="text-gold-300">(المبتدأ)</strong>، يستند عليه معنى يراد به الإخبار، وهذا المعنى الذي يتمم به فائدة الجملة هو ما يسمى <strong class="text-teal-300">(الخبر)</strong>.»
+            </p>
+          </div>
+          <div class="shrink-0">
+            <button type="button" data-go="mubtada" class="px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-navy-950 font-extrabold text-sm transition shadow">
+              ابدأ الدرس: المبتدأ
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: MUBTADA ==================== -->
+    <section id="view-mubtada" class="view-section hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">أولاً · الركن الأول</span>
+            <h2 class="text-2xl font-extrabold text-navy-900 mt-2">المبتدأ وصوره الثلاث</h2>
+            <p class="text-sm text-stone-600 mt-1">
+              اسم مرفوع مخبر عنه يقع في أول الكلام (وقد يكون مبنياً في محل رفع، أو مصدراً مؤولاً في محل رفع).
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2" id="mubtada-subtabs">
+            <button type="button" data-mub="explicit" class="mub-btn px-4 py-2 rounded-xl text-sm font-bold bg-navy-900 text-white transition">1. اسم صريح</button>
+            <button type="button" data-mub="muawwal" class="mub-btn px-4 py-2 rounded-xl text-sm font-bold bg-stone-100 text-navy-900 hover:bg-stone-200 transition">2. مصدر مؤول</button>
+            <button type="button" data-mub="mabni" class="mub-btn px-4 py-2 rounded-xl text-sm font-bold bg-stone-100 text-navy-900 hover:bg-stone-200 transition">3. اسم مبني</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mubtada Content Container -->
+      <div id="mubtada-content" class="space-y-4"></div>
+    </section>
+
+    <!-- ==================== TAB 3: KHABAR ==================== -->
+    <section id="view-khabar" class="view-section hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold text-gold-700 bg-gold-50 px-2.5 py-1 rounded-full">ثانياً · الركن الثاني</span>
+            <h2 class="text-2xl font-extrabold text-navy-900 mt-2">أنواع الخبر الثلاثة</h2>
+            <p class="text-sm text-stone-600 mt-1">
+              هو الركن الذي يتمّ به معنى الجملة الاسمية، ويكون مرفوعاً (إذا كان مفرداً) أو في محل رفع (إذا كان جملة أو شبه جملة).
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2" id="khabar-subtabs">
+            <button type="button" data-kh="mufrad" class="kh-btn px-3.5 py-2 rounded-xl text-sm font-bold bg-navy-900 text-white transition">1. الخبر المفرد</button>
+            <button type="button" data-kh="jumla-ismiyya" class="kh-btn px-3.5 py-2 rounded-xl text-sm font-bold bg-stone-100 text-navy-900 hover:bg-stone-200 transition">2أ. جملة اسمية</button>
+            <button type="button" data-kh="jumla-filiyya" class="kh-btn px-3.5 py-2 rounded-xl text-sm font-bold bg-stone-100 text-navy-900 hover:bg-stone-200 transition">2ب. جملة فعلية</button>
+            <button type="button" data-kh="shibh-jumla" class="kh-btn px-3.5 py-2 rounded-xl text-sm font-bold bg-stone-100 text-navy-900 hover:bg-stone-200 transition">3. شبه جملة</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Khabar Rule Banner + Cards -->
+      <div id="khabar-content" class="space-y-4"></div>
+    </section>
+
+    <!-- ==================== TAB 4: PARSING LAB ==================== -->
+    <section id="view-lab" class="view-section hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">تطبيق عملي شامل · 30 جملة</span>
+            <h2 class="text-2xl font-extrabold text-navy-900 mt-2">المختبر الإعرابي التفاعلي</h2>
+            <p class="text-sm text-stone-600 mt-1">اضغط على أي كلمة في الجملة لعرض إعرابها الكامل، علامتها، سببها، وتنبيهات المعلمة.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="lab-filters">
+            <button type="button" data-filter="all" class="lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white">الكل (30)</button>
+            <button type="button" data-filter="mufrad" class="lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-stone-100 text-navy-900 hover:bg-stone-200">خبر مفرد</button>
+            <button type="button" data-filter="muawwal" class="lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-stone-100 text-navy-900 hover:bg-stone-200">مصدر مؤول</button>
+            <button type="button" data-filter="jumla" class="lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-stone-100 text-navy-900 hover:bg-stone-200">خبر جملة</button>
+            <button type="button" data-filter="shibh" class="lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-stone-100 text-navy-900 hover:bg-stone-200">شبه جملة</button>
+            <button type="button" data-filter="indefinite" class="lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-stone-100 text-navy-900 hover:bg-stone-200">مبتدأ نكرة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <!-- Sentence Selector List -->
+        <div class="lg:col-span-4 bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="px-4 py-3 bg-navy-50 border-b border-stone-200 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-navy-900">قائمة جمل المحاضرة</span>
+            <span id="lab-count-badge" class="text-xs font-bold text-teal-700 bg-teal-100 px-2 py-0.5 rounded-full">0/30</span>
+          </div>
+          <div id="lab-list" class="max-h-[460px] overflow-y-auto custom-scroll divide-y divide-stone-100"></div>
+        </div>
+
+        <!-- Interactive Analyzer Stage -->
+        <div class="lg:col-span-8 space-y-4">
+          <div id="lab-stage" class="bg-white rounded-2xl border border-stone-200 shadow-sm p-5 sm:p-7 space-y-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: INDEFINITE SUBJECT ==================== -->
+    <section id="view-indefinite" class="view-section hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+        <span class="text-xs font-bold text-gold-700 bg-gold-50 px-2.5 py-1 rounded-full">تنبيه مهم في نهاية المحاضرة</span>
+        <h2 class="text-2xl font-extrabold text-navy-900 mt-2">حالات مجيء المبتدأ نكرة وتأخيره</h2>
+        <p class="text-sm text-stone-600 mt-1">مقارنة بين الأصل في ترتيب الجملة الاسمية والمواضع الأربع التي يجوز فيها الابتداء بالنكرة.</p>
+      </div>
+
+      <!-- Default Rule -->
+      <div class="bg-navy-900 text-white rounded-2xl p-5 sm:p-6 shadow-md grid sm:grid-cols-2 gap-4 items-center">
+        <div class="space-y-2">
+          <div class="text-xs font-bold text-teal-300">الأصل في الجملة الاسمية</div>
+          <h3 class="text-lg font-extrabold">ترتيب وتعريف الركنين</h3>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            في الأصل يكون <strong class="text-gold-300">المبتدأ متقدماً ومعرفة</strong>، ويكون <strong class="text-teal-300">الخبر متأخراً ونكرة</strong>.
+          </p>
+        </div>
+        <div class="flex items-center justify-center gap-3 text-center">
+          <div class="flex-1 bg-white/10 border border-white/15 rounded-xl p-3">
+            <div class="text-[11px] text-gold-300 font-bold">1. المبتدأ</div>
+            <div class="text-sm font-extrabold mt-0.5">متقدم + معرفة</div>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" class="lucide lucide-arrow-left w-5 h-5 text-teal-400 shrink-0"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+          <div class="flex-1 bg-white/10 border border-white/15 rounded-xl p-3">
+            <div class="text-[11px] text-teal-300 font-bold">2. الخبر</div>
+            <div class="text-sm font-extrabold mt-0.5">متأخر + نكرة</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Cases Grid -->
+      <div class="grid md:grid-cols-2 gap-5" id="indefinite-cards"></div>
+
+      <!-- Interactive Comparison: Fronted vs Unfronted -->
+      <div class="bg-white rounded-2xl border-2 border-teal-200 p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold text-teal-700">مقارنة المعلمة الحاسمة</span>
+            <h3 class="text-lg font-extrabold text-navy-900">متى يتقدّم الخبر شبه الجملة ومتى يتأخّر؟</h3>
+          </div>
+          <div class="inline-flex rounded-xl bg-stone-100 p-1 gap-1" id="compare-toggle">
+            <button type="button" data-cmp="ghishawa" class="cmp-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white">المبتدأ نكرة</button>
+            <button type="button" data-cmp="rakb" class="cmp-btn px-3 py-1.5 rounded-lg text-xs font-bold text-navy-900">المبتدأ معرفة</button>
+          </div>
+        </div>
+        <div id="compare-display" class="bg-cream rounded-xl p-5 border border-stone-200"></div>
+        <div class="flex items-start gap-2 bg-gold-50 border border-gold-200 rounded-xl p-3.5 text-xs text-gold-900 leading-relaxed">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="info" class="lucide lucide-info w-4 h-4 text-gold-600 shrink-0 mt-0.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+          <span>
+            <strong>توضيح مهم من نقاش المحاضرة (الدقيقة 54:30):</strong> إذا كان الخبر شبه جملة والمبتدأ نكرة، فإن <strong>المبتدأ هو الذي يتأخر ويكون نكرة</strong> بينما يتقدم الخبر شبه الجملة (مثل: «وعلى أبصارهم غشاوة»)، عكس حالة الترتيب الأصلي.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: QUIZ ==================== -->
+    <section id="view-quiz" class="view-section hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold text-gold-700 bg-gold-50 px-2.5 py-1 rounded-full">مراجعة شاملة لأفخاخ المحاضرة</span>
+          <h2 class="text-2xl font-extrabold text-navy-900 mt-2">الاختبار التفاعلي (14 سؤالاً)</h2>
+          <p class="text-sm text-stone-600 mt-1">أسئلة مستخلصة مباشرةً من أمثلة المحاضرة وتصحيحات المعلمة للطالبات.</p>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="text-center bg-navy-50 border border-navy-100 px-4 py-2 rounded-xl">
+            <div class="text-[11px] text-stone-500 font-bold">النتيجة</div>
+            <div id="quiz-live-score" class="text-lg font-extrabold text-navy-900">0 / 14</div>
+          </div>
+          <div class="text-center bg-gold-50 border border-gold-200 px-4 py-2 rounded-xl">
+            <div class="text-[11px] text-gold-700 font-bold">السلسلة</div>
+            <div id="quiz-streak" class="text-lg font-extrabold text-gold-700">0 🔥</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="quiz-stage" class="bg-white rounded-2xl border border-stone-200 shadow-sm p-6 sm:p-8"></div>
+    </section>
+
+  </main>
+
+  <!-- Slide-over Quick Reference Drawer -->
+  <div id="guide-backdrop" class="fixed inset-0 z-50 bg-navy-950/50 backdrop-blur-sm hidden opacity-0 transition-opacity duration-200">
+    <div id="guide-panel" class="absolute top-0 left-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col transform -translate-x-full transition-transform duration-300">
+      <div class="p-5 bg-navy-900 text-white flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-5 h-5 text-gold-400"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+          <div>
+            <h3 class="font-extrabold text-base">دليل القواعد السريعة</h3>
+            <p class="text-[11px] text-slate-300">ملاحظات أ. عزة فكري المساعدة في الإعراب</p>
+          </div>
+        </div>
+        <button id="close-guide-btn" type="button" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="إغلاق">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto custom-scroll space-y-4 text-sm flex-1" id="guide-content">
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">الإعراب فرع المعنى</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">القاعدة الذهبية في النحو: فكّري في المعنى أولاً ثم أعربي الكلمة.</p>
+        </div>
+      
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">خطوات الإعراب الثلاث</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">1) تحديد مكان الكلمة في الجملة. 2) تحديد نوع الكلمة (مفرد/مثنى/جمع/مبني/ممنوع من الصرف). 3) استدعاء علامة الإعراب المناسبة.</p>
+        </div>
+      
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">التنوين والإضافة</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">الكلمة النكرة الخالية من «ال» والإضافة تنوّن ما لم تكن ممنوعة من الصرف. ويُحذف التنوين عند الإضافة (مثل: ثوابُ اللهِ، رسولُ اللهِ).</p>
+        </div>
+      
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">الضمير المتصل بالاسم</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">أي ضمير يتصل باسم (تلاوتُه، بعضُهم، جزاؤُهم، كتابُها) يُعرب دائماً: ضمير متصل مبني في محل جر مضاف إليه.</p>
+        </div>
+      
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">أنْ مقابل أنَّ</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">«أنْ» الساكنة حرف ناصب للمضارع تكوّن معه مصدراً مؤولاً (وأن تصوموا = صيامكم)، وتختلف عن «أنَّ» المشددة الناسخة.</p>
+        </div>
+      
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">ثوابت إعرابية من المحاضرة</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">• «أولو»: ملحق بجمع المذكر السالم (يرفع بالواو).
+• «ذو»: من الأسماء الخمسة (يرفع بالواو وما بعدها مضاف إليه).
+• «أولى»: اسم مقصور (يرفع بضمة مقدرة).
+• «الممنوع من الصرف»: أوصت المعلمة بمراجعة ملفه لأنه يدخل في كل الدروس.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-navy-900 text-white px-4 py-2.5 rounded-xl shadow-xl text-xs font-bold flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" class="lucide lucide-check-circle-2 w-4 h-4 text-teal-400"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+    <span id="toast-text">تم الحفظ</span>
+  </div>
+
+  <footer class="bg-white border-t border-stone-200 py-5 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-500">
+      <span>منصة النحو التفاعلية — مبنية بالكامل على محاضرة <strong>م. عزة فكري</strong> (الفرقة الثانية)</span>
+      <span class="font-quran text-sm text-navy-800">«الإعرابُ فرعُ المعنى»</span>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== DATA ====================
+
+    const MUBTADA_DATA = {
+      explicit: {
+        title: '1. الاسم الصريح',
+        desc: 'اسم ظاهر معرب يقع في أول الكلام مرفوعاً بالضمة (المفرد وجمع التكسير وجمع المؤنث السالم) أو بالواو (جمع المذكر السالم أو الأسماء الخمسة أو الملحق بجمع المذكر السالم).',
+        items: [
+          {
+            text: 'المؤمنونَ إخوةٌ',
+            highlight: 'المؤمنونَ',
+            badge: 'مرفوع بالواو (جمع مذكر سالم)',
+            note: 'إذا حُذفت الواو والنون يعود المفرد «مؤمن». و«إخوةٌ» جمع تكسير مرفوع بالضمة (غير ممنوع من الصرف).',
+            labId: 'muminun'
+          },
+          {
+            text: 'اللهُ نورُ السماواتِ والأرضِ',
+            highlight: 'اللهُ',
+            badge: 'مرفوع بالضمة الظاهرة',
+            note: 'اسم الجلالة مبتدأ مرفوع وعلامة رفعه الضمة، و«نورُ» خبر مرفوع بالضمة.',
+            labId: 'allah_nur'
+          },
+          {
+            text: 'ثوابُ اللهِ خيرٌ',
+            highlight: 'ثوابُ',
+            badge: 'حُذف التنوين للإضافة',
+            note: '«ثوابُ» مبتدأ مرفوع بالضمة، وحُذف منه التنوين بسبب إضافته إلى لفظ الجلالة «اللهِ».',
+            labId: 'thawab'
+          },
+          {
+            text: 'ليلةُ القدرِ خيرٌ من ألفِ شهرٍ',
+            highlight: 'ليلةُ',
+            badge: 'مرفوع بالضمة (مضاف)',
+            note: '«ليلةُ» مبتدأ مرفوع بالضمة، و«القدرِ» مضاف إليه، و«خيرٌ» خبر مرفوع بالضمة.',
+            labId: 'laylat'
+          },
+          {
+            text: 'كلُّ نفسٍ ذائقةُ الموتِ',
+            highlight: 'كلُّ',
+            badge: 'تنبيه مهم للمعلمة!',
+            warning: true,
+            note: 'كلمة «كلُّ» وحدها هي المبتدأ مرفوع بالضمة (لأنها من الكلمات التي تستلزم الإضافة)، و«نفسٍ» مضاف إليه مجرور بالكسرة. وليست «كل نفس» كلها مبتدأ.',
+            labId: 'kullu'
+          }
+        ]
+      },
+      muawwal: {
+        title: '2. المصدر المؤول (أنْ + الفعل المضارع)',
+        desc: 'حرف ناصب للمضارع (أنْ) + فعل مضارع، يمكن استبدالهما بكلمة واحدة هي «المصدر الصريح». ويكون المصدر المؤول في محل رفع مبتدأ.',
+        items: [
+          {
+            muawwal: 'وَأَن تَصُومُوا',
+            rest: 'خَيْرٌ لَّكُمْ',
+            sarih: 'وَصَوْمُكُمْ / وَصِيَامُكُمْ',
+            parsing: 'أنْ: حرف ناصب للمضارع. تصوموا: فعل مضارع منصوب وعلامة نصبه حذف النون لأنه من الأفعال الخمسة (أصله: تصومون)، وواو الجماعة فاعل. والمصدر المؤول (أن تصوموا) في محل رفع مبتدأ.',
+            tip: '«أنْ» الساكنة تنصب المضارع، وتختلف عن «أنَّ» المشدّدة الناسخة.',
+            labId: 'tasumu'
+          },
+          {
+            muawwal: 'وَأَن تَصَدَّقُوا',
+            rest: 'خَيْرٌ لَّكُمْ',
+            sarih: 'وَتَصَدُّقُكُمْ',
+            parsing: 'أنْ: حرف نصب. تصدّقوا: مضارع منصوب بحذف النون لأنه من الأفعال الخمسة. والمصدر المؤول (أن تصدقوا) في محل رفع مبتدأ. خيرٌ: خبر مرفوع بالضمة. لكم: جار ومجرور.',
+            tip: 'تصحيح المعلمة لخطأ شائع: «خيرٌ» تُعرب خبراً مرفوعاً وليس فاعلاً! والأدق في التأويل «تصدّقكم» لأن مصدر تصدّق هو تصدُّقاً.',
+            labId: 'tasaddaqu'
+          },
+          {
+            muawwal: 'وَأَن يَسْتَعْفِفْنَ',
+            rest: 'خَيْرٌ لَّهُنَّ',
+            sarih: 'اسْتِعْفَافُهُنَّ',
+            parsing: 'أنْ: حرف نصب. يستعففنَ: أصله «يستعفَّ» (مضعّف الفاء)، فُكّ تضعيفه لاتصاله بنون النسوة، فعل مضارع مبني على السكون لاتصاله بنون النسوة في محل نصب بـ«أن». والمصدر المؤول في محل رفع مبتدأ.',
+            tip: 'انتبهي لـ «يستعففنَ»: مبني على السكون في محل نصب (وليس منصوباً بالفتحة أو حذف النون)!',
+            labId: 'yastafifna'
+          }
+        ]
+      },
+      mabni: {
+        title: '3. الاسم المبني في محل رفع مبتدأ',
+        desc: 'الأسماء المبنية (مثل الضمائر المنفصلة وأسماء الإشارة) لا يتغير شكل آخرها، فتُعرب: «مبني في محل رفع مبتدأ».',
+        items: [
+          {
+            kind: 'ضمير منفصل',
+            text: 'نحنُ أولو قوةٍ وأولو بأسٍ شديدٍ',
+            word: 'نحنُ',
+            parsing: 'ضمير منفصل مبني على الضم في محل رفع مبتدأ.',
+            extra: 'الخبر هنا هو «أولو» (خبر مفرد مرفوع بالواو لأنه ملحق بجمع المذكر السالم).',
+            labId: 'nahnu'
+          },
+          {
+            kind: 'اسم إشارة',
+            text: 'أولئك بعضُهم أولياءُ بعضٍ',
+            word: 'أولئك',
+            parsing: 'اسم إشارة مبني على الكسر في محل رفع مبتدأ أول.',
+            extra: 'تفصيل الورقة: «أولاءِ» اسم إشارة مبني على الكسر في محل رفع مبتدأ، والكاف ضمير متصل مبني على الفتح في محل جر مضاف إليه (واكتفاء الطالب بـ «أولئك: اسم إشارة مبني في محل رفع مبتدأ» يكفي).',
+            labId: 'ulaika_bad'
+          },
+          {
+            kind: 'اسم إشارة',
+            text: 'أولئك جزاؤُهم مغفرةٌ من ربهم',
+            word: 'أولئك',
+            parsing: 'اسم إشارة مبني في محل رفع مبتدأ أول.',
+            extra: 'الجملة الاسمية «جزاؤُهم مغفرةٌ» في محل رفع خبر المبتدأ الأول.',
+            labId: 'ulaika_jaza'
+          }
+        ]
+      }
+    };
+
+    const KHABAR_DATA = {
+      'mufrad': {
+        title: 'الخبر المفرد',
+        rule: '«ما ليس جملة ولا شبه جملة، وسواء أكان مفرداً أم مثنى أم جمعاً. فلما جاء كلمة واحدة فهو خبر مفرد ويكون مرفوعاً.»',
+        hasConnector: false,
+        items: [
+          { text: 'كلُّ نفسٍ ذائقةُ الموتِ', mubtada: 'كلُّ', khabar: 'ذائقةُ', sign: 'الضمة الظاهرة', note: 'قد يُظن أن المبتدأ مكتمل عند «كل نفس»، لكن المعنى لا يتم إلا عند «ذائقة الموت».', labId: 'kullu' },
+          { text: 'فالصالحاتُ قانتاتٌ', mubtada: 'الصالحاتُ', khabar: 'قانتاتٌ', sign: 'الضمة (جمع مؤنث سالم)', note: 'منوّن لأنه نكرة غير مضافة وغير ممنوع من الصرف.', labId: 'salihat' },
+          { text: 'الرجالُ قوّامونَ على النساءِ', mubtada: 'الرجالُ', khabar: 'قوّامونَ', sign: 'الواو (جمع مذكر سالم)', note: 'خبر مفرد رغم أنه جمع مذكر سالم لأنه ليس جملة ولا شبه جملة.', labId: 'rijal' },
+          { text: 'المؤمنونَ إخوةٌ', mubtada: 'المؤمنونَ', khabar: 'إخوةٌ', sign: 'الضمة (جمع تكسير)', note: 'خبر مفرد (جمع تكسير).', labId: 'muminun' },
+          { text: 'اللهُ نورُ السماواتِ والأرضِ', mubtada: 'اللهُ', khabar: 'نورُ', sign: 'الضمة الظاهرة', note: 'السماواتِ مضاف إليه مجرور بالكسرة.', labId: 'allah_nur' },
+          { text: 'محمدٌ رسولُ اللهِ', mubtada: 'محمدٌ', khabar: 'رسولُ', sign: 'الضمة الظاهرة', note: 'حُذف التنوين من «رسولُ» بسبب الإضافة إلى «اللهِ».', labId: 'muhammad' },
+          { text: 'نحن أولو قوةٍ وأولو بأسٍ شديدٍ', mubtada: 'نحن', khabar: 'أولو', sign: 'الواو (ملحق بجمع المذكر السالم)', note: 'تصحيح المعلمة: «أولو» خبر مفرد مضاف و«قوةٍ» مضاف إليه (وليست جملة اسمية!).', labId: 'nahnu' },
+          { text: 'واللهُ ذو فضلٍ على العالمين', mubtada: 'اللهُ', khabar: 'ذو', sign: 'الواو (من الأسماء الخمسة)', note: 'كل ما بعد «ذو» يعرب مضافاً إليه (مثل: أبوك ذو علمٍ / ذو جاهٍ / ذو سلطانٍ).', labId: 'dhu_fadl' },
+          { text: 'ليلةُ القدرِ خيرٌ من ألفِ شهرٍ', mubtada: 'ليلةُ', khabar: 'خيرٌ', sign: 'الضمة الظاهرة', note: 'القدرِ مضاف إليه.', labId: 'laylat' },
+          { text: 'ثوابُ اللهِ خيرٌ', mubtada: 'ثوابُ', khabar: 'خيرٌ', sign: 'الضمة الظاهرة', note: 'حُذف التنوين من «ثوابُ» للإضافة.', labId: 'thawab' }
+        ]
+      },
+      'jumla-ismiyya': {
+        title: 'الخبر الجملة الاسمية',
+        rule: 'ملحوظة ذهبية: «لا بد في الخبر الجملة الاسمية من وجود ضمير متصل يعود على المبتدأ الأول، وهذا الضمير يعرب دائماً مضافاً إليه لأنه متصل باسم.» (أمثلة: أنفسُهم، بعضُهم، تلاوتُه، قراءتُه، جزاؤُهم، كتابُها، تلاوتُها)',
+        hasConnector: true,
+        items: [
+          {
+            parts: ['القارئُ ', 'تلاوتُ', 'هُ', ' صحيحةٌ'],
+            connectorIndex: 2,
+            khabarText: 'تلاوتُهُ صحيحةٌ',
+            connectorInfo: 'الهاء في «تلاوتُهُ» ضمير متصل يعود على «القارئُ» ويعرب مضافاً إليه.',
+            note: 'ومؤنثها: «القارئةُ تلاوتُها صحيحةٌ» والرابط هو «ها».',
+            labId: 'qari'
+          },
+          {
+            parts: ['أولئك ', 'بعضُ', 'هم', ' أولياءُ بعضٍ'],
+            connectorIndex: 2,
+            khabarText: 'بعضُهم أولياءُ',
+            connectorInfo: '«هم» في «بعضُهم» ضمير متصل مبني على السكون في محل جر مضاف إليه يعود على «أولئك».',
+            note: 'أولئك اسم إشارة مبني في محل رفع مبتدأ أول.',
+            labId: 'ulaika_bad'
+          },
+          {
+            parts: ['وأولو الأرحامِ ', 'بعضُ', 'هم', ' أولى ببعضٍ'],
+            connectorIndex: 2,
+            khabarText: 'بعضُهم أولى',
+            connectorInfo: '«هم» في «بعضُهم» ضمير متصل مبني في محل جر مضاف إليه يعود على «أولو».',
+            note: 'انتبهي: «أولى» خبر المبتدأ الثاني مرفوع بضمة مقدرة لأنه اسم مقصور (معتل الآخر بالألف).',
+            labId: 'ulu_arham'
+          },
+          {
+            parts: ['أولئك ', 'جزاؤُ', 'هم', ' مغفرةٌ من ربهم'],
+            connectorIndex: 2,
+            khabarText: 'جزاؤُهم مغفرةٌ',
+            connectorInfo: '«هم» في «جزاؤُهم» ضمير متصل مبني في محل جر مضاف إليه يعود على «أولئك».',
+            note: 'مغفرةٌ خبر للمبتدأ الثاني مرفوع بالضمة الظاهرة.',
+            labId: 'ulaika_jaza'
+          }
+        ]
+      },
+      'jumla-filiyya': {
+        title: 'الخبر الجملة الفعلية',
+        rule: 'يأتي الخبر فعلاً وفاعلاً (وقد يتعدى لمفعول به)، ولا بد من رابط (ضمير ظاهر أو مستتر) يعود على المبتدأ، وتكون الجملة الفعلية في محل رفع خبر.',
+        hasConnector: true,
+        items: [
+          {
+            parts: ['اللهُ يبدأُ ', '(هو)', ' الخلقَ'],
+            connectorIndex: 1,
+            khabarText: 'يبدأُ الخلقَ',
+            connectorInfo: 'الرابط ضمير مستتر تقديره «هو» يعود على اسم الجلالة «اللهُ».',
+            note: 'يبدأُ: مضارع مرفوع بالضمة. الخلقَ: مفعول به منصوب بالفتحة.',
+            labId: 'yabda'
+          },
+          {
+            parts: ['اللهُ يبسطُ ', '(هو)', ' الرزقَ'],
+            connectorIndex: 1,
+            khabarText: 'يبسطُ الرزقَ',
+            connectorInfo: 'الرابط ضمير مستتر تقديره «هو» يعود على اسم الجلالة «اللهُ».',
+            note: 'يبسطُ: مضارع مرفوع بالضمة. الرزقَ: مفعول به منصوب بالفتحة.',
+            labId: 'yabsut'
+          }
+        ]
+      },
+      'shibh-jumla': {
+        title: 'الخبر شبه الجملة (جار ومجرور / ظرف)',
+        rule: 'إما جار ومجرور أو ظرف (زمان أو مكان، وما بعد الظرف يعرب مضافاً إليه)، ويكون شبه الجملة في محل رفع خبر.',
+        hasConnector: false,
+        items: [
+          { text: 'العصفورُ على الشجرةِ', mubtada: 'العصفورُ', khabar: 'على الشجرةِ', sign: 'جار ومجرور (في محل رفع)', note: 'على: حرف جر. الشجرةِ: اسم مجرور.', labId: 'usfur' },
+          { text: 'الحمدُ للهِ', mubtada: 'الحمدُ', khabar: 'للهِ', sign: 'جار ومجرور (في محل رفع)', note: 'اللام حرف جر، الله اسم الجلالة مجرور بالكسرة.', labId: 'hamd' },
+          { text: 'الكتابُ فوقَ المكتبِ', mubtada: 'الكتابُ', khabar: 'فوقَ المكتبِ', sign: 'ظرف مكان (في محل رفع)', note: 'فوقَ: ظرف مكان منصوب بالفتحة. المكتبِ: مضاف إليه.', labId: 'kitab' },
+          { text: 'الرحمةُ فوقَ العدلِ', mubtada: 'الرحمةُ', khabar: 'فوقَ العدلِ', sign: 'ظرف مكان (في محل رفع)', note: 'فوقَ: ظرف مكان منصوب بالفتحة. العدلِ: مضاف إليه.', labId: 'rahma' },
+          { text: 'والركبُ أسفلَ منكم', mubtada: 'الركبُ', khabar: 'أسفلَ', sign: 'ظرف مكان (في محل رفع)', note: 'جاء المبتدأ «الركبُ» في أول الجملة لأنه معرفة.', labId: 'rakb' }
+        ]
+      }
+    };
+
+    const LAB_SENTENCES = [
+      {
+        id: 'muminun', category: 'mufrad', label: 'خبر مفرد · جمع مذكر سالم',
+        text: 'المؤمنونَ إخوةٌ',
+        words: [
+          { w: 'المؤمنونَ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الواو', reason: 'لأنه جمع مذكر سالم (إذا حُذفت الواو والنون يعود المفرد: مؤمن).' },
+          { w: 'إخوةٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة الظاهرة', reason: 'لأنه جمع تكسير غير ممنوع من الصرف، ومنوّن لأنه نكرة غير مضافة.' }
+        ]
+      },
+      {
+        id: 'allah_nur', category: 'mufrad', label: 'خبر مفرد · مضاف',
+        text: 'اللهُ نورُ السماواتِ والأرضِ',
+        words: [
+          { w: 'اللهُ', role: 'مبتدأ', state: 'اسم الجلالة مرفوع بالضمة', reason: 'وقع في أول الجملة الاسمية.' },
+          { w: 'نورُ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'حُذف التنوين للإضافة.' },
+          { w: 'السماواتِ', role: 'مضاف إليه', state: 'مجرور وعلامة جره الكسرة', reason: 'مضاف إليه يخصص «نورُ».' },
+          { w: 'والأرضِ', role: 'معطوف مجرور', state: 'مجرور بالكسرة', reason: 'معطوف على «السماواتِ» بالواو.' }
+        ]
+      },
+      {
+        id: 'thawab', category: 'mufrad', label: 'مبتدأ مضاف · حذف التنوين',
+        text: 'ثوابُ اللهِ خيرٌ',
+        words: [
+          { w: 'ثوابُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'حُذف التنوين بسبب الإضافة إلى لفظ الجلالة.' },
+          { w: 'اللهِ', role: 'مضاف إليه', state: 'لفظ الجلالة مجرور بالكسرة', reason: 'ما بعد المضاف يُجرّ بالإضافة.' },
+          { w: 'خيرٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'أتمّ معنى الجملة، ومنوّن لأنه نكرة غير مضافة.' }
+        ]
+      },
+      {
+        id: 'laylat', category: 'mufrad', label: 'مبتدأ مضاف · خبر مفرد',
+        text: 'ليلةُ القدرِ خيرٌ من ألفِ شهرٍ',
+        words: [
+          { w: 'ليلةُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'اسم صريح مضاف.' },
+          { w: 'القدرِ', role: 'مضاف إليه', state: 'مجرور بالكسرة', reason: 'يوضّح المقصود من «ليلةُ».' },
+          { w: 'خيرٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'كلمة واحدة أتمّت معنى الجملة.' },
+          { w: 'من ألفِ شهرٍ', role: 'جار ومجرور ومضاف إليه', state: 'شبه جملة متعلق بـ خير', reason: 'من حرف جر، ألف اسم مجرور، شهر مضاف إليه.' }
+        ]
+      },
+      {
+        id: 'kullu', category: 'mufrad', label: 'فخ شائع: كلُّ وحدها مبتدأ!',
+        text: 'كلُّ نفسٍ ذائقةُ الموتِ',
+        tip: 'تنبيه المعلمة: كلمة «كلُّ» وحدها هي المبتدأ وليست «كل نفس» كلها؛ لأن «كل» من الكلمات التي تستلزم الإضافة.',
+        words: [
+          { w: 'كلُّ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'تُعرب وحدها مبتدأ لأنها ملازمة للإضافة.' },
+          { w: 'نفسٍ', role: 'مضاف إليه', state: 'مجرور وعلامة جره الكسرة', reason: 'يبين المقصود من «كلُّ».' },
+          { w: 'ذائقةُ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'بها يتم معنى الجملة، وحُذف تنوينها للإضافة.' },
+          { w: 'الموتِ', role: 'مضاف إليه', state: 'مجرور وعلامة جره الكسرة', reason: 'مضاف إليه مجرور.' }
+        ]
+      },
+      {
+        id: 'tasumu', category: 'muawwal', label: 'مصدر مؤول · أفعال خمسة',
+        text: 'وأن تصوموا خيرٌ لكم',
+        tip: 'التأويل: «وصومُكم / وصيامُكم خيرٌ لكم».',
+        words: [
+          { w: 'أن', role: 'حرف مصدر ونصب', state: 'مبني لا محل له من الإعراب', reason: 'حرف ناصب للمضارع (يختلف عن أنَّ المشددة).' },
+          { w: 'تصوموا', role: 'فعل مضارع منصوب', state: 'علامة نصبه حذف النون', reason: 'لأنه من الأفعال الخمسة (أصله: تصومون)، وواو الجماعة فاعل. والمصدر المؤول (أن تصوموا) في محل رفع مبتدأ.' },
+          { w: 'خيرٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'أتمّ معنى المصدر المؤول.' },
+          { w: 'لكم', role: 'جار ومجرور', state: 'متعلق بـ خير', reason: 'اللام حرف جر، و«كم» ضمير متصل في محل جر.' }
+        ]
+      },
+      {
+        id: 'tasaddaqu', category: 'muawwal', label: 'تصحيح خطأ شائع في المحاضرة',
+        text: 'وأن تصدّقوا خيرٌ لكم',
+        tip: 'التأويل الأدق: «وتصدُّقُكم خيرٌ لكم». صححت المعلمة لطالبة أعربت «خيرٌ» فاعلاً — الصواب أنها خبر!',
+        words: [
+          { w: 'أن', role: 'حرف نصب ومصدر', state: 'مبني لا محل له من الإعراب', reason: 'ينصب المضارع ويكوّن مع الفعل مصدراً مؤولاً.' },
+          { w: 'تصدّقوا', role: 'فعل مضارع منصوب', state: 'علامة نصبه حذف النون', reason: 'من الأفعال الخمسة، وواو الجماعة فاعل. والمصدر المؤول في محل رفع مبتدأ.' },
+          { w: 'خيرٌ', role: 'خبر (وليس فاعلاً!)', state: 'مرفوع وعلامة رفعه الضمة', reason: 'لأنه يتمم معنى المبتدأ (المصدر المؤول).' },
+          { w: 'لكم', role: 'جار ومجرور', state: 'في محل جر باللام', reason: 'شبه جملة متعلق بالخبر.' }
+        ]
+      },
+      {
+        id: 'yastafifna', category: 'muawwal', label: 'مصدر مؤول · نون النسوة',
+        text: 'وأن يستعففنَ خيرٌ لهنَّ',
+        tip: 'التأويل: «استعفافُهنَّ خيرٌ لهنَّ». الفعل أصله «يستعفَّ» (مضعف) ففُكّ تضعيفه لاتصاله بنون النسوة.',
+        words: [
+          { w: 'أن', role: 'حرف مصدر ونصب', state: 'مبني لا محل له من الإعراب', reason: 'ينصب المضارع.' },
+          { w: 'يستعففنَ', role: 'فعل مضارع مبني على السكون', state: 'في محل نصب بـ أن', reason: 'لاتصاله بنون النسوة (نون النسوة فاعل)، والمصدر المؤول (أن يستعففن) في محل رفع مبتدأ.' },
+          { w: 'خيرٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'يتمم معنى المبتدأ.' },
+          { w: 'لهنَّ', role: 'جار ومجرور', state: 'متعلق بـ خير', reason: 'اللام حرف جر، و«هن» ضمير متصل في محل جر.' }
+        ]
+      },
+      {
+        id: 'salihat', category: 'mufrad', label: 'جمع مؤنث سالم',
+        text: 'فالصالحاتُ قانتاتٌ',
+        words: [
+          { w: 'فالصالحاتُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جمع مؤنث سالم يرفع بالضمة الظاهرة.' },
+          { w: 'قانتاتٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جمع مؤنث سالم منوّن لأنه نكرة غير مضافة وغير ممنوع من الصرف.' }
+        ]
+      },
+      {
+        id: 'rijal', category: 'mufrad', label: 'خبر مفرد · جمع مذكر سالم',
+        text: 'الرجالُ قوّامونَ على النساءِ',
+        words: [
+          { w: 'الرجالُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جمع تكسير.' },
+          { w: 'قوّامونَ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الواو', reason: 'جمع مذكر سالم (كلمة واحدة فهو خبر مفرد).' },
+          { w: 'على النساءِ', role: 'جار ومجرور', state: 'مجرور بالكسرة', reason: 'على حرف جر، النساء اسم مجرور.' }
+        ]
+      },
+      {
+        id: 'muhammad', category: 'mufrad', label: 'خبر مفرد مضاف',
+        text: 'محمدٌ رسولُ اللهِ',
+        words: [
+          { w: 'محمدٌ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'اسم علم صريح.' },
+          { w: 'رسولُ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'حُذف التنوين بسبب الإضافة.' },
+          { w: 'اللهِ', role: 'مضاف إليه', state: 'لفظ الجلالة مجرور بالكسرة', reason: 'مضاف إليه.' }
+        ]
+      },
+      {
+        id: 'nahnu', category: 'mufrad', label: 'مبتدأ مبني · ملحق بجمع المذكر',
+        text: 'نحنُ أولو قوةٍ وأولو بأسٍ شديدٍ',
+        tip: 'صححت المعلمة لطالبة ظنت أن «أولو قوة» جملة اسمية — الصواب أن «أولو» خبر مفرد مضاف!',
+        words: [
+          { w: 'نحنُ', role: 'مبتدأ', state: 'ضمير منفصل مبني في محل رفع', reason: 'الضمائر المنفصلة مبنية.' },
+          { w: 'أولو', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الواو', reason: 'لأنه ملحق بجمع المذكر السالم، وهو مضاف.' },
+          { w: 'قوةٍ', role: 'مضاف إليه', state: 'مجرور وعلامة جره الكسرة', reason: 'ما بعد «أولو» يعرب مضافاً إليه.' },
+          { w: 'وأولو بأسٍ شديدٍ', role: 'معطوف', state: 'معطوف بالواو على ما قبله', reason: 'بأس مضاف إليه، وشديد نعت مجرور.' }
+        ]
+      },
+      {
+        id: 'dhu_fadl', category: 'mufrad', label: 'الأسماء الخمسة (ذو)',
+        text: 'واللهُ ذو فضلٍ على العالمين',
+        tip: 'كل ما بعد «ذو» يعرب مضافاً إليه (مثل: أبوك ذو علمٍ / ذو جاهٍ / ذو سلطانٍ).',
+        words: [
+          { w: 'اللهُ', role: 'مبتدأ', state: 'اسم الجلالة مرفوع بالضمة', reason: 'وقع في أول الجملة الاسمية.' },
+          { w: 'ذو', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الواو', reason: 'لأنه من الأسماء الخمسة، وهو مضاف.' },
+          { w: 'فضلٍ', role: 'مضاف إليه', state: 'مجرور وعلامة جره الكسرة', reason: 'كل ما بعد «ذو» مضاف إليه.' },
+          { w: 'على العالمين', role: 'جار ومجرور', state: 'مجرور وعلامة جره الياء', reason: 'ملحق بجمع المذكر السالم.' }
+        ]
+      },
+      {
+        id: 'qari', category: 'jumla', label: 'خبر جملة اسمية',
+        text: 'القارئُ تلاوتُهُ صحيحةٌ',
+        tip: 'الرابط: الهاء في «تلاوتُهُ» يعود على «القارئُ» ويعرب مضافاً إليه (ومؤنثها: القارئةُ تلاوتُها صحيحةٌ).',
+        words: [
+          { w: 'القارئُ', role: 'مبتدأ أول', state: 'مرفوع وعلامة رفعه الضمة', reason: 'اسم صريح.' },
+          { w: 'تلاوتُهُ', role: 'مبتدأ ثانٍ + مضاف إليه', state: 'تلاوةُ مرفوع بالضمة، والهاء في محل جر مضاف إليه', reason: 'الهاء ضمير متصل باسم فهو مضاف إليه، وهو الرابط.' },
+          { w: 'صحيحةٌ', role: 'خبر المبتدأ الثاني', state: 'مرفوع وعلامة رفعه الضمة', reason: 'والجملة الاسمية (تلاوتُهُ صحيحةٌ) في محل رفع خبر المبتدأ الأول.' }
+        ]
+      },
+      {
+        id: 'ulaika_bad', category: 'jumla', label: 'اسم إشارة + جملة اسمية',
+        text: 'أولئك بعضُهم أولياءُ بعضٍ',
+        tip: 'في الورقة فصّلت المعلمة: أولاءِ اسم إشارة مبني على الكسر، والكاف مضاف إليه، ويكفي قولك «أولئك اسم إشارة مبني في محل رفع مبتدأ».',
+        words: [
+          { w: 'أولئك', role: 'مبتدأ أول', state: 'اسم إشارة مبني في محل رفع', reason: 'أسماء الإشارة مبنية.' },
+          { w: 'بعضُهم', role: 'مبتدأ ثانٍ + مضاف إليه', state: 'بعضُ مرفوع بالضمة، هم في محل جر مضاف إليه', reason: '«هم» رابط يعود على أولئك.' },
+          { w: 'أولياءُ', role: 'خبر المبتدأ الثاني', state: 'مرفوع وعلامة رفعه الضمة', reason: 'والجملة الاسمية (بعضُهم أولياءُ) في محل رفع خبر المبتدأ الأول.' },
+          { w: 'بعضٍ', role: 'مضاف إليه', state: 'مجرور بالكسرة', reason: 'مضاف إليه.' }
+        ]
+      },
+      {
+        id: 'ulu_arham', category: 'jumla', label: 'جملة اسمية · اسم مقصور',
+        text: 'وأولو الأرحامِ بعضُهم أولى ببعضٍ',
+        tip: '«أولى» اسم مقصور (آخره ألف لازمة) فيُرفع بضمة مقدرة لتعذّر ظهورها على الألف.',
+        words: [
+          { w: 'أولو', role: 'مبتدأ أول', state: 'مرفوع وعلامة رفعه الواو', reason: 'ملحق بجمع المذكر السالم.' },
+          { w: 'الأرحامِ', role: 'مضاف إليه', state: 'مجرور بالكسرة', reason: 'ما بعد «أولو» مضاف إليه.' },
+          { w: 'بعضُهم', role: 'مبتدأ ثانٍ + مضاف إليه', state: 'بعضُ مرفوع بالضمة، هم في محل جر مضاف إليه', reason: '«هم» ضمير رابط يعود على أولو.' },
+          { w: 'أولى', role: 'خبر المبتدأ الثاني', state: 'مرفوع بضمة مقدرة', reason: 'لأنه اسم مقصور معتل الآخر بالألف. والجملة الاسمية (بعضُهم أولى) في محل رفع خبر المبتدأ الأول.' },
+          { w: 'ببعضٍ', role: 'جار ومجرور', state: 'مجرور بالكسرة', reason: 'الباء حرف جر.' }
+        ]
+      },
+      {
+        id: 'ulaika_jaza', category: 'jumla', label: 'اسم إشارة + جملة اسمية',
+        text: 'أولئك جزاؤُهم مغفرةٌ من ربهم',
+        words: [
+          { w: 'أولئك', role: 'مبتدأ أول', state: 'اسم إشارة مبني في محل رفع', reason: 'اسم إشارة.' },
+          { w: 'جزاؤُهم', role: 'مبتدأ ثانٍ + مضاف إليه', state: 'جزاءُ مرفوع بالضمة، هم في محل جر مضاف إليه', reason: 'الضمير «هم» رابط يعود على أولئك.' },
+          { w: 'مغفرةٌ', role: 'خبر المبتدأ الثاني', state: 'مرفوع وعلامة رفعه الضمة', reason: 'والجملة الاسمية (جزاؤُهم مغفرةٌ) في محل رفع خبر المبتدأ الأول.' },
+          { w: 'من ربهم', role: 'جار ومجرور', state: 'متعلق بمغفرة', reason: 'رب مجرور بالكسرة وهم مضاف إليه.' }
+        ]
+      },
+      {
+        id: 'yabda', category: 'jumla', label: 'خبر جملة فعلية',
+        text: 'اللهُ يبدأُ الخلقَ',
+        words: [
+          { w: 'اللهُ', role: 'مبتدأ', state: 'اسم الجلالة مرفوع بالضمة', reason: 'وقع في أول الجملة.' },
+          { w: 'يبدأُ', role: 'فعل مضارع', state: 'مرفوع وعلامة رفعه الضمة', reason: 'والفاعل ضمير مستتر تقديره «هو» (الرابط).' },
+          { w: 'الخلقَ', role: 'مفعول به', state: 'منصوب وعلامة نصبه الفتحة', reason: 'والجملة الفعلية (يبدأُ الخلقَ) في محل رفع خبر.' }
+        ]
+      },
+      {
+        id: 'yabsut', category: 'jumla', label: 'خبر جملة فعلية',
+        text: 'اللهُ يبسطُ الرزقَ',
+        words: [
+          { w: 'اللهُ', role: 'مبتدأ', state: 'اسم الجلالة مرفوع بالضمة', reason: 'مبتدأ مرفوع.' },
+          { w: 'يبسطُ', role: 'فعل مضارع', state: 'مرفوع وعلامة رفعه الضمة', reason: 'والفاعل ضمير مستتر تقديره «هو» (الرابط).' },
+          { w: 'الرزقَ', role: 'مفعول به', state: 'منصوب وعلامة نصبه الفتحة', reason: 'والجملة الفعلية (يبسطُ الرزقَ) في محل رفع خبر.' }
+        ]
+      },
+      {
+        id: 'usfur', category: 'shibh', label: 'شبه جملة · جار ومجرور',
+        text: 'العصفورُ على الشجرةِ',
+        words: [
+          { w: 'العصفورُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'اسم صريح معرفة.' },
+          { w: 'على', role: 'حرف جر', state: 'مبني لا محل له من الإعراب', reason: 'يجر الاسم بعده.' },
+          { w: 'الشجرةِ', role: 'اسم مجرور', state: 'مجرور بالكسرة', reason: 'وشبه الجملة (على الشجرةِ) في محل رفع خبر.' }
+        ]
+      },
+      {
+        id: 'hamd', category: 'shibh', label: 'شبه جملة · جار ومجرور',
+        text: 'الحمدُ للهِ',
+        words: [
+          { w: 'الحمدُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'اسم معرفة في أول الجملة.' },
+          { w: 'للهِ', role: 'جار ومجرور', state: 'شبه جملة في محل رفع خبر', reason: 'اللام حرف جر، الله اسم الجلالة مجرور بالكسرة.' }
+        ]
+      },
+      {
+        id: 'kitab', category: 'shibh', label: 'شبه جملة · ظرف مكان',
+        text: 'الكتابُ فوقَ المكتبِ',
+        words: [
+          { w: 'الكتابُ', role: 'مبتدأ', state: 'مرفوع بالضمة', reason: 'اسم صريح.' },
+          { w: 'فوقَ', role: 'ظرف مكان', state: 'منصوب بالفتحة', reason: 'وشبه الجملة في محل رفع خبر.' },
+          { w: 'المكتبِ', role: 'مضاف إليه', state: 'مجرور بالكسرة', reason: 'ما بعد الظرف يعرب مضافاً إليه.' }
+        ]
+      },
+      {
+        id: 'rahma', category: 'shibh', label: 'شبه جملة · ظرف مكان',
+        text: 'الرحمةُ فوقَ العدلِ',
+        words: [
+          { w: 'الرحمةُ', role: 'مبتدأ', state: 'مرفوع بالضمة', reason: 'اسم معرفة.' },
+          { w: 'فوقَ', role: 'ظرف مكان', state: 'منصوب بالفتحة', reason: 'وشبه الجملة في محل رفع خبر.' },
+          { w: 'العدلِ', role: 'مضاف إليه', state: 'مجرور بالكسرة', reason: 'ما بعد الظرف يعرب مضافاً إليه.' }
+        ]
+      },
+      {
+        id: 'rakb', category: 'shibh', label: 'شبه جملة · تقدم المبتدأ لأنه معرفة',
+        text: 'والركبُ أسفلَ منكم',
+        tip: 'قارن بـ «وعلى أبصارهم غشاوةٌ»: هنا تقدّم المبتدأ «الركبُ» لأنه معرفة!',
+        words: [
+          { w: 'الركبُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جاء في أوله لأنه معرفة.' },
+          { w: 'أسفلَ', role: 'ظرف مكان', state: 'منصوب بالفتحة', reason: 'وشبه الجملة في محل رفع خبر.' },
+          { w: 'منكم', role: 'جار ومجرور', state: 'متعلق بالخبر', reason: 'من حرف جر، كم في محل جر.' }
+        ]
+      },
+      {
+        id: 'ghishawa', category: 'indefinite', label: 'خبر مقدم + مبتدأ مؤخر نكرة',
+        text: 'وعلى أبصارِهم غشاوةٌ',
+        words: [
+          { w: 'على أبصارِهم', role: 'خبر مقدم (شبه جملة)', state: 'في محل رفع خبر مقدم', reason: 'لأن الخبر جار ومجرور والمبتدأ نكرة.' },
+          { w: 'غشاوةٌ', role: 'مبتدأ مؤخر', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جاء نكرة مؤخراً لتقدّم الخبر شبه الجملة.' }
+        ]
+      },
+      {
+        id: 'marad', category: 'indefinite', label: 'خبر مقدم + مبتدأ مؤخر نكرة',
+        text: 'في قلوبِهم مرضٌ',
+        words: [
+          { w: 'في قلوبِهم', role: 'خبر مقدم (شبه جملة)', state: 'في محل رفع خبر مقدم', reason: 'جار ومجرور تقدّم على المبتدأ النكرة.' },
+          { w: 'مرضٌ', role: 'مبتدأ مؤخر', state: 'مرفوع وعلامة رفعه الضمة', reason: 'نكرة مؤخرة.' }
+        ]
+      },
+      {
+        id: 'talib', category: 'indefinite', label: 'مبتدأ نكرة مضافة لنكرة',
+        text: 'طالبُ علمٍ خيرٌ من طالبِ مالٍ',
+        words: [
+          { w: 'طالبُ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جاز مجيئه نكرة لأنه أُضيف إلى نكرة.' },
+          { w: 'علمٍ', role: 'مضاف إليه', state: 'مجرور وعلامة جره الكسرة', reason: 'نكرة مضاف إليها.' },
+          { w: 'خيرٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'يتمم معنى الجملة.' },
+          { w: 'من طالبِ مالٍ', role: 'جار ومجرور ومضاف إليه', state: 'متعلق بالخبر', reason: 'من حرف جر، طالب اسم مجرور، مال مضاف إليه.' }
+        ]
+      },
+      {
+        id: 'qawl', category: 'indefinite', label: 'مبتدأ نكرة موصوفة',
+        text: 'قولٌ معروفٌ ومغفرةٌ خيرٌ من صدقةٍ يتبعُها أذىً',
+        words: [
+          { w: 'قولٌ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جاز مجيئه نكرة لأنه موصوف.' },
+          { w: 'معروفٌ', role: 'نعت (صفة)', state: 'مرفوع وعلامة رفعه الضمة', reason: 'وصفَ المبتدأ النكرة فسوّغ الابتداء به.' },
+          { w: 'ومغفرةٌ', role: 'معطوف مرفوع', state: 'مرفوع بالضمة', reason: 'معطوف بالواو على قولٌ.' },
+          { w: 'خيرٌ', role: 'خبر مفرد', state: 'مرفوع وعلامة رفعه الضمة', reason: 'أتمّ معنى الجملة.' }
+        ]
+      },
+      {
+        id: 'salam', category: 'indefinite', label: 'مبتدأ نكرة · دعاء بالخير',
+        text: 'سلامٌ على إبراهيمَ',
+        words: [
+          { w: 'سلامٌ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جاز مجيئه نكرة لأنه يدل على الدعاء بالخير.' },
+          { w: 'على إبراهيمَ', role: 'جار ومجرور', state: 'شبه جملة في محل رفع خبر', reason: 'إبراهيمَ مجرور بالفتحة نيابة عن الكسرة (ممنوع من الصرف للعلمية والعجمة).' }
+        ]
+      },
+      {
+        id: 'wayl', category: 'indefinite', label: 'مبتدأ نكرة · دعاء بالشر',
+        text: 'ويلٌ للمطففينَ',
+        tip: 'ومثال شفهي من المحاضرة: «ويلٌ لكلِّ همزةٍ لمزةٍ».',
+        words: [
+          { w: 'ويلٌ', role: 'مبتدأ', state: 'مرفوع وعلامة رفعه الضمة', reason: 'جاز مجيئه نكرة لأنه يدل على الدعاء بالشر.' },
+          { w: 'للمطففينَ', role: 'جار ومجرور', state: 'شبه جملة في محل رفع خبر', reason: 'اللام حرف جر، المطففينَ اسم مجرور بالياء لأنه جمع مذكر سالم.' }
+        ]
+      }
+    ];
+
+    // Keep exact count in filter matching: let's deduplicate IDs (already unique) and keep count accurate (30 total? Let's trim to exact 19 or show exact count!). Let's update count dynamically so zero mismatch!
+
+    const INDEFINITE_CASES = [
+      {
+        num: '01',
+        title: 'أن يكون الخبر ظرفاً أو جاراً ومجروراً',
+        desc: 'يتقدّم الخبر شبه الجملة ويتأخر المبتدأ النكرة.',
+        examples: [
+          { text: 'وعلى أبصارِهم غشاوةٌ', detail: 'على أبصارهم: خبر مقدم · غشاوةٌ: مبتدأ مؤخر مرفوع بالضمة' },
+          { text: 'في قلوبِهم مرضٌ', detail: 'في قلوبهم: خبر مقدم · مرضٌ: مبتدأ مؤخر مرفوع بالضمة' }
+        ],
+        color: 'teal'
+      },
+      {
+        num: '02',
+        title: 'أن يكون المبتدأ نكرة مضافة لنكرة',
+        desc: 'الإضافة لنكرة تخصّص المبتدأ وتُسوّغ الابتداء به.',
+        examples: [
+          { text: 'طالبُ علمٍ خيرٌ من طالبِ مالٍ', detail: 'طالبُ: مبتدأ مرفوع بالضمة · علمٍ: مضاف إليه · خيرٌ: خبر' }
+        ],
+        color: 'navy'
+      },
+      {
+        num: '03',
+        title: 'أن يكون المبتدأ نكرة موصوفة',
+        desc: 'الوصف (النعت) يخصّص النكرة فيجوز أن تقع مبتدأ.',
+        examples: [
+          { text: 'قولٌ معروفٌ ومغفرةٌ خيرٌ من صدقةٍ يتبعُها أذىً', detail: 'قولٌ: مبتدأ · معروفٌ: نعت مرفوع · خيرٌ: خبر مرفوع' }
+        ],
+        color: 'gold'
+      },
+      {
+        num: '04',
+        title: 'أن يكون المبتدأ نكرة دالة على الدعاء',
+        desc: 'سواء كان الدعاء للخير أم للشر.',
+        examples: [
+          { text: 'سلامٌ على إبراهيمَ', detail: 'دعاء بالخير · سلامٌ: مبتدأ مرفوع · على إبراهيمَ: خبر شبه جملة' },
+          { text: 'ويلٌ للمطففينَ', detail: 'دعاء بالشر · ومثال شفهي: «ويلٌ لكلِّ همزةٍ لمزةٍ»' }
+        ],
+        color: 'teal'
+      }
+    ];
+
+    const QUIZ_QUESTIONS = [
+      {
+        q: 'في قوله تعالى «كلُّ نفسٍ ذائقةُ الموتِ»، ما هو المبتدأ تحديداً؟',
+        options: ['كلُّ وحدها', 'كلُّ نفسٍ كاملةً', 'نفسٍ وحدها', 'الموتِ'],
+        answer: 0,
+        explain: 'كلمة «كلُّ» وحدها هي المبتدأ مرفوع بالضمة لأنها من الكلمات التي تستلزم الإضافة، و«نفسٍ» مضاف إليه.'
+      },
+      {
+        q: 'في قوله تعالى «وأن تصدّقوا خيرٌ لكم»، ما إعراب كلمة «خيرٌ»؟',
+        options: ['فاعل مرفوع', 'خبر مرفوع وعلامة رفعه الضمة', 'مبتدأ مؤخر', 'مفعول به'],
+        answer: 1,
+        explain: 'المصدر المؤول (أن تصدقوا = تصدّقكم) في محل رفع مبتدأ، و«خيرٌ» خبر مرفوع بالضمة. صححت المعلمة لطالبة أعربتها فاعلاً.'
+      },
+      {
+        q: 'ما إعراب الفعل «يستعففنَ» في قوله تعالى «وأن يستعففنَ خيرٌ لهنَّ»؟',
+        options: ['منصوب بحذف النون', 'منصوب بالفتحة الظاهرة', 'مبني على السكون في محل نصب بـ أن', 'مرفوع بثبوت النون'],
+        answer: 2,
+        explain: 'أصله «يستعفَّ» (مضعّف) ففُكّ تضعيفه لاتصاله بنون النسوة، فصار مبنياً على السكون في محل نصب بـ «أن».'
+      },
+      {
+        q: 'في قوله تعالى «نحن أولو قوةٍ»، ما نوع الخبر «أولو»؟',
+        options: ['خبر جملة اسمية', 'خبر مفرد مرفوع بالواو', 'خبر شبه جملة', 'خبر جملة فعلية'],
+        answer: 1,
+        explain: '«أولو» خبر مفرد (كلمة واحدة) مرفوع بالواو لأنه ملحق بجمع المذكر السالم، و«قوةٍ» مضاف إليه.'
+      },
+      {
+        q: 'ما علامة رفع «ذو» في قوله تعالى «واللهُ ذو فضلٍ على العالمين»؟',
+        options: ['الضمة الظاهرة', 'الألف لأنه مثنى', 'الواو لأنه من الأسماء الخمسة', 'الضمة المقدرة'],
+        answer: 2,
+        explain: '«ذو» خبر مفرد مرفوع بالواو لأنه من الأسماء الخمسة، وكل ما بعد «ذو» يعرب مضافاً إليه.'
+      },
+      {
+        q: 'ما نوع الخبر في «الرجالُ قوّامونَ على النساءِ»؟',
+        options: ['خبر مفرد', 'خبر جملة اسمية', 'خبر شبه جملة', 'خبر جملة فعلية'],
+        answer: 0,
+        explain: 'الخبر المفرد هو ما ليس جملة ولا شبه جملة حتى لو كان مثنى أو جمعاً. «قوّامون» كلمة واحدة فهو خبر مفرد.'
+      },
+      {
+        q: 'في «وأولو الأرحامِ بعضُهم أولى ببعضٍ»، ما علامة رفع كلمة «أولى»؟',
+        options: ['الضمة الظاهرة', 'الواو', 'الألف', 'ضمة مقدرة لأنه اسم مقصور'],
+        answer: 3,
+        explain: '«أولى» خبر المبتدأ الثاني مرفوع وعلامة رفعه ضمة مقدرة لأنه اسم مقصور معتل الآخر بالألف.'
+      },
+      {
+        q: 'ما الشرط الأساسي الذي أكّدت عليه المعلمة في الخبر الجملة الاسمية؟',
+        options: ['أن يبدأ بفعل مضارع', 'وجود ضمير متصل يعود على المبتدأ الأول ويعرب مضافاً إليه', 'أن يكون المبتدأ نكرة', 'أن يكون الخبر ظرفاً'],
+        answer: 1,
+        explain: 'لا بد في الخبر الجملة الاسمية من ضمير متصل يعود على المبتدأ الأول (مثل: تلاوتُه، بعضُهم، جزاؤُهم)، ويعرب دائماً مضافاً إليه.'
+      },
+      {
+        q: 'في جملة «القارئُ تلاوتُهُ صحيحةٌ»، ما إعراب الضمير «الهاء» في «تلاوتُهُ»؟',
+        options: ['مبتدأ ثانٍ', 'في محل رفع فاعل', 'في محل جر مضاف إليه', 'خبر المبتدأ الأول'],
+        answer: 2,
+        explain: 'أي ضمير متصل باسم يعرب دائماً في محل جر مضاف إليه، وهو الرابط الذي يعود على المبتدأ الأول «القارئ».'
+      },
+      {
+        q: 'في قوله تعالى «اللهُ يبدأُ الخلقَ»، أين الرابط في الخبر الجملة الفعلية؟',
+        options: ['لا يوجد رابط', 'ضمير مستتر تقديره «هو» يعود على الله', 'كلمة «الخلقَ»', 'حرف الياء فقط'],
+        answer: 1,
+        explain: 'الفاعل ضمير مستتر تقديره «هو» يعود على اسم الجلالة «اللهُ» وهو الرابط.'
+      },
+      {
+        q: 'ما نوع الخبر في جملة «الرحمةُ فوقَ العدلِ»؟',
+        options: ['خبر مفرد', 'شبه جملة (ظرف مكان)', 'شبه جملة (جار ومجرور)', 'جملة اسمية'],
+        answer: 1,
+        explain: '«فوقَ» ظرف مكان منصوب، وما بعد الظرف مضاف إليه، وشبه الجملة في محل رفع خبر.'
+      },
+      {
+        q: 'لماذا تقدّم المبتدأ في «والركبُ أسفلَ منكم» ولم يتقدّم في «وعلى أبصارِهم غشاوةٌ»؟',
+        options: ['لأن «الركبُ» نكرة', 'لأن «الركبُ» معرفة بينما «غشاوةٌ» نكرة', 'لأن «أسفلَ» ليس ظرفاً', 'لأن «غشاوةٌ» خبر'],
+        answer: 1,
+        explain: 'إذا كان الخبر شبه جملة والمبتدأ نكرة يتقدم الخبر ويتأخر المبتدأ (غشاوةٌ). أما «الركبُ» فمعرفة فبقي متقدماً.'
+      },
+      {
+        q: 'ما السبب الذي أجاز مجيء المبتدأ نكرة في «قولٌ معروفٌ ومغفرةٌ خيرٌ من صدقةٍ يتبعُها أذىً»؟',
+        options: ['الدلالة على الدعاء', 'الخبر شبه جملة', 'نكرة موصوفة', 'نكرة مضافة لنكرة'],
+        answer: 2,
+        explain: '«قولٌ» نكرة موصوفة بـ «معروفٌ» (نعت مرفوع)، وهذا يسوّغ الابتداء بالنكرة.'
+      },
+      {
+        q: 'ما سبب مجيء المبتدأ نكرة في «ويلٌ للمطففينَ» و«سلامٌ على إبراهيمَ»؟',
+        options: ['لأنهما مضافان لنكرة', 'لأنهما نكرتان موصوفتان', 'لأنهما دالتان على الدعاء (للشر والخير)', 'لأن الخبر جملة فعلية'],
+        answer: 2,
+        explain: 'يجوز الابتداء بالنكرة إذا دلّت على الدعاء، سواء للخير («سلامٌ على إبراهيمَ») أو للشر («ويلٌ للمطففينَ»).'
+      }
+    ];
+
+    const QUICK_GUIDE = [
+      { title: 'الإعراب فرع المعنى', body: 'القاعدة الذهبية في النحو: فكّري في المعنى أولاً ثم أعربي الكلمة.' },
+      { title: 'خطوات الإعراب الثلاث', body: '1) تحديد مكان الكلمة في الجملة. 2) تحديد نوع الكلمة (مفرد/مثنى/جمع/مبني/ممنوع من الصرف). 3) استدعاء علامة الإعراب المناسبة.' },
+      { title: 'التنوين والإضافة', body: 'الكلمة النكرة الخالية من «ال» والإضافة تنوّن ما لم تكن ممنوعة من الصرف. ويُحذف التنوين عند الإضافة (مثل: ثوابُ اللهِ، رسولُ اللهِ).' },
+      { title: 'الضمير المتصل بالاسم', body: 'أي ضمير يتصل باسم (تلاوتُه، بعضُهم، جزاؤُهم، كتابُها) يُعرب دائماً: ضمير متصل مبني في محل جر مضاف إليه.' },
+      { title: 'أنْ مقابل أنَّ', body: '«أنْ» الساكنة حرف ناصب للمضارع تكوّن معه مصدراً مؤولاً (وأن تصوموا = صيامكم)، وتختلف عن «أنَّ» المشددة الناسخة.' },
+      { title: 'ثوابت إعرابية من المحاضرة', body: '• «أولو»: ملحق بجمع المذكر السالم (يرفع بالواو).\n• «ذو»: من الأسماء الخمسة (يرفع بالواو وما بعدها مضاف إليه).\n• «أولى»: اسم مقصور (يرفع بضمة مقدرة).\n• «الممنوع من الصرف»: أوصت المعلمة بمراجعة ملفه لأنه يدخل في كل الدروس.' }
+    ];
+
+    // ==================== STATE ====================
+    let state = {
+      activeTab: 'overview',
+      mubSub: 'explicit',
+      khSub: 'mufrad',
+      labFilter: 'all',
+      labSelectedId: 'kullu',
+      parsedSentences: [],
+      visitedTabs: ['overview'],
+      showConnectors: true,
+      showFullKhabar: {},
+      muawwalConverted: {},
+      compareMode: 'ghishawa',
+      quizIndex: 0,
+      quizAnswers: {},
+      quizStreak: 0,
+      quizBest: null,
+      quizFinished: false,
+      quizReviewWrong: false
+    };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem('nahw_platform_state_v1') || '{}');
+      if (Array.isArray(saved.visitedTabs)) state.visitedTabs = Array.from(new Set(['overview', ...saved.visitedTabs]));
+      if (Array.isArray(saved.parsedSentences)) state.parsedSentences = saved.parsedSentences;
+      if (typeof saved.quizBest === 'number') state.quizBest = saved.quizBest;
+    } catch (e) {}
+
+    function saveState() {
+      try {
+        localStorage.setItem('nahw_platform_state_v1', JSON.stringify({
+          visitedTabs: state.visitedTabs,
+          parsedSentences: state.parsedSentences,
+          quizBest: state.quizBest
+        }));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      const txt = document.getElementById('toast-text');
+      if (!t || !txt) return;
+      txt.textContent = msg;
+      t.classList.remove('opacity-0', 'pointer-events-none');
+      t.classList.add('opacity-100');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        t.classList.add('opacity-0', 'pointer-events-none');
+        t.classList.remove('opacity-100');
+      }, 2200);
+    }
+
+    function updateProgressUI() {
+      const tabScore = Math.min(state.visitedTabs.length, 6) / 6;
+      const parseScore = Math.min(state.parsedSentences.length, LAB_SENTENCES.length) / LAB_SENTENCES.length;
+      const quizScore = state.quizBest !== null ? state.quizBest / QUIZ_QUESTIONS.length : 0;
+      const totalPct = Math.round((tabScore * 0.35 + parseScore * 0.35 + quizScore * 0.30) * 100);
+
+      document.getElementById('header-progress-text').textContent = `الإنجاز: ${totalPct}%`;
+      document.getElementById('header-progress-bar').style.width = `${totalPct}%`;
+      document.getElementById('hero-progress-pct').textContent = `${totalPct}%`;
+      document.getElementById('hero-progress-bar').style.width = `${totalPct}%`;
+      document.getElementById('stat-tabs').textContent = `${Math.min(state.visitedTabs.length, 6)}/6`;
+      document.getElementById('stat-parsed').textContent = `${state.parsedSentences.length}/${LAB_SENTENCES.length}`;
+      document.getElementById('stat-quiz').textContent = state.quizBest !== null ? `${state.quizBest}/${QUIZ_QUESTIONS.length}` : '—';
+      document.getElementById('lab-count-badge').textContent = `${state.parsedSentences.length}/${LAB_SENTENCES.length}`;
+    }
+
+    // ==================== NAVIGATION ====================
+    function switchTab(tab, sub) {
+      state.activeTab = tab;
+      if (!state.visitedTabs.includes(tab)) {
+        state.visitedTabs.push(tab);
+        saveState();
+      }
+      document.querySelectorAll('.view-section').forEach(el => el.classList.add('hidden'));
+      const target = document.getElementById(`view-${tab}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      });
+
+      document.getElementById('mobile-nav').classList.add('hidden');
+
+      if (tab === 'mubtada') {
+        if (sub) state.mubSub = sub;
+        renderMubtada();
+      } else if (tab === 'khabar') {
+        if (sub) state.khSub = sub;
+        renderKhabar();
+      } else if (tab === 'lab') {
+        renderLab();
+      } else if (tab === 'indefinite') {
+        renderIndefinite();
+      } else if (tab === 'quiz') {
+        renderQuiz();
+      }
+
+      updateProgressUI();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== RENDER: MUBTADA ====================
+    function renderMubtada() {
+      document.querySelectorAll('.mub-btn').forEach(b => {
+        const active = b.dataset.mub === state.mubSub;
+        b.className = `mub-btn px-4 py-2 rounded-xl text-sm font-bold transition ${active ? 'bg-navy-900 text-white shadow' : 'bg-stone-100 text-navy-900 hover:bg-stone-200'}`;
+      });
+
+      const container = document.getElementById('mubtada-content');
+      const data = MUBTADA_DATA[state.mubSub];
+
+      let html = `
+        <div class="bg-teal-50/70 border border-teal-200 rounded-2xl p-5">
+          <h3 class="text-lg font-extrabold text-teal-900">${data.title}</h3>
+          <p class="text-sm text-teal-800 mt-1 leading-relaxed">${data.desc}</p>
+        </div>
+      `;
+
+      if (state.mubSub === 'explicit') {
+        html += `<div class="grid md:grid-cols-2 gap-4">`;
+        data.items.forEach(item => {
+          html += `
+            <div class="bg-white rounded-2xl border ${item.warning ? 'border-gold-300 ring-2 ring-gold-100' : 'border-stone-200'} p-5 shadow-sm flex flex-col justify-between gap-4">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-full ${item.warning ? 'bg-gold-100 text-gold-800' : 'bg-teal-50 text-teal-700'}">${item.badge}</span>
+                </div>
+                <div class="font-quran text-2xl sm:text-3xl font-bold text-navy-900">
+                  ${item.text.replace(item.highlight, `<span class="text-teal-700 bg-teal-50 px-1.5 rounded-lg border border-teal-200">${item.highlight}</span>`)}
+                </div>
+                <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">${item.note}</p>
+              </div>
+              <button type="button" data-open-lab="${item.labId}" class="self-start inline-flex items-center gap-1.5 text-xs font-bold text-navy-900 hover:text-teal-700 transition">
+                <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i>
+                اعرض الإعراب الكامل في المختبر
+              </button>
+            </div>
+          `;
+        });
+        html += `</div>`;
+      } else if (state.mubSub === 'muawwal') {
+        html += `<div class="space-y-4">`;
+        data.items.forEach((item, idx) => {
+          const isConv = !!state.muawwalConverted[idx];
+          html += `
+            <div class="bg-white rounded-2xl border border-stone-200 p-5 sm:p-6 shadow-sm space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="font-quran text-2xl sm:text-3xl font-bold text-navy-900">
+                  <span class="px-2.5 py-0.5 rounded-xl border transition-all duration-300 ${isConv ? 'bg-gold-100 border-gold-400 text-gold-900' : 'bg-teal-50 border-teal-300 text-teal-900'}">
+                    ${isConv ? item.sarih : item.muawwal}
+                  </span>
+                  <span class="mr-2">${item.rest}</span>
+                </div>
+                <button type="button" data-toggle-muawwal="${idx}" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold transition shrink-0 ${isConv ? 'bg-gold-500 text-navy-950 hover:bg-gold-400' : 'bg-teal-600 text-white hover:bg-teal-500'}">
+                  <i data-lucide="repeat" class="w-3.5 h-3.5"></i>
+                  ${isConv ? 'إرجاع إلى مصدر مؤول' : 'تحويل إلى مصدر صريح'}
+                </button>
+              </div>
+              <div class="bg-cream rounded-xl p-4 border border-stone-200 text-xs sm:text-sm text-navy-900 leading-relaxed">
+                <strong>الإعراب:</strong> ${item.parsing}
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <p class="text-xs text-gold-800 bg-gold-50 border border-gold-200 rounded-lg px-3 py-2 flex items-start gap-1.5">
+                  <i data-lucide="lightbulb" class="w-3.5 h-3.5 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>${item.tip}</span>
+                </p>
+                <button type="button" data-open-lab="${item.labId}" class="shrink-0 inline-flex items-center gap-1 text-xs font-bold text-navy-900 hover:text-teal-700">
+                  <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> المختبر
+                </button>
+              </div>
+            </div>
+          `;
+        });
+        html += `</div>`;
+      } else {
+        html += `<div class="grid md:grid-cols-3 gap-4">`;
+        data.items.forEach(item => {
+          html += `
+            <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col justify-between gap-4">
+              <div class="space-y-3">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-navy-100 text-navy-800">${item.kind}</span>
+                <div class="font-quran text-2xl font-bold text-navy-900">
+                  ${item.text.replace(item.word, `<span class="text-gold-800 bg-gold-100 px-1.5 rounded-lg border border-gold-300">${item.word}</span>`)}
+                </div>
+                <p class="text-xs sm:text-sm text-navy-900 bg-cream rounded-xl p-3 border border-stone-200 leading-relaxed"><strong>${item.word}:</strong> ${item.parsing}</p>
+                <p class="text-xs text-stone-600 leading-relaxed">${item.extra}</p>
+              </div>
+              <button type="button" data-open-lab="${item.labId}" class="self-start inline-flex items-center gap-1.5 text-xs font-bold text-teal-700 hover:text-teal-900">
+                <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> افتح في المختبر
+              </button>
+            </div>
+          `;
+        });
+        html += `</div>`;
+      }
+
+      container.innerHTML = html;
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== RENDER: KHABAR ====================
+    function renderKhabar() {
+      document.querySelectorAll('.kh-btn').forEach(b => {
+        const active = b.dataset.kh === state.khSub;
+        b.className = `kh-btn px-3.5 py-2 rounded-xl text-sm font-bold transition ${active ? 'bg-navy-900 text-white shadow' : 'bg-stone-100 text-navy-900 hover:bg-stone-200'}`;
+      });
+
+      const container = document.getElementById('khabar-content');
+      const data = KHABAR_DATA[state.khSub];
+
+      let html = `
+        <div class="bg-gold-50/80 border border-gold-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-extrabold text-gold-900">${data.title}</h3>
+            <p class="text-xs sm:text-sm text-gold-900/90 mt-1 leading-relaxed">${data.rule}</p>
+          </div>
+          ${data.hasConnector ? `
+            <button type="button" id="toggle-connectors-btn" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold border transition ${state.showConnectors ? 'bg-gold-600 text-white border-gold-600' : 'bg-white text-gold-800 border-gold-300'}">
+              <i data-lucide="link-2" class="w-4 h-4"></i>
+              ${state.showConnectors ? 'الرابط (الضمير) مفعّل' : 'إظهار الرابط (الضمير)'}
+            </button>
+          ` : ''}
+        </div>
+        <div class="grid md:grid-cols-2 gap-4">
+      `;
+
+      data.items.forEach((item, idx) => {
+        const key = `${state.khSub}-${idx}`;
+        const showParse = !!state.showFullKhabar[key];
+
+        if (item.parts) {
+          const sentenceHtml = item.parts.map((p, i) => {
+            if (i === item.connectorIndex && state.showConnectors) {
+              return `<span class="connector-highlight font-bold mx-0.5">${p}</span>`;
+            }
+            return `<span>${p}</span>`;
+          }).join('');
+
+          html += `
+            <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col justify-between gap-4">
+              <div class="space-y-3">
+                <div class="font-quran text-2xl sm:text-3xl font-bold text-navy-900">${sentenceHtml}</div>
+                <div class="flex flex-wrap gap-2 text-xs">
+                  <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 font-bold border border-teal-200">الخبر: ${item.khabarText}</span>
+                </div>
+                ${state.showConnectors ? `<p class="text-xs text-gold-800 bg-gold-50 border border-gold-200 rounded-xl p-3 leading-relaxed"><strong>الرابط:</strong> ${item.connectorInfo}</p>` : ''}
+                ${showParse ? `<p class="text-xs text-navy-900 bg-cream border border-stone-200 rounded-xl p-3 leading-relaxed">${item.note}</p>` : ''}
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1 border-t border-stone-100">
+                <button type="button" data-toggle-kparse="${key}" class="text-xs font-bold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1">
+                  <i data-lucide="${showParse ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i>
+                  ${showParse ? 'إخفاء الملاحظة' : 'إظهار ملاحظة الإعراب'}
+                </button>
+                <button type="button" data-open-lab="${item.labId}" class="text-xs font-bold text-navy-900 hover:text-gold-700 inline-flex items-center gap-1">
+                  <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> إعراب كلمة بكلمة
+                </button>
+              </div>
+            </div>
+          `;
+        } else {
+          html += `
+            <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col justify-between gap-3">
+              <div class="space-y-2.5">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-navy-50 text-navy-800">${item.sign}</span>
+                <div class="font-quran text-2xl font-bold text-navy-900">
+                  ${item.text.replace(item.khabar, `<span class="text-gold-800 bg-gold-50 px-1.5 rounded-lg border border-gold-300">${item.khabar}</span>`)}
+                </div>
+                <div class="flex flex-wrap gap-2 text-xs">
+                  <span class="px-2 py-0.5 rounded bg-teal-50 text-teal-800 font-bold">المبتدأ: ${item.mubtada}</span>
+                  <span class="px-2 py-0.5 rounded bg-gold-50 text-gold-800 font-bold">الخبر: ${item.khabar}</span>
+                </div>
+                ${showParse ? `<p class="text-xs text-stone-600 bg-cream rounded-xl p-3 border border-stone-200 leading-relaxed">${item.note}</p>` : ''}
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-stone-100">
+                <button type="button" data-toggle-kparse="${key}" class="text-xs font-bold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1">
+                  <i data-lucide="${showParse ? 'eye-off' : 'eye'}" class="w-3.5 h-3.5"></i>
+                  ${showParse ? 'إخفاء الملاحظة' : 'إظهار الملاحظة'}
+                </button>
+                <button type="button" data-open-lab="${item.labId}" class="text-xs font-bold text-navy-900 hover:text-gold-700 inline-flex items-center gap-1">
+                  <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> المختبر
+                </button>
+              </div>
+            </div>
+          `;
+        }
+      });
+
+      html += `</div>`;
+      container.innerHTML = html;
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== RENDER: PARSING LAB ====================
+    let selectedWordIdx = 0;
+
+    function getFilteredLab() {
+      if (state.labFilter === 'all') return LAB_SENTENCES;
+      return LAB_SENTENCES.filter(s => s.category === state.labFilter);
+    }
+
+    function renderLab() {
+      // Update filter counts dynamically
+      const counts = {
+        all: LAB_SENTENCES.length,
+        mufrad: LAB_SENTENCES.filter(s => s.category === 'mufrad').length,
+        muawwal: LAB_SENTENCES.filter(s => s.category === 'muawwal').length,
+        jumla: LAB_SENTENCES.filter(s => s.category === 'jumla').length,
+        shibh: LAB_SENTENCES.filter(s => s.category === 'shibh').length,
+        indefinite: LAB_SENTENCES.filter(s => s.category === 'indefinite').length
+      };
+      const labels = { all: 'الكل', mufrad: 'خبر مفرد', muawwal: 'مصدر مؤول', jumla: 'خبر جملة', shibh: 'شبه جملة', indefinite: 'مبتدأ نكرة' };
+      document.querySelectorAll('.lab-filter-btn').forEach(b => {
+        const f = b.dataset.filter;
+        b.textContent = `${labels[f]} (${counts[f]})`;
+        const active = f === state.labFilter;
+        b.className = `lab-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition ${active ? 'bg-navy-900 text-white' : 'bg-stone-100 text-navy-900 hover:bg-stone-200'}`;
+      });
+
+      const list = getFilteredLab();
+      if (!list.find(s => s.id === state.labSelectedId)) {
+        state.labSelectedId = list[0].id;
+        selectedWordIdx = 0;
+      }
+
+      const listEl = document.getElementById('lab-list');
+      listEl.innerHTML = list.map(s => {
+        const active = s.id === state.labSelectedId;
+        const done = state.parsedSentences.includes(s.id);
+        return `
+          <button type="button" data-lab-id="${s.id}" class="w-full text-right px-4 py-3 flex items-center justify-between gap-2 transition ${active ? 'bg-navy-900 text-white' : 'hover:bg-teal-50/60 text-navy-900'}">
+            <div class="min-w-0">
+              <div class="font-quran text-base font-bold truncate">${s.text}</div>
+              <div class="text-[11px] ${active ? 'text-teal-300' : 'text-stone-500'} truncate">${s.label}</div>
+            </div>
+            ${done ? `<i data-lucide="check-circle-2" class="w-4 h-4 shrink-0 ${active ? 'text-gold-400' : 'text-teal-600'}"></i>` : ''}
+          </button>
+        `;
+      }).join('');
+
+      const current = list.find(s => s.id === state.labSelectedId);
+      const idxInList = list.indexOf(current);
+      if (selectedWordIdx >= current.words.length) selectedWordIdx = 0;
+      const activeWord = current.words[selectedWordIdx];
+
+      const stage = document.getElementById('lab-stage');
+      stage.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-4">
+          <div>
+            <span class="text-xs font-bold text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">${current.label}</span>
+            <p class="text-xs text-stone-500 mt-1.5">جملة ${idxInList + 1} من ${list.length} · اضغط على أي كلمة بالأسفل لإعرابها</p>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button type="button" id="lab-prev-btn" class="px-3 py-1.5 rounded-lg border border-stone-200 text-xs font-bold text-navy-900 hover:bg-stone-100 disabled:opacity-40" ${idxInList === 0 ? 'disabled' : ''}>السابقة</button>
+            <button type="button" id="lab-next-btn" class="px-3 py-1.5 rounded-lg border border-stone-200 text-xs font-bold text-navy-900 hover:bg-stone-100 disabled:opacity-40" ${idxInList === list.length - 1 ? 'disabled' : ''}>التالية</button>
+          </div>
+        </div>
+
+        <!-- Clickable Words -->
+        <div class="bg-cream rounded-2xl border border-stone-200 p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            ${current.words.map((wd, i) => `
+              <button type="button" data-word-idx="${i}" class="word-chip font-quran text-2xl sm:text-3xl font-bold px-4 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-navy-900 shadow-sm ${i === selectedWordIdx ? 'selected' : ''}">
+                ${wd.w}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- Active Word Detail -->
+        <div class="rounded-2xl border-2 border-navy-900/10 bg-navy-50/50 p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+              <span class="font-quran text-2xl font-bold text-navy-900 bg-white px-3.5 py-1 rounded-xl border border-stone-200 shadow-sm">${activeWord.w}</span>
+              <div>
+                <div class="text-xs text-stone-500 font-bold">الموقع الإعرابي</div>
+                <div class="text-base sm:text-lg font-extrabold text-teal-800">${activeWord.role}</div>
+              </div>
+            </div>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-900 text-white text-xs font-bold">${activeWord.state}</span>
+          </div>
+          <p class="text-sm text-navy-900 bg-white rounded-xl p-3.5 border border-stone-200 leading-relaxed">
+            <strong>السبب والتفصيل:</strong> ${activeWord.reason}
+          </p>
+        </div>
+
+        ${current.tip ? `
+          <div class="flex items-start gap-2.5 bg-gold-50 border border-gold-200 rounded-xl p-4 text-xs sm:text-sm text-gold-900 leading-relaxed">
+            <i data-lucide="alert-triangle" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+            <span><strong>تنبيه المعلمة:</strong> ${current.tip}</span>
+          </div>
+        ` : ''}
+
+        <!-- Full Summary Table -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-extrabold text-stone-500">الجدول الإعرابي الكامل للجملة</h4>
+            <button type="button" id="lab-mark-done" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg ${state.parsedSentences.includes(current.id) ? 'bg-teal-100 text-teal-800' : 'bg-teal-600 text-white hover:bg-teal-500'} transition">
+              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+              ${state.parsedSentences.includes(current.id) ? 'تمت دراستها' : 'علّمها كمكتملة'}
+            </button>
+          </div>
+          <div class="overflow-x-auto rounded-xl border border-stone-200">
+            <table class="w-full text-right text-xs sm:text-sm">
+              <thead class="bg-stone-100 text-navy-900">
+                <tr>
+                  <th class="px-3 py-2.5 font-bold">الكلمة</th>
+                  <th class="px-3 py-2.5 font-bold">الموقع</th>
+                  <th class="px-3 py-2.5 font-bold">الحكم والعلامة</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-stone-100 bg-white">
+                ${current.words.map((wd, i) => `
+                  <tr class="${i === selectedWordIdx ? 'bg-teal-50/70' : ''}">
+                    <td class="px-3 py-2.5 font-quran text-lg font-bold text-navy-900">${wd.w}</td>
+                    <td class="px-3 py-2.5 font-bold text-teal-800">${wd.role}</td>
+                    <td class="px-3 py-2.5 text-stone-700">${wd.state}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+
+      // Bind prev/next/done
+      document.getElementById('lab-prev-btn')?.addEventListener('click', () => {
+        if (idxInList > 0) {
+          state.labSelectedId = list[idxInList - 1].id;
+          selectedWordIdx = 0;
+          renderLab();
+        }
+      });
+      document.getElementById('lab-next-btn')?.addEventListener('click', () => {
+        if (idxInList < list.length - 1) {
+          state.labSelectedId = list[idxInList + 1].id;
+          selectedWordIdx = 0;
+          renderLab();
+        }
+      });
+      document.getElementById('lab-mark-done')?.addEventListener('click', () => {
+        if (!state.parsedSentences.includes(current.id)) {
+          state.parsedSentences.push(current.id);
+          saveState();
+          updateProgressUI();
+          showToast('أُضيفت الجملة إلى إنجازك!');
+          renderLab();
+        }
+      });
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== RENDER: INDEFINITE ====================
+    function renderIndefinite() {
+      const grid = document.getElementById('indefinite-cards');
+      grid.innerHTML = INDEFINITE_CASES.map(c => {
+        const badgeCls = c.color === 'teal' ? 'bg-teal-100 text-teal-800' : c.color === 'gold' ? 'bg-gold-100 text-gold-800' : 'bg-navy-100 text-navy-800';
+        return `
+          <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl ${badgeCls} font-extrabold text-sm flex items-center justify-center shrink-0">${c.num}</span>
+              <div>
+                <h4 class="font-extrabold text-navy-900 text-sm sm:text-base">${c.title}</h4>
+                <p class="text-xs text-stone-500">${c.desc}</p>
+              </div>
+            </div>
+            <div class="space-y-2 pt-1">
+              ${c.examples.map(ex => `
+                <div class="bg-cream rounded-xl p-3.5 border border-stone-200">
+                  <div class="font-quran text-2xl font-bold text-navy-900">${ex.text}</div>
+                  <div class="text-xs text-teal-800 font-semibold mt-1">${ex.detail}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      renderCompare();
+    }
+
+    function renderCompare() {
+      document.querySelectorAll('.cmp-btn').forEach(b => {
+        const active = b.dataset.cmp === state.compareMode;
+        b.className = `cmp-btn px-3 py-1.5 rounded-lg text-xs font-bold transition ${active ? 'bg-navy-900 text-white' : 'text-navy-900 hover:bg-stone-200'}`;
+      });
+      const disp = document.getElementById('compare-display');
+      if (state.compareMode === 'ghishawa') {
+        disp.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold text-gold-700 bg-gold-100 px-2.5 py-1 rounded-full">المبتدأ نكرة → يتأخر المبتدأ ويتقدم الخبر</span>
+              <div class="font-quran text-3xl font-bold text-navy-900 mt-3">
+                <span class="bg-teal-100 text-teal-900 px-2 rounded-lg">وَعَلَىٰ أَبْصَارِهِمْ</span>
+                <span class="bg-gold-100 text-gold-900 px-2 rounded-lg mr-1">غِشَاوَةٌ</span>
+              </div>
+            </div>
+            <div class="text-xs sm:text-sm space-y-1.5 bg-white p-3.5 rounded-xl border border-stone-200">
+              <div><strong class="text-teal-700">على أبصارهم:</strong> شبه جملة في محل رفع <strong>خبر مقدم</strong>.</div>
+              <div><strong class="text-gold-700">غشاوةٌ:</strong> <strong>مبتدأ مؤخر</strong> مرفوع بالضمة (لأنه نكرة).</div>
+            </div>
+          </div>
+        `;
+      } else {
+        disp.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold text-teal-700 bg-teal-100 px-2.5 py-1 rounded-full">المبتدأ معرفة → يبقى متقدماً في أول الجملة</span>
+              <div class="font-quran text-3xl font-bold text-navy-900 mt-3">
+                <span class="bg-gold-100 text-gold-900 px-2 rounded-lg">وَالرَّكْبُ</span>
+                <span class="bg-teal-100 text-teal-900 px-2 rounded-lg mr-1">أَسْفَلَ مِنكُمْ</span>
+              </div>
+            </div>
+            <div class="text-xs sm:text-sm space-y-1.5 bg-white p-3.5 rounded-xl border border-stone-200">
+              <div><strong class="text-gold-700">الركبُ:</strong> <strong>مبتدأ مرفوع</strong> بالضمة (بقي في أوله لأنه معرفة).</div>
+              <div><strong class="text-teal-700">أسفلَ:</strong> ظرف مكان، وشبه الجملة في محل رفع <strong>خبر</strong>.</div>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    // ==================== RENDER: QUIZ ====================
+    function renderQuiz() {
+      const stage = document.getElementById('quiz-stage');
+      const total = QUIZ_QUESTIONS.length;
+      const answeredCount = Object.keys(state.quizAnswers).length;
+      const correctCount = Object.entries(state.quizAnswers).filter(([i, a]) => QUIZ_QUESTIONS[i].answer === a).length;
+
+      document.getElementById('quiz-live-score').textContent = `${correctCount} / ${total}`;
+      document.getElementById('quiz-streak').textContent = `${state.quizStreak} 🔥`;
+
+      if (state.quizFinished) {
+        const pct = Math.round((correctCount / total) * 100);
+        if (state.quizBest === null || correctCount > state.quizBest) {
+          state.quizBest = correctCount;
+          saveState();
+          updateProgressUI();
+        }
+        const wrongList = QUIZ_QUESTIONS.map((q, i) => ({ q, i, picked: state.quizAnswers[i] })).filter(x => x.picked !== x.q.answer);
+
+        stage.innerHTML = `
+          <div class="text-center space-y-4 py-4">
+            <div class="w-16 h-16 mx-auto rounded-2xl ${pct >= 75 ? 'bg-teal-100 text-teal-700' : 'bg-gold-100 text-gold-700'} flex items-center justify-center">
+              <i data-lucide="${pct >= 75 ? 'trophy' : 'refresh-cw'}" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-navy-900">${pct >= 85 ? 'ممتازة! أتقنتِ المحاضرة تماماً' : pct >= 60 ? 'أداء رائع جداً!' : 'بداية موفقة — راجعي النقاط التالية'}</h3>
+            <p class="text-stone-600 text-sm">حصلتِ على <strong class="text-navy-900">${correctCount}</strong> من <strong class="text-navy-900">${total}</strong> (${pct}%)</p>
+            <div class="flex flex-wrap justify-center gap-3 pt-2">
+              <button type="button" id="quiz-retry-btn" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition">إعادة الاختبار كاملاً</button>
+              <button type="button" data-go="lab" class="px-5 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 font-bold text-sm transition">العودة للمختبر الإعرابي</button>
+            </div>
+          </div>
+          ${wrongList.length ? `
+            <div class="mt-6 pt-6 border-t border-stone-200 space-y-3">
+              <h4 class="font-extrabold text-navy-900 text-sm">مراجعة الأسئلة التي أخطأتِ فيها (${wrongList.length}):</h4>
+              ${wrongList.map(w => `
+                <div class="bg-red-50/50 border border-red-200 rounded-xl p-4 space-y-1.5 text-xs sm:text-sm">
+                  <div class="font-bold text-navy-900">${w.q.q}</div>
+                  <div class="text-red-700">إجابتك: ${w.q.options[w.picked]}</div>
+                  <div class="text-teal-800 font-bold">الإجابة الصحيحة: ${w.q.options[w.q.answer]}</div>
+                  <div class="text-stone-600">${w.q.explain}</div>
+                </div>
+              `).join('')}
+            </div>
+          ` : ''}
+        `;
+        document.getElementById('quiz-retry-btn')?.addEventListener('click', () => {
+          state.quizIndex = 0;
+          state.quizAnswers = {};
+          state.quizStreak = 0;
+          state.quizFinished = false;
+          renderQuiz();
+        });
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      const q = QUIZ_QUESTIONS[state.quizIndex];
+      const picked = state.quizAnswers[state.quizIndex];
+      const isAnswered = picked !== undefined;
+      const pct = Math.round(((state.quizIndex + (isAnswered ? 1 : 0)) / total) * 100);
+
+      stage.innerHTML = `
+        <div class="space-y-6">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs font-bold text-stone-500">
+              <span>سؤال ${state.quizIndex + 1} من ${total}</span>
+              <span>${pct}%</span>
+            </div>
+            <div class="w-full h-2.5 bg-stone-100 rounded-full overflow-hidden">
+              <div class="h-full bg-teal-600 rounded-full transition-all duration-300" style="width:${pct}%"></div>
+            </div>
+          </div>
+
+          <h3 class="text-lg sm:text-xl font-extrabold text-navy-900 leading-relaxed">${q.q}</h3>
+
+          <div class="grid gap-3">
+            ${q.options.map((opt, oi) => {
+              let cls = 'border-stone-200 bg-white hover:bg-navy-50 text-navy-900';
+              if (isAnswered) {
+                if (oi === q.answer) cls = 'border-teal-500 bg-teal-50 text-teal-900 ring-2 ring-teal-200';
+                else if (oi === picked) cls = 'border-red-400 bg-red-50 text-red-900';
+                else cls = 'border-stone-200 bg-stone-50 text-stone-400';
+              }
+              return `
+                <button type="button" data-qopt="${oi}" ${isAnswered ? 'disabled' : ''} class="text-right px-4 py-3.5 rounded-xl border-2 font-bold text-sm sm:text-base transition flex items-center justify-between gap-2 ${cls}">
+                  <span>${opt}</span>
+                  ${isAnswered && oi === q.answer ? '<i data-lucide="check-circle-2" class="w-5 h-5 text-teal-600 shrink-0"></i>' : ''}
+                  ${isAnswered && oi === picked && oi !== q.answer ? '<i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0"></i>' : ''}
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          ${isAnswered ? `
+            <div class="rounded-xl p-4 border ${picked === q.answer ? 'bg-teal-50 border-teal-200 text-teal-900' : 'bg-gold-50 border-gold-200 text-gold-900'} text-sm leading-relaxed">
+              <strong>${picked === q.answer ? 'إجابة صحيحة! ' : 'تنبيه وتصحيح: '}</strong>${q.explain}
+            </div>
+            <div class="flex justify-end">
+              <button type="button" id="quiz-next-btn" class="px-6 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition inline-flex items-center gap-2">
+                <span>${state.quizIndex === total - 1 ? 'عرض النتيجة النهائية' : 'السؤال التالي'}</span>
+                <i data-lucide="arrow-left" class="w-4 h-4"></i>
+              </button>
+            </div>
+          ` : ''}
+        </div>
+      `;
+
+      document.getElementById('quiz-next-btn')?.addEventListener('click', () => {
+        if (state.quizIndex < total - 1) {
+          state.quizIndex++;
+        } else {
+          state.quizFinished = true;
+          const finalCorrect = Object.entries(state.quizAnswers).filter(([i, a]) => QUIZ_QUESTIONS[i].answer === a).length;
+          if (finalCorrect / total >= 0.75 && typeof confetti === 'function') {
+            confetti({ particleCount: 90, spread: 70, origin: { y: 0.6 } });
+          }
+        }
+        renderQuiz();
+      });
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== QUICK GUIDE DRAWER ====================
+    function renderGuide() {
+      document.getElementById('guide-content').innerHTML = QUICK_GUIDE.map(g => `
+        <div class="bg-cream rounded-xl p-4 border border-stone-200 space-y-1.5">
+          <h4 class="font-extrabold text-navy-900 text-sm">${g.title}</h4>
+          <p class="text-xs text-stone-700 leading-relaxed whitespace-pre-line">${g.body}</p>
+        </div>
+      `).join('');
+    }
+
+    function openGuide() {
+      const bd = document.getElementById('guide-backdrop');
+      const pn = document.getElementById('guide-panel');
+      bd.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        bd.classList.remove('opacity-0');
+        pn.classList.remove('-translate-x-full');
+      });
+    }
+
+    function closeGuide() {
+      const bd = document.getElementById('guide-backdrop');
+      const pn = document.getElementById('guide-panel');
+      bd.classList.add('opacity-0');
+      pn.classList.add('-translate-x-full');
+      setTimeout(() => bd.classList.add('hidden'), 260);
+    }
+
+    // ==================== GLOBAL EVENT DELEGATION ====================
+    document.addEventListener('click', (e) => {
+      const tabBtn = e.target.closest('[data-tab]');
+      if (tabBtn) { switchTab(tabBtn.dataset.tab); return; }
+
+      const goBtn = e.target.closest('[data-go]');
+      if (goBtn) { switchTab(goBtn.dataset.go, goBtn.dataset.sub); return; }
+
+      const mubBtn = e.target.closest('[data-mub]');
+      if (mubBtn) { state.mubSub = mubBtn.dataset.mub; renderMubtada(); return; }
+
+      const khBtn = e.target.closest('[data-kh]');
+      if (khBtn) { state.khSub = khBtn.dataset.kh; renderKhabar(); return; }
+
+      const convBtn = e.target.closest('[data-toggle-muawwal]');
+      if (convBtn) {
+        const idx = convBtn.dataset.toggleMuawwal;
+        state.muawwalConverted[idx] = !state.muawwalConverted[idx];
+        renderMubtada();
+        return;
+      }
+
+      if (e.target.closest('#toggle-connectors-btn')) {
+        state.showConnectors = !state.showConnectors;
+        renderKhabar();
+        return;
+      }
+
+      const kparseBtn = e.target.closest('[data-toggle-kparse]');
+      if (kparseBtn) {
+        const k = kparseBtn.dataset.toggleKparse;
+        state.showFullKhabar[k] = !state.showFullKhabar[k];
+        renderKhabar();
+        return;
+      }
+
+      const openLabBtn = e.target.closest('[data-open-lab]');
+      if (openLabBtn) {
+        state.labFilter = 'all';
+        state.labSelectedId = openLabBtn.dataset.openLab;
+        selectedWordIdx = 0;
+        switchTab('lab');
+        return;
+      }
+
+      const filterBtn = e.target.closest('[data-filter]');
+      if (filterBtn) {
+        state.labFilter = filterBtn.dataset.filter;
+        selectedWordIdx = 0;
+        renderLab();
+        return;
+      }
+
+      const labItem = e.target.closest('[data-lab-id]');
+      if (labItem) {
+        state.labSelectedId = labItem.dataset.labId;
+        selectedWordIdx = 0;
+        renderLab();
+        return;
+      }
+
+      const wordChip = e.target.closest('[data-word-idx]');
+      if (wordChip) {
+        selectedWordIdx = parseInt(wordChip.dataset.wordIdx, 10);
+        if (!state.parsedSentences.includes(state.labSelectedId)) {
+          state.parsedSentences.push(state.labSelectedId);
+          saveState();
+          updateProgressUI();
+        }
+        renderLab();
+        return;
+      }
+
+      const cmpBtn = e.target.closest('[data-cmp]');
+      if (cmpBtn) {
+        state.compareMode = cmpBtn.dataset.cmp;
+        renderCompare();
+        return;
+      }
+
+      const qoptBtn = e.target.closest('[data-qopt]');
+      if (qoptBtn && state.quizAnswers[state.quizIndex] === undefined) {
+        const oi = parseInt(qoptBtn.dataset.qopt, 10);
+        state.quizAnswers[state.quizIndex] = oi;
+        if (QUIZ_QUESTIONS[state.quizIndex].answer === oi) state.quizStreak++;
+        else state.quizStreak = 0;
+        renderQuiz();
+        return;
+      }
+    });
+
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+      document.getElementById('mobile-nav').classList.toggle('hidden');
+    });
+    document.getElementById('open-guide-btn')?.addEventListener('click', openGuide);
+    document.getElementById('close-guide-btn')?.addEventListener('click', closeGuide);
+    document.getElementById('guide-backdrop')?.addEventListener('click', (e) => {
+      if (e.target.id === 'guide-backdrop') closeGuide();
+    });
+
+    // Init
+    renderGuide();
+    updateProgressUI();
+    if (window.lucide) lucide.createIcons();
+  </script>
+
+<div id="nahw-chrome-foot"><div class="nf-in">
+<span class="nf-btn nf-off">→ الدرس السابق</span>
+<a class="nf-btn nf-main" href="index.html">كل الدروس</a>
+<a class="nf-btn" href="lesson-2.html">الدرس التالي: الجملة الفعلية والفاعل وأحكامه، ومراجعة أنواع الخبر ←</a>
+</div><div class="nf-credit">محتوى الدروس من محاضرات م. عزة فكري — مادة النحو، الفرقة الثانية</div></div>
+</body></html>
