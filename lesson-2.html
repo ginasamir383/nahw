@@ -1990,7 +1990,7 @@
 
       const state = {
         activeTab: "overview",
-        visitedTabs: { overview: true },
+        visitedTabs: {},
         parsedIds: {},
         labFilter: "all",
         labSearch: "",
@@ -2011,7 +2011,7 @@
           const saved = JSON.parse(raw);
           if (saved && typeof saved === "object") {
             if (saved.visitedTabs && typeof saved.visitedTabs === "object") {
-              state.visitedTabs = Object.assign({ overview: true }, saved.visitedTabs);
+              state.visitedTabs = Object.assign({}, saved.visitedTabs);
             }
             if (saved.parsedIds && typeof saved.parsedIds === "object") {
               state.parsedIds = saved.parsedIds;
