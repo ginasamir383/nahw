@@ -1,0 +1,2977 @@
+<html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الجملة الفعلية والفاعل وأحكامه، ومراجعة أنواع الخبر — دروس النحو</title>
+  <style>
+    :root {
+      --bg: #f8f5ef;
+      --surface: #ffffff;
+      --surface-soft: #f2ece1;
+      --surface-emerald: #edf6f1;
+      --surface-amber: #fdf5e7;
+      --surface-rose: #fbeeed;
+      --primary: #0f5132;
+      --primary-light: #197248;
+      --primary-dark: #0a3622;
+      --accent: #b45309;
+      --accent-light: #d97706;
+      --danger: #b42318;
+      --text: #1f2924;
+      --text-muted: #52615a;
+      --border: #dfd6c7;
+      --shadow-sm: 0 2px 8px rgba(15, 81, 50, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 81, 50, 0.09);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font-sans: "Segoe UI", Tahoma, "Arabic Typesetting", "Noto Sans Arabic", Arial, sans-serif;
+      --font-quran: "Traditional Arabic", "Amiri", "Scheherazade New", "Noto Naskh Arabic", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    /* Header & Hero */
+    .top-header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, var(--primary-light) 100%);
+      color: #ffffff;
+      padding: 20px 16px 24px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 4px solid var(--accent-light);
+    }
+
+    .top-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 12% 20%, rgba(255,255,255,0.08) 0%, transparent 40%),
+                        radial-gradient(circle at 88% 80%, rgba(217,119,6,0.18) 0%, transparent 45%);
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-title {
+      font-size: clamp(1.5rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 650px;
+    }
+
+    .hero-meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .meta-pill {
+      background: rgba(0, 0, 0, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 4px 11px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      color: #fdf5e7;
+    }
+
+    .progress-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 12px 16px;
+      min-width: 220px;
+      backdrop-filter: blur(6px);
+    }
+
+    .progress-box-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .progress-track {
+      height: 8px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #fbbf24, #fde68a);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .progress-stats {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.88);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* Navigation Tabs */
+    .nav-shell {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 0;
+      scrollbar-width: thin;
+    }
+
+    .nav-tab {
+      flex: 0 0 auto;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-tab:hover {
+      background: var(--surface-soft);
+      color: var(--primary);
+    }
+
+    .nav-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-tab .tab-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      display: inline-block;
+    }
+
+    .nav-tab.visited .tab-dot {
+      background: #d97706;
+    }
+
+    .nav-tab.active .tab-dot {
+      background: #fde68a;
+    }
+
+    /* Main Content */
+    main {
+      padding: 24px 0 48px;
+    }
+
+    .section-panel {
+      display: none;
+      animation: fadeUp 0.28s ease;
+    }
+
+    .section-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-head {
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .section-head h2 {
+      font-size: 1.45rem;
+      color: var(--primary-dark);
+      font-weight: 800;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-top: 2px;
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+
+    .card-emerald {
+      background: var(--surface-emerald);
+      border-color: #b7dec9;
+    }
+
+    .card-amber {
+      background: var(--surface-amber);
+      border-color: #f0d39a;
+    }
+
+    .card-rose {
+      background: var(--surface-rose);
+      border-color: #ecc5c2;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid-auto {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 820px) {
+      .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .progress-box {
+        width: 100%;
+      }
+    }
+
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-amber .card-title { color: #92400e; }
+    .card-rose .card-title { color: #912018; }
+
+    .quran-text {
+      font-family: var(--font-quran);
+      font-size: 1.48rem;
+      line-height: 1.9;
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .badge-green { background: #d1fae5; color: #065f46; }
+    .badge-amber { background: #fef3c7; color: #92400e; }
+    .badge-blue { background: #dbeafe; color: #1e40af; }
+    .badge-purple { background: #ede9fe; color: #5b21b6; }
+    .badge-red { background: #fee2e2; color: #991b1b; }
+    .badge-gray { background: #ece7dc; color: #475569; }
+
+    /* Interactive Mind Map */
+    .mindmap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      padding: 12px 0;
+    }
+
+    .mm-node {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 18px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-weight: 700;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mm-node:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary-light);
+      box-shadow: var(--shadow-md);
+    }
+
+    .mm-node.selected {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary-dark);
+    }
+
+    .mm-node.root {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #ffffff;
+      border-color: var(--accent-light);
+      min-width: 240px;
+      font-size: 1.12rem;
+    }
+
+    .mm-connector {
+      width: 2px;
+      height: 18px;
+      background: var(--accent-light);
+    }
+
+    .mm-branches {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      width: 100%;
+    }
+
+    @media (max-width: 680px) {
+      .mm-branches {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .mm-branch-box {
+      background: var(--surface-soft);
+      border: 1px dashed #c8beaa;
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .mm-subgrid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .mm-detail-panel {
+      margin-top: 14px;
+      background: var(--surface-emerald);
+      border: 1px solid #b7dec9;
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-emerald);
+    }
+
+    .btn-amber {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-amber:hover {
+      background: var(--accent-light);
+    }
+
+    .btn-sm {
+      padding: 5px 12px;
+      font-size: 0.82rem;
+    }
+
+    /* Toggle Pills */
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Parsing Lab Cards */
+    .parse-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .parse-card.parsed {
+      border-color: #6ab58d;
+    }
+
+    .parse-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .word-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 4px 0;
+    }
+
+    .word-chip {
+      font-family: var(--font-quran);
+      font-size: 1.38rem;
+      font-weight: 700;
+      background: var(--surface-soft);
+      border: 2px solid var(--border);
+      color: var(--primary-dark);
+      padding: 4px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .word-chip:hover {
+      border-color: var(--primary-light);
+      background: var(--surface-emerald);
+    }
+
+    .word-chip.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary-dark);
+    }
+
+    .word-chip.subject-chip {
+      border-bottom: 4px solid #0f5132;
+    }
+
+    .word-chip.warn-chip {
+      border-bottom: 4px solid #b45309;
+    }
+
+    .parse-word-detail {
+      background: var(--surface-emerald);
+      border: 1px solid #b7dec9;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+    }
+
+    .parse-full-list {
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .parse-full-list.open {
+      display: flex;
+    }
+
+    .parse-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--bg);
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    .parse-row strong {
+      color: var(--primary-dark);
+      min-width: 78px;
+    }
+
+    .teacher-note {
+      background: var(--surface-amber);
+      border-right: 4px solid var(--accent);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.87rem;
+      color: #78350f;
+    }
+
+    /* Transformer */
+    .transformer-stage {
+      background: linear-gradient(180deg, #ffffff 0%, #f5f0e6 100%);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      text-align: center;
+    }
+
+    .transformer-sentence {
+      font-family: var(--font-quran);
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      color: var(--primary-dark);
+      font-weight: 700;
+      margin: 14px 0 10px;
+    }
+
+    .token-box-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .token-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 16px;
+      min-width: 140px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .token-box .tok-word {
+      font-family: var(--font-quran);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .token-box .tok-role {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .token-box .tok-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .wrong-banner {
+      background: var(--surface-rose);
+      border: 1px solid #ecc5c2;
+      color: var(--danger);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-top: 12px;
+      font-size: 0.92rem;
+      text-align: right;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+    }
+
+    th, td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      vertical-align: top;
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: var(--surface-emerald);
+      color: var(--primary-dark);
+      font-weight: 800;
+    }
+
+    /* Practice Items */
+    .practice-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .practice-feedback {
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .practice-feedback.ok {
+      display: block;
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .practice-feedback.err {
+      display: block;
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    /* Quiz */
+    .quiz-option {
+      display: block;
+      width: 100%;
+      text-align: right;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--surface-emerald);
+    }
+
+    .quiz-option.correct {
+      border-color: #059669;
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .quiz-option.wrong {
+      border-color: #dc2626;
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .quiz-option:disabled {
+      cursor: default;
+    }
+
+    /* Step Footer Navigation */
+    .section-footer-nav {
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      padding: 18px 16px 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 4px;
+      display: inline-block;
+    }
+
+    .search-input {
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      font-size: 0.9rem;
+      color: var(--text);
+      min-width: 220px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 81, 50, 0.12);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .maqsour-chip {
+      font-family: var(--font-quran);
+      font-size: 1.35rem;
+      font-weight: 700;
+      background: #ffffff;
+      border: 1px solid #d5b47c;
+      color: #78350f;
+      padding: 2px 14px;
+      border-radius: 10px;
+    }
+
+    .mafool-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 12px;
+    }
+  </style>
+<meta name="description" content="الفعل والفاعل وصور الفاعل، مختبر إعراب قرآني في ١٩ مثالاً، أحكام الفاعل ومحوّل الجمل، ومراجعة أنواع الخبر."><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230f3b2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23c8a24a%27 font-family=%27serif%27%3Eن%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style id="nahw-chrome">
+  :root{--nahw-green:#0f3b2e;--nahw-green-2:#14523f;--nahw-gold:#c8a24a;--nahw-cream:#f7f1e6;--nahw-ink:#1e2a24;}
+  #nahw-chrome-bar,#nahw-chrome-foot,#nahw-chrome-bar *,#nahw-chrome-foot *{box-sizing:border-box;}
+  #nahw-chrome-bar{background:#fffdf8;border-bottom:1px solid #e6dcc8;font-family:Cairo,"Segoe UI",system-ui,sans-serif;direction:rtl;}
+  #nahw-chrome-bar .nb-in{max-width:1180px;margin:0 auto;padding:9px 16px;display:flex;align-items:center;gap:12px;}
+  #nahw-chrome-bar .nb-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--nahw-green);font-weight:800;font-size:15px;line-height:1;}
+  #nahw-chrome-bar .nb-mark{width:28px;height:28px;border-radius:9px;background:var(--nahw-green);color:var(--nahw-gold);display:flex;align-items:center;justify-content:center;font-family:Amiri,serif;font-size:16px;font-weight:700;}
+  #nahw-chrome-bar .nb-sub{color:#7b6f5c;font-size:12px;font-weight:600;margin-inline-start:2px;}
+  #nahw-chrome-bar .nb-spacer{flex:1;}
+  #nahw-chrome-bar .nb-link{text-decoration:none;color:var(--nahw-green);font-size:13px;font-weight:700;border:1px solid #d9cdb4;border-radius:999px;padding:6px 13px;white-space:nowrap;transition:.15s;}
+  #nahw-chrome-bar .nb-link:hover{background:var(--nahw-cream);border-color:var(--nahw-gold);}
+  #nahw-chrome-foot{background:var(--nahw-cream);border-top:1px solid #e6dcc8;font-family:Cairo,"Segoe UI",system-ui,sans-serif;direction:rtl;margin-top:36px;padding:26px 16px 30px;}
+  #nahw-chrome-foot .nf-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;}
+  #nahw-chrome-foot .nf-btn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:14px;font-weight:700;border-radius:12px;padding:11px 18px;border:1px solid #d9cdb4;background:#fffdf8;color:var(--nahw-green);transition:.15s;}
+  #nahw-chrome-foot .nf-btn:hover{border-color:var(--nahw-gold);transform:translateY(-1px);}
+  #nahw-chrome-foot .nf-main{background:var(--nahw-green);color:#f7f1e6;border-color:var(--nahw-green);}
+  #nahw-chrome-foot .nf-main:hover{background:var(--nahw-green-2);}
+  #nahw-chrome-foot .nf-off{opacity:.35;pointer-events:none;}
+  #nahw-chrome-foot .nf-credit{max-width:1180px;margin:16px auto 0;text-align:center;color:#8a7d68;font-size:12px;}
+  @media (max-width:520px){
+    #nahw-chrome-bar .nb-sub{display:none;}
+    #nahw-chrome-foot .nf-btn{font-size:13px;padding:10px 13px;}
+  }
+</style>
+</head>
+<body>
+<div id="nahw-chrome-bar"><div class="nb-in">
+  <a class="nb-brand" href="index.html"><span class="nb-mark">ن</span><span>دروس النحو</span></a>
+  <span class="nb-sub">م. عزة فكري · الفرقة الثانية</span>
+  <span class="nb-spacer"></span>
+  <a class="nb-link" href="index.html">كل الدروس</a>
+</div></div>
+
+  <header class="top-header">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          <span>منصة شرح تفاعلية شاملة لمحتوى المحاضرة</span>
+        </div>
+        <h1 class="hero-title">الجملة الفعلية والفاعل وأحكامه — ومراجعة أنواع الخبر</h1>
+        <p class="hero-subtitle">شرح مبسط وتفاعلي لكل قاعدة ومثال قرآني وتنبيه وتدريب ورد في المحاضرة، تحت قاعدة واحدة: <strong>«الإعراب فرع المعنى»</strong>.</p>
+        <div class="hero-meta-grid">
+          <span class="meta-pill">المادة: نحو</span>
+          <span class="meta-pill">الفرقة الثانية</span>
+          <span class="meta-pill">م. عزة فكري</span>
+          <span class="meta-pill">السبت ٢ ظهراً</span>
+        </div>
+      </div>
+
+      <div class="progress-box">
+        <div class="progress-box-label">
+          <span>تقدمك في الدرس</span>
+          <span id="progress-pct">40%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill" style="width: 40%;"></div>
+        </div>
+        <div class="progress-stats">
+          <span id="stat-tabs">الأقسام: 6/6</span>
+          <span id="stat-parsed">الإعراب: 0/19</span>
+          <span id="stat-quiz">الاختبار: —</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-shell" aria-label="أقسام المنصة">
+    <div class="container">
+      <div class="nav-tabs" id="nav-tabs">
+        <button class="nav-tab visited" data-tab="overview"><span class="tab-dot"></span>خريطة الدرس</button>
+        <button class="nav-tab visited" data-tab="subject"><span class="tab-dot"></span>الجملة الفعلية والفاعل</button>
+        <button class="nav-tab visited" data-tab="lab"><span class="tab-dot"></span>مختبر الإعراب (١٩ مثالاً)</button>
+        <button class="nav-tab visited" data-tab="rules"><span class="tab-dot"></span>أحكام الفاعل ومحول الجمل</button>
+        <button class="nav-tab visited" data-tab="nominal"><span class="tab-dot"></span>أنواع الخبر ومراجعته</button>
+        <button class="nav-tab active visited" data-tab="quiz"><span class="tab-dot"></span>الاختبار التفاعلي</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: OVERVIEW & MIND MAP -->
+    <section class="section-panel" id="panel-overview">
+      <div class="section-head">
+        <div>
+          <h2>مرحباً بك في خريطة الدرس</h2>
+          <p>ابدأ بفهم الفكرة الكلية، ثم اضغط على أي عنصر في الخريطة التفاعلية للانتقال إلى شرحه وأمثلته.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-amber">
+          <div class="card-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+            القاعدة الذهبية في المحاضرة
+          </div>
+          <p class="quran-text" style="color:#92400e; margin-bottom:6px;">«الإعرابُ فرعُ المعنى»</p>
+          <p>لا تتسرع أبداً في الحكم على أي اسم أو ضمير متصل بالفعل بأنه فاعل قبل أن تفهم معنى الجملة كاملاً. اسأل نفسك دائماً: <strong>من الذي قام بالفعل أو أُسند إليه الفعل؟</strong></p>
+        </div>
+
+        <div class="card card-emerald">
+          <div class="card-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            ما هي الجملة؟
+          </div>
+          <p>هي الكلام الذي يتركب من <strong>كلمتين أو أكثر</strong> وله معنى مفيد مستقل، أي تعطي فائدة فعلية تقوم على مقصود الكلام.</p>
+          <p class="muted" style="margin-top:6px;">أمثلة الشريحة: <strong style="color:var(--primary-dark);">النصر قريب</strong> — <strong style="color:var(--primary-dark);">أحب التواضع</strong></p>
+          <p class="muted" style="margin-top:4px; font-size:0.84rem;"><em>تنبيه:</em> المقصود في علم النحو ليس كثرة الكلمات، بل تحقق الإفادة بأقل الكلمات لتصبح الجملة مستقلة.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="6" height="6" rx="1"></rect><rect x="15" y="3" width="6" height="6" rx="1"></rect><rect x="9" y="15" width="6" height="6" rx="1"></rect><path d="M6 9v3a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9"></path><path d="M12 13v2"></path></svg>
+          الخريطة التفاعلية لأنواع الجملة وأقسام الدرس
+        </div>
+        <p class="muted" style="margin-bottom:10px;">اضغط على أي مربع في الخريطة لعرض ملخصه وزر الانتقال المباشر.</p>
+
+        <div class="mindmap">
+          <button class="mm-node root selected" data-mm="root">الجملة العربية (نوعان لا ثالث لهما)</button>
+          <div class="mm-connector"></div>
+          <div class="mm-branches">
+            <div class="mm-branch-box">
+              <button class="mm-node" data-mm="verbal">الجملة الفعلية (تبدأ بفعل)</button>
+              <div class="mm-subgrid">
+                <button class="mm-node" data-mm="verb">١. الفعل (ماضٍ / مضارع / أمر)</button>
+                <button class="mm-node" data-mm="subject-node">٢. الفاعل (مرفوع دائماً)</button>
+                <button class="mm-node" data-mm="forms">صور الفاعل (صريح / مؤول / ضمير)</button>
+                <button class="mm-node" data-mm="rules-node">أحكام الفاعل الثلاثة</button>
+              </div>
+              <button class="mm-node" data-mm="mafool">تمهيد: المفعول به (للدرس القادم)</button>
+            </div>
+
+            <div class="mm-branch-box">
+              <button class="mm-node" data-mm="nominal-node">الجملة الاسمية (مراجعة وتأكيدات)</button>
+              <div class="mm-subgrid">
+                <button class="mm-node" data-mm="khabar-types">أنواع الخبر (مفرد / جملة / شبه جملة)</button>
+                <button class="mm-node" data-mm="nakira">تسويغ الابتداء بالنكرة (٤ مواضع)</button>
+                <button class="mm-node" data-mm="taqdeem">تقديم الخبر وجوباً وجوازاً</button>
+                <button class="mm-node" data-mm="taaddud">تعدد الخبر لمبتدأ واحد</button>
+              </div>
+              <button class="mm-node" data-mm="quiz-node">الاختبار التفاعلي الشامل (١٢ سؤالاً)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mm-detail-panel" id="mm-detail-panel">
+          <div>
+            <div class="kicker" id="mm-detail-kicker">ملخص العنصر</div>
+            <h3 id="mm-detail-title" style="color:var(--primary-dark); font-size:1.08rem;">الجملة العربية نوعان لا ثالث لهما</h3>
+            <p id="mm-detail-text" style="margin-top:4px; font-size:0.93rem;">إما أن تكون <strong>جملة اسمية</strong> (تبدأ باسم) أو <strong>جملة فعلية</strong> (تبدأ بفعل). في هذه المحاضرة نركّز على الجملة الفعلية والفاعل وأحكامه، ثم نراجع نقاطاً مهمة في أنواع الخبر وتقديمه.</p>
+          </div>
+          <button class="btn btn-primary btn-sm" id="mm-detail-btn">ابدأ الشرح ←</button>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="kicker">المحور الأول</span>
+          <h3 style="margin-bottom:6px;">الجملة الفعلية والفاعل</h3>
+          <p class="muted">تعريف الفاعل والفرق بين «قام بالفعل» و«أُسند إليه الفعل»، وصور الفاعل والاسم المقصور.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">المحور الثاني</span>
+          <h3 style="margin-bottom:6px;">١٩ مثالاً قرآنياً معرباً</h3>
+          <p class="muted">اضغط على أي كلمة داخل المثال لعرض إعرابها التفصيلي والتنبيهات المهمة التي ركزت عليها المعلمة.</p>
+        </div>
+        <div class="card">
+          <span class="kicker">المحور الثالث</span>
+          <h3 style="margin-bottom:6px;">الأحكام ومراجعة الخبر</h3>
+          <p class="muted">محول تفاعلي بين الفعلية والاسمية، وتمارين أنواع الخبر وتقديمه ومسـوغات الابتداء بالنكرة.</p>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <span></span>
+        <button class="btn btn-primary" data-jump="subject">التالي: الجملة الفعلية والفاعل ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: VERBAL SENTENCE & SUBJECT -->
+    <section class="section-panel" id="panel-subject">
+      <div class="section-head">
+        <div>
+          <h2>الجملة الفعلية وأركانها وصور الفاعل</h2>
+          <p>هي الجملة التي تبدأ بفعل، ويكون الفعل هو الركن الأساسي الأول، ثم تتم بالفاعل الذي يكون دائماً مرفوعاً أو في محل رفع.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-emerald">
+          <div class="card-title">الركن الأول: الفعل</div>
+          <p>ينقسم الفعل من حيث الزمن إلى ثلاثة أقسام:</p>
+          <div class="tag-row" style="margin-top:12px;">
+            <span class="badge badge-green" style="font-size:0.9rem; padding:6px 14px;">ماضٍ (مثل: قال، جاء، رجع)</span>
+            <span class="badge badge-blue" style="font-size:0.9rem; padding:6px 14px;">مضارع (مثل: يتبعون، أدعو، يبسط)</span>
+            <span class="badge badge-amber" style="font-size:0.9rem; padding:6px 14px;">أمر (مثل: كُلي، اشربي، قُل)</span>
+          </div>
+        </div>
+
+        <div class="card card-emerald">
+          <div class="card-title">الركن الثاني: الفاعل</div>
+          <p>هو <strong>الاسم الصريح أو الضمير الذي قام بالفعل أو أُسند إليه الفعل</strong>، ويكون دائماً مرفوعاً (إن كان معرباً) أو في محل رفع (إن كان مبنياً كالضمير أو الاسم الموصول).</p>
+        </div>
+      </div>
+
+      <!-- Meaning toggle: Qama bil-fi'l vs Usnida ilayhi -->
+      <div class="card">
+        <div class="card-title">توضيح مهم جداً: الفرق بين «قام بالفعل» و«أُسند إليه الفعل»</div>
+        <p class="muted" style="margin-bottom:12px;">ليس شرطاً أن يكون الفاعل إنساناً يقوم بفعلٍ بإرادته! قد يُسند الفعل إلى شيء أو معنى فيكون فاعلاً أيضاً. بدّل بين التبويبين للمقارنة:</p>
+
+        <div class="pill-group" id="agency-pills">
+          <button class="filter-pill active" data-agency="did">قام بالفعل (فاعل حقيقي)</button>
+          <button class="filter-pill" data-agency="attributed">أُسند إليه الفعل (توضيح المعلمة)</button>
+        </div>
+
+        <div id="agency-content" class="grid-auto">
+          <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px;">
+            <div class="quran-text" style="font-size:1.38rem;">قام محمدٌ</div>
+            <p class="muted" style="font-size:0.86rem; margin-top:4px;">محمد قام بالفعل بنفسه → فاعل مرفوع بالضمة.</p>
+          </div>
+        
+          <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px;">
+            <div class="quran-text" style="font-size:1.38rem;">صام محمدٌ</div>
+            <p class="muted" style="font-size:0.86rem; margin-top:4px;">محمد قام بالصيام → فاعل مرفوع بالضمة.</p>
+          </div>
+        
+          <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px;">
+            <div class="quran-text" style="font-size:1.38rem;">قال محمدٌ</div>
+            <p class="muted" style="font-size:0.86rem; margin-top:4px;">محمد قام بالقول → فاعل مرفوع بالضمة.</p>
+          </div>
+        
+          <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px;">
+            <div class="quran-text" style="font-size:1.38rem;">صلّى الفجرَ</div>
+            <p class="muted" style="font-size:0.86rem; margin-top:4px;">الفاعل ضمير مستتر تقديره (هو)، و«الفجرَ» مفعول به.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Forms of Subject -->
+      <div class="card">
+        <div class="card-title">أقسام وصور الفاعل (كما وردت في المخطط والشرح)</div>
+        <p class="muted" style="margin-bottom:14px;">تعرّف على كل صورة من صور الفاعل ومثالها من المحاضرة:</p>
+
+        <div class="grid-auto">
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-green">١. اسم صريح (ظاهر)</span>
+            <p style="margin-top:8px; font-weight:700;">مفرد / مثنى / جمع مذكر سالم / مقصور / الأسماء الخمسة</p>
+            <p class="muted" style="margin-top:4px;">مثل: «قال <strong>نوحٌ</strong>»، «قال <strong>رجلانِ</strong>»، «قد أفلح <strong>المؤمنون</strong>»، «رجع <strong>موسى</strong>»، «قال لهم <strong>أخوهم</strong>».</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-gray">٢. اسم مؤول (مصدر مؤول)</span>
+            <p style="margin-top:8px; font-weight:700;">(أنْ + الفعل) أو (ما + الفعل)</p>
+            <p class="muted" style="margin-top:4px;">ذُكر في مخطط الدرس إجمالاً كأحد أقسام الفاعل، وأشارت المعلمة أنه لم يُشرح بالتفصيل في هذه المحاضرة.</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-blue">٣. ضمير بارز متصل</span>
+            <p style="margin-top:8px; font-weight:700;">ضمائر الرفع المتصلة الستة</p>
+            <p class="muted" style="margin-top:4px;">واو الجماعة (<strong>يتبعون</strong>)، نا الفاعلين (<strong>ضربنا</strong>)، نون النسوة (<strong>قلنَ</strong>)، ألف الاثنين (<strong>انطلقا / أتيا</strong>)، ياء المخاطبة (<strong>كلي / اشربي</strong>)، تاء الفاعل.</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-purple">٤. ضمير مستتر</span>
+            <p style="margin-top:8px; font-weight:700;">غير ظاهر في اللفظ ويُفهم من السياق</p>
+            <p class="muted" style="margin-top:4px;">تقديره: (هو، هي، أنا، نحن، أنت...). مثل: «إنما <strong>أدعو</strong> ربي» (تقديره: أنا)، «الله <strong>يبسطُ</strong> الرزقَ» (تقديره: هو).</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-amber">٥. اسم موصول</span>
+            <p style="margin-top:8px; font-weight:700;">مبني في محل رفع فاعل</p>
+            <p class="muted" style="margin-top:4px;">كما في مثال الآية: «وراودته <strong>التي</strong> هو في بيتها» — <strong>التي</strong>: اسم موصول مبني في محل رفع فاعل.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Maqsour Spotlight -->
+      <div class="card card-amber">
+        <div class="card-title">إضاءة خاصة من المحاضرة: الاسم المقصور</div>
+        <p>هو الاسم الذي ينتهي بـ <strong>ألف لازمة (لينة)</strong>، ويُرفع بـ <strong>الضمة المقدرة للتعذر</strong> (كما في «ولما رجع موسى إلى قومه»).</p>
+        <p class="muted" style="margin-top:6px;">الأمثلة التي ذكرتها المعلمة (وستشرح الفرق بين المقصور والمنقوص لاحقاً):</p>
+        <div class="tag-row" style="margin-top:10px;">
+          <span class="maqsour-chip">موسى</span>
+          <span class="maqsour-chip">هدى</span>
+          <span class="maqsour-chip">فتى</span>
+          <span class="maqsour-chip">بشرى</span>
+          <span class="maqsour-chip">سكارى</span>
+          <span class="maqsour-chip">نصارى</span>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn btn-outline" data-jump="overview">→ السابق: خريطة الدرس</button>
+        <button class="btn btn-primary" data-jump="lab">التالي: مختبر الإعراب (١٩ مثالاً) ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 3: QURANIC PARSING LAB -->
+    <section class="section-panel" id="panel-lab">
+      <div class="section-head">
+        <div>
+          <h2>مختبر الإعراب القرآني (جميع أمثلة المحاضرة — ١٩ مثالاً)</h2>
+          <p>اضغط على أي كلمة داخل المثال لعرض إعرابها الفوري، أو اضغط «الإعراب الكامل» لمراجعة جميع الأركان والتنبيهات.</p>
+        </div>
+        <input type="text" id="lab-search" class="search-input" placeholder="ابحث في الأمثلة (مثل: موسى، جاءك، فتيان)...">
+      </div>
+
+      <div class="grid-2" style="margin-bottom:14px;">
+        <div class="teacher-note" style="padding:12px 16px;">
+          <strong>تنبيه ١:</strong> الفاعل لا بد وأن يأتي بعد الفعل مباشرة أو بينهما فاصل (مثل مفعول به أو جار ومجرور)، <strong>ولكنه أبداً لا يأتي قبل الفعل</strong>.
+        </div>
+        <div class="teacher-note" style="padding:12px 16px;">
+          <strong>تنبيه ٢:</strong> إن لم يظهر الفاعل بعد الفعل مباشرة أو فُصل بينهما فاصل، فلا تقل إن الفاعل ضمير مستتر <strong>إلا إذا انتهى الكلام ولم تجد له صورة ظاهرة</strong>.
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px;">
+        <div class="pill-group" id="lab-filters" style="margin-bottom:0;">
+          <button class="filter-pill active" data-filter="all">الكل (١٩)</button>
+          <button class="filter-pill" data-filter="explicit">اسم صريح</button>
+          <button class="filter-pill" data-filter="connected">ضمير متصل</button>
+          <button class="filter-pill" data-filter="hidden">ضمير مستتر</button>
+          <button class="filter-pill" data-filter="relative">اسم موصول</button>
+          <button class="filter-pill" data-filter="warning">تنبيهات مهمة</button>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-outline btn-sm" id="btn-expand-all">إظهار كل الإعرابات</button>
+          <button class="btn btn-outline btn-sm" id="btn-collapse-all">إخفاء الكل</button>
+        </div>
+      </div>
+
+      <div id="lab-grid" class="grid-2">
+            <article class="parse-card " id="parse-card-1">
+              <div class="parse-card-top">
+                <span class="badge badge-green">اسم صريح (مفرد)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="1">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«قال نوحٌ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="1" data-wi="0">قال</button><button class="word-chip subject-chip" data-ex="1" data-wi="1">نوحٌ</button></div>
+              <div class="parse-word-detail" id="pwd-1">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-1">
+                
+            <div class="parse-row"><strong>قال:</strong><span>فعل ماضٍ مبني على الفتح (لم يتصل به شيء).</span></div>
+          
+            <div class="parse-row"><strong>نوحٌ:</strong><span>فاعل مرفوع وعلامة رفعه الضمة الظاهرة (اسم صريح مفرد).</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-2">
+              <div class="parse-card-top">
+                <span class="badge badge-green">مما أُسند إليه الفعل</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="2">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«وقل جاء الحقُّ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="2" data-wi="0">جاء</button><button class="word-chip subject-chip" data-ex="2" data-wi="1">الحقُّ</button></div>
+              <div class="parse-word-detail" id="pwd-2">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-2">
+                
+            <div class="parse-row"><strong>جاء:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>الحقُّ:</strong><span>فاعل مرفوع وعلامة رفعه الضمة الظاهرة (أُسند إليه الفعل).</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-3">
+              <div class="parse-card-top">
+                <span class="badge badge-green">اسم صريح (مثنى)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="3">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«قال رجلانِ» (سورة المائدة)</div>
+              <div class="word-chips"><button class="word-chip " data-ex="3" data-wi="0">قال</button><button class="word-chip subject-chip" data-ex="3" data-wi="1">رجلانِ</button></div>
+              <div class="parse-word-detail" id="pwd-3">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-3">
+                
+            <div class="parse-row"><strong>قال:</strong><span>فعل ماضٍ مبني على الفتح (ولم يُقل «قالا» لأن الفاعل ظاهر!).</span></div>
+          
+            <div class="parse-row"><strong>رجلانِ:</strong><span>فاعل مرفوع وعلامة رفعه الألف لأنه مثنى.</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-4">
+              <div class="parse-card-top">
+                <span class="badge badge-green">اسم صريح (جمع مذكر سالم)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="4">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«قد أفلحَ المؤمنون»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="4" data-wi="0">قد</button><button class="word-chip " data-ex="4" data-wi="1">أفلحَ</button><button class="word-chip subject-chip" data-ex="4" data-wi="2">المؤمنون</button></div>
+              <div class="parse-word-detail" id="pwd-4">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-4">
+                
+            <div class="parse-row"><strong>قد:</strong><span>حرف تحقيق وتوكيد.</span></div>
+          
+            <div class="parse-row"><strong>أفلحَ:</strong><span>فعل ماضٍ مبني على الفتح (ولم يُقل «أفلحوا»!).</span></div>
+          
+            <div class="parse-row"><strong>المؤمنون:</strong><span>فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-5">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">اسم مقصور (ضمة مقدرة)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="5">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«ولما رجع موسى إلى قومه...»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="5" data-wi="0">رجع</button><button class="word-chip subject-chip" data-ex="5" data-wi="1">موسى</button><button class="word-chip " data-ex="5" data-wi="2">إلى قومه</button></div>
+              <div class="parse-word-detail" id="pwd-5">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-5">
+                
+            <div class="parse-row"><strong>رجع:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>موسى:</strong><span>فاعل مرفوع وعلامة رفعه الضمة المقدرة (للتعذر) لأنه اسم مقصور.</span></div>
+          
+            <div class="parse-row"><strong>إلى قومه:</strong><span>جار ومجرور متعلقان بالفعل «رجع».</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> الاسم المقصور آخره ألف لازمة/لينة (موسى، هدى، فتى، بشرى، سكارى، نصارى) وتُقدَّر عليه الضمة للتعذر.</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-6">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">ضمير متصل (واو الجماعة)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="6">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«الذين يتبعون الرسولَ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="6" data-wi="0">يتبعون</button><button class="word-chip subject-chip" data-ex="6" data-wi="1">واو الجماعة</button><button class="word-chip " data-ex="6" data-wi="2">الرسولَ</button></div>
+              <div class="parse-word-detail" id="pwd-6">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-6">
+                
+            <div class="parse-row"><strong>يتبعون:</strong><span>فعل مضارع مرفوع بثبوت النون لأنه من الأفعال الخمسة.</span></div>
+          
+            <div class="parse-row"><strong>واو الجماعة:</strong><span>ضمير متصل مبني في محل رفع فاعل.</span></div>
+          
+            <div class="parse-row"><strong>الرسولَ:</strong><span>مفعول به منصوب وعلامة نصبه الفتحة.</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> لا يُقال الفاعل هو «هم»؛ الفاعل هو واو الجماعة المتصلة بالفعل!</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-7">
+              <div class="parse-card-top">
+                <span class="badge badge-green">ضمير متصل (نا الفاعلين)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="7">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«فضربنا على آذانهم»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="7" data-wi="0">ضربْـ</button><button class="word-chip subject-chip" data-ex="7" data-wi="1">ـنا</button><button class="word-chip " data-ex="7" data-wi="2">على آذانهم</button></div>
+              <div class="parse-word-detail" id="pwd-7">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-7">
+                
+            <div class="parse-row"><strong>ضربْـ:</strong><span>فعل ماضٍ مبني على السكون لاتصاله بـ «نا الفاعلين».</span></div>
+          
+            <div class="parse-row"><strong>ـنا:</strong><span>ضمير متصل مبني في محل رفع فاعل.</span></div>
+          
+            <div class="parse-row"><strong>على آذانهم:</strong><span>جار ومجرور (وهم مضاف إليه).</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-8">
+              <div class="parse-card-top">
+                <span class="badge badge-green">ضمير متصل (نون النسوة)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="8">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«وقلنَ حاشَ لله»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="8" data-wi="0">قلـ</button><button class="word-chip subject-chip" data-ex="8" data-wi="1">ـنَ (نون النسوة)</button></div>
+              <div class="parse-word-detail" id="pwd-8">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-8">
+                
+            <div class="parse-row"><strong>قلـ:</strong><span>فعل ماضٍ مبني على السكون لاتصاله بنون النسوة.</span></div>
+          
+            <div class="parse-row"><strong>ـنَ (نون النسوة):</strong><span>ضمير متصل مبني في محل رفع فاعل.</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-9">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">تنبيه: عدم التسرع!</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="9">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«إذا جاءك المؤمناتُ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="9" data-wi="0">جاء</button><button class="word-chip warn-chip" data-ex="9" data-wi="1">ك (كاف الخطاب)</button><button class="word-chip subject-chip" data-ex="9" data-wi="2">المؤمناتُ</button></div>
+              <div class="parse-word-detail" id="pwd-9">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-9">
+                
+            <div class="parse-row"><strong>جاء:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>ك (كاف الخطاب):</strong><span>ضمير متصل مبني في محل نصب مفعول به.</span></div>
+          
+            <div class="parse-row"><strong>المؤمناتُ:</strong><span>فاعل مرفوع وعلامة رفعه الضمة (جمع مؤنث سالم).</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> كاف الخطاب المتصلة بالفعل دائماً في محل نصب مفعول به! لا تتسرع وتجعلها فاعلاً، فالفاعل هو «المؤمناتُ».</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-10">
+              <div class="parse-card-top">
+                <span class="badge badge-green">ضمير متصل (ياء المخاطبة)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="10">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«فكلي واشربي»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="10" data-wi="0">كُلي / اشربي</button><button class="word-chip subject-chip" data-ex="10" data-wi="1">ي (ياء المخاطبة)</button></div>
+              <div class="parse-word-detail" id="pwd-10">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-10">
+                
+            <div class="parse-row"><strong>كُلي / اشربي:</strong><span>فعل أمر مبني على حذف النون لاتصاله بياء المخاطبة.</span></div>
+          
+            <div class="parse-row"><strong>ي (ياء المخاطبة):</strong><span>ضمير متصل مبني في محل رفع فاعل في الفعلين.</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-11">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">تنبيه: تاء التأنيث</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="11">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«وجاءتْ كلُّ نفسٍ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="11" data-wi="0">جاء</button><button class="word-chip warn-chip" data-ex="11" data-wi="1">تْ (تاء التأنيث)</button><button class="word-chip subject-chip" data-ex="11" data-wi="2">كلُّ</button><button class="word-chip " data-ex="11" data-wi="3">نفسٍ</button></div>
+              <div class="parse-word-detail" id="pwd-11">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-11">
+                
+            <div class="parse-row"><strong>جاء:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>تْ (تاء التأنيث):</strong><span>حرف لا محل له من الإعراب — ليست فاعلاً!</span></div>
+          
+            <div class="parse-row"><strong>كلُّ:</strong><span>فاعل مرفوع وعلامة رفعه الضمة الظاهرة.</span></div>
+          
+            <div class="parse-row"><strong>نفسٍ:</strong><span>مضاف إليه مجرور وعلامة جره الكسرة.</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> تاء التأنيث الساكنة حرف لا محل له من الإعراب (وليست تاء الفاعل!). وما بعد «كل» يُعرب مضافاً إليه.</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-12">
+              <div class="parse-card-top">
+                <span class="badge badge-green">ضمير مستتر (أنا)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="12">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«إنما أدعو ربي»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="12" data-wi="0">أدعو</button><button class="word-chip subject-chip" data-ex="12" data-wi="1">(الفاعل المستتر)</button><button class="word-chip " data-ex="12" data-wi="2">ربي</button></div>
+              <div class="parse-word-detail" id="pwd-12">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-12">
+                
+            <div class="parse-row"><strong>أدعو:</strong><span>فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة (للثقل).</span></div>
+          
+            <div class="parse-row"><strong>(الفاعل المستتر):</strong><span>ضمير مستتر تقديره (أنا). التقدير: أدعو أنا ربي.</span></div>
+          
+            <div class="parse-row"><strong>ربي:</strong><span>مفعول به منصوب.</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-13">
+              <div class="parse-card-top">
+                <span class="badge badge-green">اسم ظاهر</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="13">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«فلما جاء السحرةُ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="13" data-wi="0">جاء</button><button class="word-chip subject-chip" data-ex="13" data-wi="1">السحرةُ</button></div>
+              <div class="parse-word-detail" id="pwd-13">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-13">
+                
+            <div class="parse-row"><strong>جاء:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>السحرةُ:</strong><span>فاعل مرفوع وعلامة رفعه الضمة الظاهرة (اسم ظاهر).</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-14">
+              <div class="parse-card-top">
+                <span class="badge badge-green">ضمير متصل (ألف الاثنين)</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="14">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«فانطلقا حتى إذا أتيا أهلَ قريةٍ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="14" data-wi="0">انطلقَـ / أتيَـ</button><button class="word-chip subject-chip" data-ex="14" data-wi="1">ألف الاثنين</button><button class="word-chip " data-ex="14" data-wi="2">أهلَ قريةٍ</button></div>
+              <div class="parse-word-detail" id="pwd-14">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-14">
+                
+            <div class="parse-row"><strong>انطلقَـ / أتيَـ:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>ألف الاثنين:</strong><span>ضمير متصل مبني في محل رفع فاعل في الفعلين.</span></div>
+          
+            <div class="parse-row"><strong>أهلَ قريةٍ:</strong><span>أهل: مفعول به منصوب. قرية: مضاف إليه.</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> ألف الاثنين في الفعلين تعود على موسى والخضر عليهما السلام.</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-15">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">تنبيه: الله مبتدأ!</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="15">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«اللهُ يبسطُ الرزقَ لمن يشاء»</div>
+              <div class="word-chips"><button class="word-chip warn-chip" data-ex="15" data-wi="0">اللهُ</button><button class="word-chip " data-ex="15" data-wi="1">يبسطُ</button><button class="word-chip subject-chip" data-ex="15" data-wi="2">(الفاعل المستتر)</button><button class="word-chip " data-ex="15" data-wi="3">الرزقَ</button></div>
+              <div class="parse-word-detail" id="pwd-15">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-15">
+                
+            <div class="parse-row"><strong>اللهُ:</strong><span>لفظ الجلالة مبتدأ مرفوع وعلامة رفعه الضمة (ليس فاعلاً!).</span></div>
+          
+            <div class="parse-row"><strong>يبسطُ:</strong><span>فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة.</span></div>
+          
+            <div class="parse-row"><strong>(الفاعل المستتر):</strong><span>ضمير مستتر تقديره (هو) يعود على لفظ الجلالة.</span></div>
+          
+            <div class="parse-row"><strong>الرزقَ:</strong><span>مفعول به منصوب. والجملة الفعلية في محل رفع خبر المبتدأ.</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> لفظ الجلالة «اللهُ» مبتدأ وليس فاعلاً لأنه جاء قبل الفعل. والفاعل ضمير مستتر تقديره (هو).</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-16">
+              <div class="parse-card-top">
+                <span class="badge badge-green">الأسماء الخمسة</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="16">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«إذ قال لهم أخوهم نوحٌ ألا تتقون»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="16" data-wi="0">قال</button><button class="word-chip " data-ex="16" data-wi="1">لهم</button><button class="word-chip subject-chip" data-ex="16" data-wi="2">أخوهم</button></div>
+              <div class="parse-word-detail" id="pwd-16">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-16">
+                
+            <div class="parse-row"><strong>قال:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>لهم:</strong><span>جار ومجرور (فاصل بين الفعل والفاعل).</span></div>
+          
+            <div class="parse-row"><strong>أخوهم:</strong><span>أخو: فاعل مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة، و«هم» ضمير متصل في محل جر مضاف إليه.</span></div>
+          
+              </div>
+              
+            </article>
+          
+            <article class="parse-card " id="parse-card-17">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">تأخر الفاعل عن المفعول به</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="17">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«ودخل معه السجنَ فتيانِ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="17" data-wi="0">دخل</button><button class="word-chip warn-chip" data-ex="17" data-wi="1">السجنَ</button><button class="word-chip subject-chip" data-ex="17" data-wi="2">فتيانِ</button></div>
+              <div class="parse-word-detail" id="pwd-17">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-17">
+                
+            <div class="parse-row"><strong>دخل:</strong><span>فعل ماضٍ مبني على الفتح.</span></div>
+          
+            <div class="parse-row"><strong>السجنَ:</strong><span>مفعول به متقدم منصوب وعلامة نصبه الفتحة.</span></div>
+          
+            <div class="parse-row"><strong>فتيانِ:</strong><span>فاعل مرفوع وعلامة رفعه الألف لأنه مثنى (تأخر عن المفعول به).</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> تقدّم المفعول به (السجنَ) وتأخّر الفاعل (فتيانِ)، وهذا جائز في اللغة العربية!</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-18">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">مما أُسند إليه الفعل + فاصل</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="18">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«لا يأتيكما طعامٌ»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="18" data-wi="0">يأتي</button><button class="word-chip warn-chip" data-ex="18" data-wi="1">كما</button><button class="word-chip subject-chip" data-ex="18" data-wi="2">طعامٌ</button></div>
+              <div class="parse-word-detail" id="pwd-18">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-18">
+                
+            <div class="parse-row"><strong>يأتي:</strong><span>فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة.</span></div>
+          
+            <div class="parse-row"><strong>كما:</strong><span>ضمير متصل مبني في محل نصب مفعول به.</span></div>
+          
+            <div class="parse-row"><strong>طعامٌ:</strong><span>فاعل مرفوع وعلامة رفعه الضمة الظاهرة.</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> «كما» ضمير متصل في محل نصب مفعول به، والفاعل هو «طعامٌ» الذي تأخر عن المفعول به.</div>
+            </article>
+          
+            <article class="parse-card " id="parse-card-19">
+              <div class="parse-card-top">
+                <span class="badge badge-amber">اسم موصول في محل رفع فاعل</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="19">
+                  الإعراب الكامل
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">«وراودتْهُ التي هو في بيتها»</div>
+              <div class="word-chips"><button class="word-chip " data-ex="19" data-wi="0">راودتْ</button><button class="word-chip warn-chip" data-ex="19" data-wi="1">ـهُ</button><button class="word-chip subject-chip" data-ex="19" data-wi="2">التي</button></div>
+              <div class="parse-word-detail" id="pwd-19">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list " id="pfl-19">
+                
+            <div class="parse-row"><strong>راودتْ:</strong><span>فعل ماضٍ مبني على الفتح، والتاء تاء التأنيث الساكنة لا محل لها من الإعراب.</span></div>
+          
+            <div class="parse-row"><strong>ـهُ:</strong><span>ضمير متصل مبني في محل نصب مفعول به.</span></div>
+          
+            <div class="parse-row"><strong>التي:</strong><span>اسم موصول مبني في محل رفع فاعل.</span></div>
+          
+              </div>
+              <div class="teacher-note"><strong>تنبيه:</strong> الهاء المتصلة بالفعل مفعول به، والتاء تاء التأنيث، والفاعل هو الاسم الموصول «التي».</div>
+            </article>
+          </div>
+
+      <div class="section-footer-nav">
+        <button class="btn btn-outline" data-jump="subject">→ السابق: الجملة الفعلية والفاعل</button>
+        <button class="btn btn-primary" data-jump="rules">التالي: أحكام الفاعل ومحول الجمل ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 4: SUBJECT RULES & TRANSFORMER -->
+    <section class="section-panel" id="panel-rules">
+      <div class="section-head">
+        <div>
+          <h2>أحكام الفاعل الثلاثة ومحول الجمل التفاعلي</h2>
+          <p>قواعد ثابتة لا تتغير في الجملة الفعلية، مع أداة تفاعلية تقارن بين تقديم الفاعل وتأخيره وتفريد الفعل.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-emerald">
+          <span class="badge badge-green">الحكم الأول</span>
+          <h3 class="card-title" style="margin-top:8px;">لا يتقدم الفاعل على فعله أبداً</h3>
+          <p>إذا تقدم الاسم على الفعل لم يعد فاعلاً، بل صار <strong>مبتدأً</strong> وتحولت الجملة من فعلية إلى <strong>اسمية</strong>.</p>
+          <p class="muted" style="margin-top:8px;">«قام <strong>أخوك</strong>» (فعلية: أخوك فاعل) ≠ «<strong>أخوك</strong> قام» (اسمية: أخوك مبتدأ).</p>
+        </div>
+
+        <div class="card card-emerald">
+          <span class="badge badge-green">الحكم الثاني</span>
+          <h3 class="card-title" style="margin-top:8px;">الفعل لا يُثنّى ولا يُجمع مع الفاعل الظاهر</h3>
+          <p>يبقى الفعل بصيغة الإفراد سواء كان الفاعل مفرداً أو مثنى أو جمعاً. <strong>والسبب (إجابة سؤال الطالبة):</strong> لأن ألف الاثنين وواو الجماعة ضميران يعربان فاعلاً، فلا يجوز أن يجتمع للفعل <strong>فاعلان</strong> وراء بعضهما!</p>
+        </div>
+
+        <div class="card card-emerald">
+          <span class="badge badge-green">الحكم الثالث</span>
+          <h3 class="card-title" style="margin-top:8px;">لا يستغني الفعل عن الفاعل أبداً</h3>
+          <p>كل فعل لا بد له من فاعل؛ فإن جاء الفاعل ظاهراً أعرب اسماً ظاهراً، وإن لم يظهر في الكلام قُدّر <strong>ضميراً مستتراً</strong>.</p>
+          <p class="muted" style="margin-top:8px;">«جاء <strong>محمدٌ</strong>» (ظاهر) vs «محمدٌ جاء» (مستتر تقديره <strong>هو</strong>).</p>
+        </div>
+      </div>
+
+      <!-- Interactive Transformer -->
+      <div class="card">
+        <div class="card-title">محول الجمل التفاعلي: قارن بين الجملة الفعلية والجملة الاسمية</div>
+        <p class="muted" style="margin-bottom:12px;">اختر أحد الأمثلة من المحاضرة، ثم بدّل بين الترتيبين لترى كيف يتغير الإعراب ولماذا تُعد بعض الصيغ خطأً.</p>
+
+        <div class="pill-group" id="tx-examples">
+          <button class="filter-pill active" data-tx="0">الطالبان (مثنى)</button>
+        
+          <button class="filter-pill " data-tx="1">الطلاب (جمع)</button>
+        
+          <button class="filter-pill " data-tx="2">المؤمنون (قرآني)</button>
+        
+          <button class="filter-pill " data-tx="3">أخوك (أسماء خمسة)</button>
+        
+          <button class="filter-pill " data-tx="4">محمدٌ (مفرد)</button>
+        </div>
+
+        <div style="display:flex; justify-content:center; gap:10px; margin-bottom:16px; flex-wrap:wrap;">
+          <button class="btn btn-primary" id="tx-mode-verbal">جملة فعلية (الفعل أولاً)</button>
+          <button class="btn btn-outline" id="tx-mode-nominal">جملة اسمية (تقديم الاسم)</button>
+        </div>
+
+        <div class="transformer-stage">
+          <span class="badge badge-green" id="tx-type-badge">جملة فعلية (الفعل أولاً)</span>
+          <div class="transformer-sentence" id="tx-sentence">جاءَ الطالبانِ</div>
+          <div class="token-box-row" id="tx-tokens">
+          <div class="token-box">
+            <div class="tok-word">جاءَ</div>
+            <div class="tok-role">فعل ماضٍ</div>
+            <div class="tok-desc">مبني على الفتح (بقي مفرداً)</div>
+          </div>
+        
+          <div class="token-box">
+            <div class="tok-word">الطالبانِ</div>
+            <div class="tok-role">فاعل مرفوع</div>
+            <div class="tok-desc">وعلامة رفعه الألف لأنه مثنى</div>
+          </div>
+        </div>
+          <p id="tx-explanation" style="max-width:700px; margin:0 auto; font-size:0.95rem;">الفعل يبقى مفرداً لأن الفاعل (الطالبانِ) اسم ظاهر، فلا يُلحق به ألف الاثنين.</p>
+          <div class="wrong-banner" id="tx-wrong">❌ خطأ شائع: «جاءا الطالبانِ» — لأن ألف الاثنين ضمير فاعل، فلا يجوز أن يجتمع للفعل فاعلان وراء بعضهما!</div>
+        </div>
+      </div>
+
+      <!-- Preview of Maf'ool bihi -->
+      <div class="card card-amber">
+        <div class="card-title">تمهيد سريع للدرس القادم: المفعول به</div>
+        <p>عرفنا أن للجملة الفعلية ركنين (فعل + فاعل)، لكنها في بعض الأحيان تحتاج إلى <strong>ركن متمم</strong> حتى يتضح المعنى المقصود. <strong>المفعول به:</strong> هو أحد المفاعيل، وهو <strong>الاسم المنصوب الذي يقع عليه فعل الفاعل</strong>.</p>
+        <div style="background:#ffffff; border:1px solid #f0d39a; border-radius:12px; padding:16px; margin-top:12px; text-align:center;">
+          <div class="quran-text" style="font-size:2rem;" id="mafool-sentence">
+            <span id="mf-verb" style="padding:2px 8px; border-radius:8px;">كتبَ</span>
+            <span id="mf-subj" style="padding:2px 8px; border-radius:8px;">محمدٌ</span>
+            <span id="mf-obj" style="padding:2px 8px; border-radius:8px;">الدرسَ</span>
+          </div>
+          <div class="mafool-btn-row">
+            <button class="btn btn-outline btn-sm" id="btn-mf-verb">ما الفعل؟</button>
+            <button class="btn btn-outline btn-sm" id="btn-mf-subj">من الذي كتب؟ (الفاعل)</button>
+            <button class="btn btn-amber btn-sm" id="btn-mf-obj">ما الذي كُتب؟ (المفعول به)</button>
+          </div>
+          <p id="mf-answer" style="margin-top:10px; font-weight:700; color:#78350f;">اضغط على أحد الأسئلة أعلاه لتحديد ركن الجملة.</p>
+        </div>
+        <p class="muted" style="margin-top:10px; font-size:0.84rem;"><em>ملاحظة من المحاضرة:</em> الشرح التفصيلي للمفعول به ونائب الفاعل مؤجل للقاء القادم.</p>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn btn-outline" data-jump="lab">→ السابق: مختبر الإعراب</button>
+        <button class="btn btn-primary" data-jump="nominal">التالي: أنواع الخبر ومراجعته ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 5: NOMINAL SENTENCE & KHABAR REVIEW -->
+    <section class="section-panel" id="panel-nominal">
+      <div class="section-head">
+        <div>
+          <h2>مراجعة وتأكيدات: الجملة الاسمية وأنواع الخبر</h2>
+          <p>ملخص النقاط التي راجعتها المعلمة في بداية ونهاية المحاضرة مع تدريبات الصفحة كاملةً.</p>
+        </div>
+      </div>
+
+      <!-- Khabar Types Table -->
+      <div class="card">
+        <div class="card-title">جدول أنواع الخبر</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>نوع الخبر</th>
+                <th>التعريف والشرط</th>
+                <th>الأمثلة الواردة في المحاضرة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>خبر مفرد</strong></td>
+                <td>ليس جملة ولا شبه جملة (كلمة واحدة)، سواء دل على مفرد أو مثنى أو جمع.</td>
+                <td>«المؤمنون <strong>إخوةٌ</strong>»، «الرجال <strong>قوامون</strong>»</td>
+              </tr>
+              <tr>
+                <td><strong>خبر جملة اسمية</strong></td>
+                <td>جملة اسمية لا بد أن تشتمل على <strong>رابط (ضمير)</strong> يربطها بالمبتدأ.</td>
+                <td>القارئ <strong>تلاوته جيدة</strong> (الرابط: الهاء)، المسلمة <strong>ثيابها واسعة</strong> (الرابط: الهاء)</td>
+              </tr>
+              <tr>
+                <td><strong>خبر جملة فعلية</strong></td>
+                <td>فعل وفاعل، ولا بد من <strong>رابط (ضمير)</strong> يعود على المبتدأ (غالباً مستتر).</td>
+                <td>«الله <strong>يبدأ الخلق</strong>»، القمر <strong>يبدأ التكوير</strong> (الرابط: ضمير مستتر تقديره هو)</td>
+              </tr>
+              <tr>
+                <td><strong>خبر شبه جملة</strong></td>
+                <td>يتكون من <strong>جار ومجرور</strong> أو <strong>ظرف</strong> (وما بعد الظرف يُعرب مضافاً إليه).</td>
+                <td>«الحمدُ <strong>لله</strong>» (جار ومجرور)، «الرحمةُ <strong>فوقَ العدلِ</strong>» (ظرف ومضاف إليه)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Interactive Practice from Slide -->
+      <div class="card card-emerald">
+        <div class="card-title">تدريب تفاعلي من صفحة الواجب: عيّن الخبر واذكر نوعه</div>
+        <p class="muted" style="margin-bottom:12px;">اختر نوع الخبر لكل مثال من الأمثلة الخمسة الواردة في الشريحة:</p>
+        <div id="khabar-practice-list">
+          <div class="practice-item">
+            <div class="quran-text" style="font-size:1.32rem; margin-bottom:8px;">1. «واللهُ ذو فضلٍ على العالمين»</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              
+                <button class="filter-pill kp-btn" data-id="1" data-choice="مفرد">مفرد</button>
+              
+                <button class="filter-pill kp-btn" data-id="1" data-choice="جملة اسمية">جملة اسمية</button>
+              
+                <button class="filter-pill kp-btn" data-id="1" data-choice="جملة فعلية">جملة فعلية</button>
+              
+                <button class="filter-pill kp-btn" data-id="1" data-choice="شبه جملة">شبه جملة</button>
+              
+            </div>
+            <div class="practice-feedback" id="kp-fb-1"></div>
+          </div>
+        
+          <div class="practice-item">
+            <div class="quran-text" style="font-size:1.32rem; margin-bottom:8px;">2. «والركبُ أسفلَ منكم»</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              
+                <button class="filter-pill kp-btn" data-id="2" data-choice="مفرد">مفرد</button>
+              
+                <button class="filter-pill kp-btn" data-id="2" data-choice="جملة اسمية">جملة اسمية</button>
+              
+                <button class="filter-pill kp-btn" data-id="2" data-choice="جملة فعلية">جملة فعلية</button>
+              
+                <button class="filter-pill kp-btn" data-id="2" data-choice="شبه جملة">شبه جملة</button>
+              
+            </div>
+            <div class="practice-feedback" id="kp-fb-2"></div>
+          </div>
+        
+          <div class="practice-item">
+            <div class="quran-text" style="font-size:1.32rem; margin-bottom:8px;">3. «أولئك جزاؤهم مغفرةٌ من ربهم»</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              
+                <button class="filter-pill kp-btn" data-id="3" data-choice="مفرد">مفرد</button>
+              
+                <button class="filter-pill kp-btn" data-id="3" data-choice="جملة اسمية">جملة اسمية</button>
+              
+                <button class="filter-pill kp-btn" data-id="3" data-choice="جملة فعلية">جملة فعلية</button>
+              
+                <button class="filter-pill kp-btn" data-id="3" data-choice="شبه جملة">شبه جملة</button>
+              
+            </div>
+            <div class="practice-feedback" id="kp-fb-3"></div>
+          </div>
+        
+          <div class="practice-item">
+            <div class="quran-text" style="font-size:1.32rem; margin-bottom:8px;">4. «اللهُ يبسطُ الرزقَ»</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              
+                <button class="filter-pill kp-btn" data-id="4" data-choice="مفرد">مفرد</button>
+              
+                <button class="filter-pill kp-btn" data-id="4" data-choice="جملة اسمية">جملة اسمية</button>
+              
+                <button class="filter-pill kp-btn" data-id="4" data-choice="جملة فعلية">جملة فعلية</button>
+              
+                <button class="filter-pill kp-btn" data-id="4" data-choice="شبه جملة">شبه جملة</button>
+              
+            </div>
+            <div class="practice-feedback" id="kp-fb-4"></div>
+          </div>
+        
+          <div class="practice-item">
+            <div class="quran-text" style="font-size:1.32rem; margin-bottom:8px;">5. «وأن يستعففنَ خيرٌ لهن»</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              
+                <button class="filter-pill kp-btn" data-id="5" data-choice="مفرد">مفرد</button>
+              
+                <button class="filter-pill kp-btn" data-id="5" data-choice="جملة اسمية">جملة اسمية</button>
+              
+                <button class="filter-pill kp-btn" data-id="5" data-choice="جملة فعلية">جملة فعلية</button>
+              
+                <button class="filter-pill kp-btn" data-id="5" data-choice="شبه جملة">شبه جملة</button>
+              
+            </div>
+            <div class="practice-feedback" id="kp-fb-5"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الابتداء بالنكرة -->
+      <div class="card">
+        <div class="card-title">الأصل في الجملة الاسمية ومسوغات الابتداء بالنكرة</div>
+        <p style="margin-bottom:12px;"><strong>الأصل:</strong> أن يتقدم المبتدأ ويكون <strong>معرفة</strong>، ويتأخر الخبر ويكون <strong>نكرة</strong>. لكن يسوغ الابتداء بالنكرة في المواضع الأربعة التي ذُكرت في المراجعة:</p>
+        <div class="grid-2">
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-green">١. تقدم الخبر شبه جملة</span>
+            <p class="quran-text" style="font-size:1.3rem; margin-top:6px;">«وعلى أبصارهم غشاوةٌ» • «في قلوبهم مرضٌ»</p>
+            <p class="muted"><strong>غشاوة / مرض:</strong> مبتدأ مؤخر نكرة. <strong>على أبصارهم / في قلوبهم:</strong> شبه جملة في محل رفع خبر مقدم.</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-blue">٢. نكرة مضافة لنكرة</span>
+            <p class="quran-text" style="font-size:1.3rem; margin-top:6px;">طالبُ علمٍ خيرٌ من طالبِ مالٍ</p>
+            <p class="muted"><strong>طالبُ:</strong> مبتدأ مرفوع بالضمة، <strong>علمٍ:</strong> مضاف إليه مجرور، <strong>خيرٌ:</strong> خبر مرفوع بالضمة.</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-purple">٣. نكرة موصوفة (منعوتة)</span>
+            <p class="quran-text" style="font-size:1.3rem; margin-top:6px;">«قولٌ معروفٌ ومغفرةٌ خيرٌ من صدقةٍ يتبعها أذى»</p>
+            <p class="muted"><strong>قولٌ:</strong> مبتدأ مرفوع، <strong>معروفٌ:</strong> نعت/صفة مرفوعة، <strong>خيرٌ:</strong> خبر مرفوع.</p>
+          </div>
+
+          <div class="card" style="margin-bottom:0; background:var(--bg);">
+            <span class="badge badge-amber">٤. نكرة دالة على دعاء (بخير أم بشر)</span>
+            <p class="quran-text" style="font-size:1.3rem; margin-top:6px;">«سلامٌ على إبراهيمَ» • «ويلٌ للمطففينَ»</p>
+            <p class="muted"><strong>سلامٌ / ويلٌ:</strong> مبتدأ مرفوع، وشبه الجملة بعده (على إبراهيم / للمطففين) خبر.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- تقديم الخبر وتعدده -->
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">تقديم الخبر على المبتدأ (وجوباً وجوازاً)</div>
+          <div style="background:var(--surface-emerald); border:1px solid #b7dec9; border-radius:10px; padding:12px; margin-bottom:10px;">
+            <span class="badge badge-green">وجوباً — المطلوب للامتحان</span>
+            <p style="margin-top:6px;">إذا كان <strong>المبتدأ نكرة والخبر شبه جملة</strong>:</p>
+            <p class="quran-text" style="font-size:1.25rem;">«وعلى أبصارهم غشاوةٌ» • في الفصلِ طلابٌ</p>
+          </div>
+
+          <div style="background:var(--surface-soft); border:1px dashed #c8beaa; border-radius:10px; padding:12px; margin-bottom:10px;">
+            <span class="badge badge-gray">معلومة إثرائية (غير مطلوبة للامتحان)</span>
+            <p class="muted" style="margin-top:6px; font-size:0.86rem;">أوضحت المعلمة أن هذين البندين للاستزادة فقط:</p>
+            <ul style="margin:6px 18px 0 0; font-size:0.88rem; color:var(--text-muted);">
+              <li>إذا كان الخبر من الألفاظ التي لها الصدارة: <strong>متى السفرُ؟</strong></li>
+              <li>إذا اتصل بالمبتدأ ضمير يعود على بعض الخبر: <strong>للنصرِ رجالُه</strong>، <strong>في الدارِ صاحبُها</strong>.</li>
+            </ul>
+          </div>
+
+          <div style="background:var(--surface-amber); border:1px solid #f0d39a; border-radius:10px; padding:12px;">
+            <span class="badge badge-amber">جوازاً</span>
+            <p style="margin-top:6px;">إذا كان <strong>الخبر شبه جملة والمبتدأ معرفة</strong>:</p>
+            <p class="quran-text" style="font-size:1.25rem;">في التأني السلامةُ ⇄ السلامةُ في التأني</p>
+          </div>
+        </div>
+
+        <div class="card card-emerald">
+          <div class="card-title">تعدد الخبر لمبتدأ واحد</div>
+          <p>يجوز في اللغة العربية أن يأتي للمبتدأ الواحد أكثر من خبر.</p>
+          <div style="background:#ffffff; border:1px solid #b7dec9; border-radius:10px; padding:12px; margin:12px 0;">
+            <p class="quran-text" style="font-size:1.35rem;">اللهُ غفورٌ رحيمٌ</p>
+            <p class="muted"><strong>غفورٌ:</strong> خبر أول مرفوع. <strong>رحيمٌ:</strong> خبر ثانٍ مرفوع.</p>
+          </div>
+          <div style="background:#ffffff; border:1px solid #b7dec9; border-radius:10px; padding:12px;">
+            <p class="quran-text" style="font-size:1.35rem;">«وهو الغفورُ الودودُ ذو العرشِ المجيدُ فعّالٌ لما يريدُ»</p>
+            <p class="muted" style="margin-bottom:6px;"><strong>هو:</strong> ضمير منفصل مبني في محل رفع مبتدأ، وتعددت أخباره أربع مرات:</p>
+            <div class="tag-row">
+              <span class="badge badge-green">خبر ١: الغفورُ</span>
+              <span class="badge badge-green">خبر ٢: الودودُ</span>
+              <span class="badge badge-green">خبر ٣: ذو العرش المجيد</span>
+              <span class="badge badge-green">خبر ٤: فعّال لما يريد</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn btn-outline" data-jump="rules">→ السابق: أحكام الفاعل</button>
+        <button class="btn btn-primary" data-jump="quiz">التالي: الاختبار التفاعلي (١٢ سؤالاً) ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 6: INTERACTIVE QUIZ -->
+    <section class="section-panel active" id="panel-quiz">
+      <div class="section-head">
+        <div>
+          <h2>الاختبار التفاعلي الشامل</h2>
+          <p>١٢ سؤالاً صُمّمت من أدق أمثلة وتنبيهات المحاضرة لتثبيت فهمك ومعرفة سبب كل إجابة.</p>
+        </div>
+      </div>
+
+      <div class="card" id="quiz-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <span class="badge badge-green" id="quiz-counter">السؤال 1 من 12</span>
+          <span class="badge badge-amber" id="quiz-score-badge">النقاط: 0</span>
+        </div>
+        <div class="progress-track" style="background:var(--surface-soft); margin-bottom:18px;">
+          <div class="progress-fill" id="quiz-progress-fill" style="background: linear-gradient(90deg, var(--primary), var(--primary-light)); width: 0%;"></div>
+        </div>
+
+        <div id="quiz-body">
+          <h3 style="font-size:1.18rem; color:var(--primary-dark); margin-bottom:14px;">ما المنهج الأساسي الذي أكدت عليه المعلمة طوال المحاضرة؟</h3>
+          <div id="quiz-options">
+            
+              <button class="quiz-option" data-oi="0">الإعراب فرع المعنى</button>
+            
+              <button class="quiz-option" data-oi="1">الاسم الأول دائماً فاعل</button>
+            
+              <button class="quiz-option" data-oi="2">الضمير المتصل بالفعل دائماً فاعل</button>
+            
+              <button class="quiz-option" data-oi="3">الفعل يُثنى مع الفاعل المثنى</button>
+            
+          </div>
+          <div id="quiz-explain" style="display:none; margin-top:12px;"></div>
+          <div style="margin-top:14px; text-align:left;">
+            <button class="btn btn-primary" id="btn-quiz-next" style="display:none;">
+              السؤال التالي ←
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn btn-outline" data-jump="nominal">→ السابق: أنواع الخبر ومراجعته</button>
+        <button class="btn btn-outline" data-jump="overview">العودة إلى خريطة الدرس</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-note">
+    منصة تفاعلية تعليمية لمحاضرة النحو (الفرقة الثانية — م. عزة فكري — السبت ٢ ظهراً) • جميع الأمثلة والتنبيهات مأخوذة مباشرة من شرح المحاضرة.
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "nahw_platform_progress_v1";
+
+      const state = {
+        activeTab: "overview",
+        visitedTabs: { overview: true },
+        parsedIds: {},
+        labFilter: "all",
+        labSearch: "",
+        txIndex: 0,
+        txMode: "verbal",
+        quizIndex: 0,
+        quizScore: 0,
+        quizAnswered: false,
+        quizDone: false,
+        bestScore: null,
+        practiceAnswers: {}
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const saved = JSON.parse(raw);
+          if (saved && typeof saved === "object") {
+            if (saved.visitedTabs && typeof saved.visitedTabs === "object") {
+              state.visitedTabs = Object.assign({ overview: true }, saved.visitedTabs);
+            }
+            if (saved.parsedIds && typeof saved.parsedIds === "object") {
+              state.parsedIds = saved.parsedIds;
+            }
+            if (typeof saved.bestScore === "number") {
+              state.bestScore = saved.bestScore;
+            }
+          }
+        } catch (e) {
+          // Ignore storage errors in sandboxed frames
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            visitedTabs: state.visitedTabs,
+            parsedIds: state.parsedIds,
+            bestScore: state.bestScore
+          }));
+        } catch (e) {
+          // Ignore storage errors
+        }
+      }
+
+      // Data: Mind Map details
+      const mmData = {
+        root: {
+          kicker: "التقسيم الأساسي",
+          title: "الجملة العربية نوعان لا ثالث لهما",
+          text: "إما جملة اسمية (تبدأ باسم) أو جملة فعلية (تبدأ بفعل). تعرّف في هذه المنصة على الجملة الفعلية والفاعل وأحكامه، ثم راجع أنواع الخبر وتقديمه.",
+          target: "subject"
+        },
+        verbal: {
+          kicker: "النوع الأول",
+          title: "الجملة الفعلية",
+          text: "هي الجملة التي تبدأ بفعل، وتتكون من ركنين أساسيين: الفعل ثم الفاعل المرفوع دائماً أو في محل رفع.",
+          target: "subject"
+        },
+        verb: {
+          kicker: "الركن الأول",
+          title: "الفعل (ماضٍ / مضارع / أمر)",
+          text: "هو الكلمة الدالة على حدث مقترن بزمن، ويأتي في بداية الجملة الفعلية ولا يستغني عن الفاعل أبداً.",
+          target: "subject"
+        },
+        "subject-node": {
+          kicker: "الركن الثاني",
+          title: "الفاعل (قام بالفعل أو أُسند إليه)",
+          text: "اسم صريح أو ضمير مرفوع دائماً أو في محل رفع، مثل: «قال نوحٌ» و«ظهر الحقُّ» و«اشتعلت النيرانُ».",
+          target: "subject"
+        },
+        forms: {
+          kicker: "أقسام الفاعل",
+          title: "صور الفاعل الخمس في المحاضرة",
+          text: "اسم صريح، اسم مؤول (أُشير إليه إجمالاً)، ضمير بارز متصل، ضمير مستتر، واسم موصول («التي»).",
+          target: "lab"
+        },
+        "rules-node": {
+          kicker: "قواعد ثابتة",
+          title: "أحكام الفاعل الثلاثة",
+          text: "لا يتقدم على فعله أبداً، ولا يُثنى الفعل أو يُجمع مع الفاعل الظاهر، ولا يستغني الفعل عن الفاعل.",
+          target: "rules"
+        },
+        mafool: {
+          kicker: "تمهيد للقاء القادم",
+          title: "المفعول به",
+          text: "الاسم المنصوب الذي يقع عليه فعل الفاعل، مثل «الدرسَ» في «كتب محمدٌ الدرسَ».",
+          target: "rules"
+        },
+        "nominal-node": {
+          kicker: "النوع الثاني",
+          title: "الجملة الاسمية",
+          text: "تتكون من مبتدأ وخبر، والأصل أن يكون المبتدأ معرفة متقدماً والخبر نكرة متأخراً.",
+          target: "nominal"
+        },
+        "khabar-types": {
+          kicker: "مراجعة",
+          title: "أنواع الخبر الثلاثة",
+          text: "خبر مفرد، وخبر جملة (اسمية أو فعلية بشرط وجود رابط)، وخبر شبه جملة (جار ومجرور أو ظرف).",
+          target: "nominal"
+        },
+        nakira: {
+          kicker: "قاعدة مهمة",
+          title: "مسوغات الابتداء بالنكرة (٤ مواضع)",
+          text: "تقدم الخبر شبه الجملة، أو كون النكرة مضافة لنكرة، أو موصوفة، أو دالة على دعاء بخير أو شر.",
+          target: "nominal"
+        },
+        taqdeem: {
+          kicker: "ترتيب الجملة الاسمية",
+          title: "تقديم الخبر وجوباً وجوازاً",
+          text: "المطلوب للامتحان في الوجوب: المبتدأ نكرة والخبر شبه جملة («وعلى أبصارهم غشاوة»). ويجوز إذا كان المبتدأ معرفة.",
+          target: "nominal"
+        },
+        taaddud: {
+          kicker: "توسع مفيد",
+          title: "تعدد الخبر لمبتدأ واحد",
+          text: "قد يأتي أكثر من خبر لمبتدأ واحد، مثل: «الله غفورٌ رحيمٌ»، والآية الكريمة في سورة البروج.",
+          target: "nominal"
+        },
+        "quiz-node": {
+          kicker: "اختبر نفسك",
+          title: "الاختبار التفاعلي (١٢ سؤالاً)",
+          text: "أسئلة منتقاة من تنبيهات المحاضرة وأخطائها الشائعة مع تصحيح فوري وشرح سبب كل إجابة.",
+          target: "quiz"
+        }
+      };
+
+      // Data: Agency toggle
+      const agencyData = {
+        did: [
+          { ex: "قام محمدٌ", note: "محمد قام بالفعل بنفسه → فاعل مرفوع بالضمة." },
+          { ex: "صام محمدٌ", note: "محمد قام بالصيام → فاعل مرفوع بالضمة." },
+          { ex: "قال محمدٌ", note: "محمد قام بالقول → فاعل مرفوع بالضمة." },
+          { ex: "صلّى الفجرَ", note: "الفاعل ضمير مستتر تقديره (هو)، و«الفجرَ» مفعول به." }
+        ],
+        attributed: [
+          { ex: "ظهر الحقُّ", note: "الحقُّ أُسند إليه الظهور → فاعل مرفوع بالضمة." },
+          { ex: "جاء الحقُّ", note: "الحقُّ أُسند إليه المجيء → فاعل مرفوع بالضمة." },
+          { ex: "اشتعلت النيرانُ", note: "النيرانُ أُسند إليها الاشتعال → فاعل مرفوع بالضمة." },
+          { ex: "لا يأتيكما طعامٌ", note: "طعامٌ أُسند إليه المجيء → فاعل مرفوع بالضمة." }
+        ]
+      };
+
+      // Data: 19 Parsing Examples from the video
+      const labExamples = [
+        {
+          id: 1,
+          text: "«قال نوحٌ»",
+          tags: ["explicit"],
+          badge: "اسم صريح (مفرد)",
+          words: [
+            { w: "قال", r: "فعل ماضٍ مبني على الفتح (لم يتصل به شيء).", role: "verb" },
+            { w: "نوحٌ", r: "فاعل مرفوع وعلامة رفعه الضمة الظاهرة (اسم صريح مفرد).", role: "subject" }
+          ]
+        },
+        {
+          id: 2,
+          text: "«وقل جاء الحقُّ»",
+          tags: ["explicit"],
+          badge: "مما أُسند إليه الفعل",
+          words: [
+            { w: "جاء", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "الحقُّ", r: "فاعل مرفوع وعلامة رفعه الضمة الظاهرة (أُسند إليه الفعل).", role: "subject" }
+          ]
+        },
+        {
+          id: 3,
+          text: "«قال رجلانِ» (سورة المائدة)",
+          tags: ["explicit"],
+          badge: "اسم صريح (مثنى)",
+          words: [
+            { w: "قال", r: "فعل ماضٍ مبني على الفتح (ولم يُقل «قالا» لأن الفاعل ظاهر!).", role: "verb" },
+            { w: "رجلانِ", r: "فاعل مرفوع وعلامة رفعه الألف لأنه مثنى.", role: "subject" }
+          ]
+        },
+        {
+          id: 4,
+          text: "«قد أفلحَ المؤمنون»",
+          tags: ["explicit"],
+          badge: "اسم صريح (جمع مذكر سالم)",
+          words: [
+            { w: "قد", r: "حرف تحقيق وتوكيد.", role: "other" },
+            { w: "أفلحَ", r: "فعل ماضٍ مبني على الفتح (ولم يُقل «أفلحوا»!).", role: "verb" },
+            { w: "المؤمنون", r: "فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.", role: "subject" }
+          ]
+        },
+        {
+          id: 5,
+          text: "«ولما رجع موسى إلى قومه...»",
+          tags: ["explicit", "warning"],
+          badge: "اسم مقصور (ضمة مقدرة)",
+          note: "الاسم المقصور آخره ألف لازمة/لينة (موسى، هدى، فتى، بشرى، سكارى، نصارى) وتُقدَّر عليه الضمة للتعذر.",
+          words: [
+            { w: "رجع", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "موسى", r: "فاعل مرفوع وعلامة رفعه الضمة المقدرة (للتعذر) لأنه اسم مقصور.", role: "subject" },
+            { w: "إلى قومه", r: "جار ومجرور متعلقان بالفعل «رجع».", role: "other" }
+          ]
+        },
+        {
+          id: 6,
+          text: "«الذين يتبعون الرسولَ»",
+          tags: ["connected", "warning"],
+          badge: "ضمير متصل (واو الجماعة)",
+          note: "لا يُقال الفاعل هو «هم»؛ الفاعل هو واو الجماعة المتصلة بالفعل!",
+          words: [
+            { w: "يتبعون", r: "فعل مضارع مرفوع بثبوت النون لأنه من الأفعال الخمسة.", role: "verb" },
+            { w: "واو الجماعة", r: "ضمير متصل مبني في محل رفع فاعل.", role: "subject" },
+            { w: "الرسولَ", r: "مفعول به منصوب وعلامة نصبه الفتحة.", role: "other" }
+          ]
+        },
+        {
+          id: 7,
+          text: "«فضربنا على آذانهم»",
+          tags: ["connected"],
+          badge: "ضمير متصل (نا الفاعلين)",
+          words: [
+            { w: "ضربْـ", r: "فعل ماضٍ مبني على السكون لاتصاله بـ «نا الفاعلين».", role: "verb" },
+            { w: "ـنا", r: "ضمير متصل مبني في محل رفع فاعل.", role: "subject" },
+            { w: "على آذانهم", r: "جار ومجرور (وهم مضاف إليه).", role: "other" }
+          ]
+        },
+        {
+          id: 8,
+          text: "«وقلنَ حاشَ لله»",
+          tags: ["connected"],
+          badge: "ضمير متصل (نون النسوة)",
+          words: [
+            { w: "قلـ", r: "فعل ماضٍ مبني على السكون لاتصاله بنون النسوة.", role: "verb" },
+            { w: "ـنَ (نون النسوة)", r: "ضمير متصل مبني في محل رفع فاعل.", role: "subject" }
+          ]
+        },
+        {
+          id: 9,
+          text: "«إذا جاءك المؤمناتُ»",
+          tags: ["explicit", "warning"],
+          badge: "تنبيه: عدم التسرع!",
+          note: "كاف الخطاب المتصلة بالفعل دائماً في محل نصب مفعول به! لا تتسرع وتجعلها فاعلاً، فالفاعل هو «المؤمناتُ».",
+          words: [
+            { w: "جاء", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "ك (كاف الخطاب)", r: "ضمير متصل مبني في محل نصب مفعول به.", role: "warn" },
+            { w: "المؤمناتُ", r: "فاعل مرفوع وعلامة رفعه الضمة (جمع مؤنث سالم).", role: "subject" }
+          ]
+        },
+        {
+          id: 10,
+          text: "«فكلي واشربي»",
+          tags: ["connected"],
+          badge: "ضمير متصل (ياء المخاطبة)",
+          words: [
+            { w: "كُلي / اشربي", r: "فعل أمر مبني على حذف النون لاتصاله بياء المخاطبة.", role: "verb" },
+            { w: "ي (ياء المخاطبة)", r: "ضمير متصل مبني في محل رفع فاعل في الفعلين.", role: "subject" }
+          ]
+        },
+        {
+          id: 11,
+          text: "«وجاءتْ كلُّ نفسٍ»",
+          tags: ["explicit", "warning"],
+          badge: "تنبيه: تاء التأنيث",
+          note: "تاء التأنيث الساكنة حرف لا محل له من الإعراب (وليست تاء الفاعل!). وما بعد «كل» يُعرب مضافاً إليه.",
+          words: [
+            { w: "جاء", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "تْ (تاء التأنيث)", r: "حرف لا محل له من الإعراب — ليست فاعلاً!", role: "warn" },
+            { w: "كلُّ", r: "فاعل مرفوع وعلامة رفعه الضمة الظاهرة.", role: "subject" },
+            { w: "نفسٍ", r: "مضاف إليه مجرور وعلامة جره الكسرة.", role: "other" }
+          ]
+        },
+        {
+          id: 12,
+          text: "«إنما أدعو ربي»",
+          tags: ["hidden"],
+          badge: "ضمير مستتر (أنا)",
+          words: [
+            { w: "أدعو", r: "فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة (للثقل).", role: "verb" },
+            { w: "(الفاعل المستتر)", r: "ضمير مستتر تقديره (أنا). التقدير: أدعو أنا ربي.", role: "subject" },
+            { w: "ربي", r: "مفعول به منصوب.", role: "other" }
+          ]
+        },
+        {
+          id: 13,
+          text: "«فلما جاء السحرةُ»",
+          tags: ["explicit"],
+          badge: "اسم ظاهر",
+          words: [
+            { w: "جاء", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "السحرةُ", r: "فاعل مرفوع وعلامة رفعه الضمة الظاهرة (اسم ظاهر).", role: "subject" }
+          ]
+        },
+        {
+          id: 14,
+          text: "«فانطلقا حتى إذا أتيا أهلَ قريةٍ»",
+          tags: ["connected"],
+          badge: "ضمير متصل (ألف الاثنين)",
+          note: "ألف الاثنين في الفعلين تعود على موسى والخضر عليهما السلام.",
+          words: [
+            { w: "انطلقَـ / أتيَـ", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "ألف الاثنين", r: "ضمير متصل مبني في محل رفع فاعل في الفعلين.", role: "subject" },
+            { w: "أهلَ قريةٍ", r: "أهل: مفعول به منصوب. قرية: مضاف إليه.", role: "other" }
+          ]
+        },
+        {
+          id: 15,
+          text: "«اللهُ يبسطُ الرزقَ لمن يشاء»",
+          tags: ["hidden", "warning"],
+          badge: "تنبيه: الله مبتدأ!",
+          note: "لفظ الجلالة «اللهُ» مبتدأ وليس فاعلاً لأنه جاء قبل الفعل. والفاعل ضمير مستتر تقديره (هو).",
+          words: [
+            { w: "اللهُ", r: "لفظ الجلالة مبتدأ مرفوع وعلامة رفعه الضمة (ليس فاعلاً!).", role: "warn" },
+            { w: "يبسطُ", r: "فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة.", role: "verb" },
+            { w: "(الفاعل المستتر)", r: "ضمير مستتر تقديره (هو) يعود على لفظ الجلالة.", role: "subject" },
+            { w: "الرزقَ", r: "مفعول به منصوب. والجملة الفعلية في محل رفع خبر المبتدأ.", role: "other" }
+          ]
+        },
+        {
+          id: 16,
+          text: "«إذ قال لهم أخوهم نوحٌ ألا تتقون»",
+          tags: ["explicit"],
+          badge: "الأسماء الخمسة",
+          words: [
+            { w: "قال", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "لهم", r: "جار ومجرور (فاصل بين الفعل والفاعل).", role: "other" },
+            { w: "أخوهم", r: "أخو: فاعل مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة، و«هم» ضمير متصل في محل جر مضاف إليه.", role: "subject" }
+          ]
+        },
+        {
+          id: 17,
+          text: "«ودخل معه السجنَ فتيانِ»",
+          tags: ["explicit", "warning"],
+          badge: "تأخر الفاعل عن المفعول به",
+          note: "تقدّم المفعول به (السجنَ) وتأخّر الفاعل (فتيانِ)، وهذا جائز في اللغة العربية!",
+          words: [
+            { w: "دخل", r: "فعل ماضٍ مبني على الفتح.", role: "verb" },
+            { w: "السجنَ", r: "مفعول به متقدم منصوب وعلامة نصبه الفتحة.", role: "warn" },
+            { w: "فتيانِ", r: "فاعل مرفوع وعلامة رفعه الألف لأنه مثنى (تأخر عن المفعول به).", role: "subject" }
+          ]
+        },
+        {
+          id: 18,
+          text: "«لا يأتيكما طعامٌ»",
+          tags: ["explicit", "warning"],
+          badge: "مما أُسند إليه الفعل + فاصل",
+          note: "«كما» ضمير متصل في محل نصب مفعول به، والفاعل هو «طعامٌ» الذي تأخر عن المفعول به.",
+          words: [
+            { w: "يأتي", r: "فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة.", role: "verb" },
+            { w: "كما", r: "ضمير متصل مبني في محل نصب مفعول به.", role: "warn" },
+            { w: "طعامٌ", r: "فاعل مرفوع وعلامة رفعه الضمة الظاهرة.", role: "subject" }
+          ]
+        },
+        {
+          id: 19,
+          text: "«وراودتْهُ التي هو في بيتها»",
+          tags: ["relative", "warning"],
+          badge: "اسم موصول في محل رفع فاعل",
+          note: "الهاء المتصلة بالفعل مفعول به، والتاء تاء التأنيث، والفاعل هو الاسم الموصول «التي».",
+          words: [
+            { w: "راودتْ", r: "فعل ماضٍ مبني على الفتح، والتاء تاء التأنيث الساكنة لا محل لها من الإعراب.", role: "verb" },
+            { w: "ـهُ", r: "ضمير متصل مبني في محل نصب مفعول به.", role: "warn" },
+            { w: "التي", r: "اسم موصول مبني في محل رفع فاعل.", role: "subject" }
+          ]
+        }
+      ];
+
+      // Data: Sentence Transformer
+      const txExamples = [
+        {
+          label: "الطالبان (مثنى)",
+          verbal: {
+            sentence: "جاءَ الطالبانِ",
+            tokens: [
+              { w: "جاءَ", role: "فعل ماضٍ", d: "مبني على الفتح (بقي مفرداً)" },
+              { w: "الطالبانِ", role: "فاعل مرفوع", d: "وعلامة رفعه الألف لأنه مثنى" }
+            ],
+            exp: "الفعل يبقى مفرداً لأن الفاعل (الطالبانِ) اسم ظاهر، فلا يُلحق به ألف الاثنين.",
+            wrong: "❌ خطأ شائع: «جاءا الطالبانِ» — لأن ألف الاثنين ضمير فاعل، فلا يجوز أن يجتمع للفعل فاعلان وراء بعضهما!"
+          },
+          nominal: {
+            sentence: "الطالبانِ جاءا",
+            tokens: [
+              { w: "الطالبانِ", role: "مبتدأ مرفوع", d: "وعلامة رفعه الألف (ليس فاعلاً)" },
+              { w: "جاء", role: "فعل ماضٍ", d: "مبني على الفتح" },
+              { w: "ا (ألف الاثنين)", role: "فاعل (ضمير متصل)", d: "في محل رفع فاعل يعود على المبتدأ" }
+            ],
+            exp: "لما تقدّم الاسم صار مبتدأً والجملة اسمية، ولذلك وجب إلحاق «ألف الاثنين» بالفعل لتكون هي الفاعل.",
+            wrong: "💡 تذكّر: الجملة الفعلية (جاءا + الطالبان) خطأ، أما الاسمية (الطالبان جاءا) فهي الصواب."
+          }
+        },
+        {
+          label: "الطلاب (جمع)",
+          verbal: {
+            sentence: "جاءَ الطلابُ",
+            tokens: [
+              { w: "جاءَ", role: "فعل ماضٍ", d: "مبني على الفتح (بقي مفرداً)" },
+              { w: "الطلابُ", role: "فاعل مرفوع", d: "وعلامة رفعه الضمة الظاهرة" }
+            ],
+            exp: "عندما يأتي الجمع فاعلاً ظاهراً بعد الفعل، يبقى الفعل مفرداً بدون واو الجماعة.",
+            wrong: "❌ خطأ شائع: «جاءوا الطلابُ» — لأن واو الجماعة فاعل والطلاب فاعل، ولا يجوز فاعلان لفعل واحد."
+          },
+          nominal: {
+            sentence: "الطلابُ جاءوا",
+            tokens: [
+              { w: "الطلابُ", role: "مبتدأ مرفوع", d: "وعلامة رفعه الضمة الظاهرة" },
+              { w: "جاء", role: "فعل ماضٍ", d: "مبني على الضم" },
+              { w: "وا (واو الجماعة)", role: "فاعل (ضمير متصل)", d: "في محل رفع فاعل يعود على الطلاب" }
+            ],
+            exp: "الجملة الآن اسمية، والجملة الفعلية «جاءوا» (الفعل + واو الجماعة) في محل رفع خبر المبتدأ.",
+            wrong: "💡 قارن مع مثال القرآن: «قد أفلح المؤمنون» (فعلية) vs «المؤمنون أفلحوا» (اسمية)."
+          }
+        },
+        {
+          label: "المؤمنون (قرآني)",
+          verbal: {
+            sentence: "قد أفلحَ المؤمنون",
+            tokens: [
+              { w: "قد أفلحَ", role: "فعل ماضٍ", d: "مبني على الفتح (مفرد)" },
+              { w: "المؤمنون", role: "فاعل مرفوع", d: "وعلامة رفعه الواو (جمع مذكر سالم)" }
+            ],
+            exp: "القرآن الكريم يثبت القاعدة: «قد أفلح المؤمنون» وليس «أفلحوا المؤمنون».",
+            wrong: "❌ لا يُقال «أفلحوا المؤمنون» منعاً لتكرار الفاعل."
+          },
+          nominal: {
+            sentence: "المؤمنون أفلحوا",
+            tokens: [
+              { w: "المؤمنون", role: "مبتدأ مرفوع", d: "وعلامة رفعه الواو" },
+              { w: "أفلحوا", role: "فعل + واو الجماعة", d: "واو الجماعة فاعل، والجملة خبر" }
+            ],
+            exp: "هنا صار «المؤمنون» مبتدأً، ولزم وجود واو الجماعة فاعلاً للفعل «أفلح».",
+            wrong: "💡 الجملة هنا اسمية وخبرها جملة فعلية."
+          }
+        },
+        {
+          label: "أخوك (أسماء خمسة)",
+          verbal: {
+            sentence: "قامَ أخوكَ",
+            tokens: [
+              { w: "قامَ", role: "فعل ماضٍ", d: "مبني على الفتح" },
+              { w: "أخوكَ", role: "فاعل مرفوع", d: "بالواو لأنه من الأسماء الخمسة، والكاف مضاف إليه" }
+            ],
+            exp: "لأن الفعل جاء أولاً فالجملة فعلية، و«أخوك» هو الفاعل المرفوع بالواو.",
+            wrong: "💡 إذا قدّمت «أخوك» قبل الفعل يتغير إعرابه من فاعل إلى مبتدأ!"
+          },
+          nominal: {
+            sentence: "أخوكَ قامَ",
+            tokens: [
+              { w: "أخوكَ", role: "مبتدأ مرفوع", d: "بالواو (والكاف مضاف إليه)" },
+              { w: "قامَ", role: "فعل + فاعل مستتر", d: "تقديره (هو)، والجملة الفعلية في محل رفع خبر" }
+            ],
+            exp: "الفاعل لا يتقدم على فعله أبداً؛ فلما تقدم «أخوك» صار مبتدأً والفاعل مستتر تقديره (هو).",
+            wrong: "💡 القاعدة الثالثة: لا يستغني الفعل عن الفاعل أبداً (حتى بعد تقديم الاسم)."
+          }
+        },
+        {
+          label: "محمدٌ (مفرد)",
+          verbal: {
+            sentence: "جاءَ محمدٌ",
+            tokens: [
+              { w: "جاءَ", role: "فعل ماضٍ", d: "مبني على الفتح" },
+              { w: "محمدٌ", role: "فاعل ظاهر", d: "مرفوع وعلامة رفعه الضمة" }
+            ],
+            exp: "الجملة فعلية والفاعل اسم ظاهر مرفوع. (ومثلها: صامَ محمدٌ).",
+            wrong: "💡 قارنها بتقديم «محمدٌ» لتلاحظ كيف يظهر الضمير المستتر."
+          },
+          nominal: {
+            sentence: "محمدٌ جاءَ",
+            tokens: [
+              { w: "محمدٌ", role: "مبتدأ مرفوع", d: "وعلامة رفعه الضمة" },
+              { w: "جاءَ", role: "فعل + فاعل مستتر", d: "تقديره (هو) في محل رفع فاعل" }
+            ],
+            exp: "الفاعل هنا ليس «محمدٌ» (لأنه مبتدأ)، بل ضمير مستتر تقديره (هو). (ومثلها: محمدٌ صامَ).",
+            wrong: "💡 لا يستغني الفعل عن الفاعل أبداً!"
+          }
+        }
+      ];
+
+      // Data: Khabar Practice (5 items from slide)
+      const khabarPractice = [
+        { id: 1, text: "«واللهُ ذو فضلٍ على العالمين»", answer: "مفرد", khabar: "ذو فضل" },
+        { id: 2, text: "«والركبُ أسفلَ منكم»", answer: "شبه جملة", khabar: "أسفل (ظرف)" },
+        { id: 3, text: "«أولئك جزاؤهم مغفرةٌ من ربهم»", answer: "جملة اسمية", khabar: "جزاؤهم مغفرةٌ" },
+        { id: 4, text: "«اللهُ يبسطُ الرزقَ»", answer: "جملة فعلية", khabar: "يبسطُ الرزقَ" },
+        { id: 5, text: "«وأن يستعففنَ خيرٌ لهن»", answer: "مفرد", khabar: "خيرٌ" }
+      ];
+
+      // Data: Quiz (12 questions grounded in video)
+      const quizQuestions = [
+        {
+          q: "ما المنهج الأساسي الذي أكدت عليه المعلمة طوال المحاضرة؟",
+          options: ["الإعراب فرع المعنى", "الاسم الأول دائماً فاعل", "الضمير المتصل بالفعل دائماً فاعل", "الفعل يُثنى مع الفاعل المثنى"],
+          correct: 0,
+          explain: "أكدت المعلمة مراراً أن «الإعراب فرع المعنى»، أي لا يُعرب أي اسم أو ضمير قبل فهم معنى الجملة كاملاً."
+        },
+        {
+          q: "في قوله تعالى: «إذا جاءك المؤمناتُ»، ما إعراب الكاف و«المؤمناتُ»؟",
+          options: [
+            "الكاف فاعل، المؤمنات مفعول به",
+            "الكاف مفعول به، المؤمنات فاعل مرفوع بالضمة",
+            "الكاف حرف لا محل له، المؤمنات مبتدأ",
+            "الكاف مضاف إليه، المؤمنات فاعل"
+          ],
+          correct: 1,
+          explain: "كاف الخطاب المتصلة بالفعل دائماً في محل نصب مفعول به، و«المؤمناتُ» فاعل مرفوع وعلامة رفعه الضمة."
+        },
+        {
+          q: "في قوله تعالى: «وجاءت كلُّ نفسٍ»، ما إعراب تاء التأنيث و«كلُّ»؟",
+          options: [
+            "التاء فاعل، كلُّ توكيد",
+            "التاء حرف لا محل له من الإعراب، كلُّ فاعل مرفوع بالضمة",
+            "التاء مفعول به، كلُّ فاعل",
+            "كلُّ مضاف إليه، نفسٍ فاعل"
+          ],
+          correct: 1,
+          explain: "تاء التأنيث الساكنة حرف لا محل له من الإعراب وليست تاء الفاعل، و«كلُّ» فاعل مرفوع بالضمة، وما بعدها «نفسٍ» مضاف إليه."
+        },
+        {
+          q: "أي من الجمل التالية صحيحة نحوياً عند جعل الفاعل الظاهر مثنى؟",
+          options: ["جاءا الطالبانِ", "جاءَ الطالبانِ", "جاءوا الطالبانِ", "الطالبانِ جاءَ"],
+          correct: 1,
+          explain: "الفعل لا يُثنى ولا يُجمع مع الفاعل الظاهر منعاً لاجتماع فاعلَين، والصواب «جاءَ الطالبانِ» أو «الطالبانِ جاءا» (جملة اسمية)."
+        },
+        {
+          q: "ما سبب عدم جواز قولنا «جاءوا الطلابُ»؟",
+          options: [
+            "لأن الطلاب جمع تكسير",
+            "لأن واو الجماعة والطلاب كلاهما فاعل، ولا يجوز للفعل فاعلان وراء بعضهما",
+            "لأن الفعل الماضي لا يُسند إلى جمع",
+            "لأن الطلاب يجب نصبه"
+          ],
+          correct: 1,
+          explain: "كما أجابت المعلمة على سؤال الطالبة: واو الجماعة ضمير متصل يُعرب فاعلاً، فلا يجوز أن يتلوه فاعل ظاهر آخر."
+        },
+        {
+          q: "في قوله تعالى: «اللهُ يبسطُ الرزقَ لمن يشاء»، أين الفاعل للفعل «يبسطُ»؟",
+          options: ["لفظ الجلالة «اللهُ»", "«الرزقَ»", "ضمير مستتر تقديره (هو)", "واو الجماعة"],
+          correct: 2,
+          explain: "«اللهُ» مبتدأ لأنه جاء قبل الفعل والفاعل لا يتقدم على فعله أبداً؛ لذا فالفاعل ضمير مستتر تقديره (هو)."
+        },
+        {
+          q: "في قوله تعالى: «ولما رجع موسى إلى قومه»، ما علامة رفع الفاعل «موسى»؟",
+          options: ["الضمة الظاهرة", "الألف لأنه مثنى", "الضمة المقدرة للتعذر لأنه اسم مقصور", "الواو لأنه من الأسماء الخمسة"],
+          correct: 2,
+          explain: "«موسى» اسم مقصور آخره ألف لازمة/لينة، وتُقدَّر عليه الضمة للتعذر."
+        },
+        {
+          q: "في قوله تعالى: «وراودتْهُ التي هو في بيتها»، ما نوع الفاعل؟",
+          options: ["الهاء المتصلة بالفعل", "تاء التأنيث", "ضمير مستتر تقديره (هي)", "اسم موصول («التي») مبني في محل رفع فاعل"],
+          correct: 3,
+          explain: "الهاء مفعول به والتاء تاء التأنيث، والفاعل هو الاسم الموصول «التي» مبني في محل رفع فاعل."
+        },
+        {
+          q: "ما إعراب «فتيانِ» في قوله تعالى: «ودخل معه السجنَ فتيانِ»؟",
+          options: [
+            "مفعول به منصوب",
+            "فاعل مؤخر مرفوع بالألف لأنه مثنى",
+            "مبتدأ مؤخر مرفوع",
+            "خبر مرفوع بالألف"
+          ],
+          correct: 1,
+          explain: "يجوز أن يتأخر الفاعل عن المفعول به؛ «السجنَ» مفعول به متقدم، و«فتيانِ» فاعل مؤخر مرفوع بالألف."
+        },
+        {
+          q: "في قوله تعالى: «الذين يتبعون الرسولَ»، ما الفاعل للفعل «يتبعون»؟",
+          options: ["ضمير مستتر تقديره (هم)", "الاسم الموصول «الذين»", "واو الجماعة ضمير متصل في محل رفع فاعل", "«الرسولَ»"],
+          correct: 2,
+          explain: "الفعل من الأفعال الخمسة، والفاعل هو «واو الجماعة» ضمير متصل مبني في محل رفع فاعل، ولا يُقال مستتر تقديره هم."
+        },
+        {
+          q: "أي مثال يوضح تقديم الخبر وجوباً (القاعدة المطلوبة للامتحان)؟",
+          options: ["في التأني السلامةُ", "«وعلى أبصارهم غشاوةٌ»", "السلامةُ في التأني", "«اللهُ غفورٌ رحيمٌ»"],
+          correct: 1,
+          explain: "يتقدم الخبر وجوباً (المطلوب للامتحان) إذا كان المبتدأ نكرة والخبر شبه جملة، مثل «وعلى أبصارهم غشاوةٌ»."
+        },
+        {
+          q: "ما نوع الخبر في قوله تعالى: «أولئك جزاؤهم مغفرةٌ من ربهم»؟",
+          options: ["خبر مفرد", "خبر جملة اسمية", "خبر جملة فعلية", "خبر شبه جملة"],
+          correct: 1,
+          explain: "الخبر هو «جزاؤهم مغفرةٌ»، وهو جملة اسمية تشتمل على رابط (الهاء) يعود على المبتدأ."
+        }
+      ];
+
+      // Helpers
+      function updateProgress() {
+        const tabsCount = Object.keys(state.visitedTabs).length;
+        const parsedCount = Object.keys(state.parsedIds).length;
+        const tabPct = (tabsCount / 6) * 40;
+        const parsePct = (parsedCount / labExamples.length) * 35;
+        const quizPct = state.bestScore !== null ? (state.bestScore / quizQuestions.length) * 25 : 0;
+        const total = Math.min(100, Math.round(tabPct + parsePct + quizPct));
+
+        document.getElementById("progress-pct").textContent = total + "%";
+        document.getElementById("progress-fill").style.width = total + "%";
+        document.getElementById("stat-tabs").textContent = "الأقسام: " + tabsCount + "/6";
+        document.getElementById("stat-parsed").textContent = "الإعراب: " + parsedCount + "/" + labExamples.length;
+        document.getElementById("stat-quiz").textContent = "الاختبار: " + (state.bestScore !== null ? state.bestScore + "/12" : "—");
+
+        document.querySelectorAll(".nav-tab").forEach(btn => {
+          const t = btn.getAttribute("data-tab");
+          btn.classList.toggle("visited", Boolean(state.visitedTabs[t]));
+        });
+      }
+
+      function switchTab(tabId) {
+        state.activeTab = tabId;
+        state.visitedTabs[tabId] = true;
+        saveState();
+
+        document.querySelectorAll(".nav-tab").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-tab") === tabId);
+        });
+        document.querySelectorAll(".section-panel").forEach(sec => {
+          sec.classList.toggle("active", sec.id === "panel-" + tabId);
+        });
+        updateProgress();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // Render Mind Map
+      let currentMmTarget = "subject";
+      document.querySelectorAll(".mm-node").forEach(node => {
+        node.addEventListener("click", () => {
+          const key = node.getAttribute("data-mm");
+          const info = mmData[key];
+          if (!info) return;
+          document.querySelectorAll(".mm-node").forEach(n => n.classList.remove("selected"));
+          node.classList.add("selected");
+          document.getElementById("mm-detail-kicker").textContent = info.kicker;
+          document.getElementById("mm-detail-title").textContent = info.title;
+          document.getElementById("mm-detail-text").textContent = info.text;
+          currentMmTarget = info.target;
+        });
+      });
+
+      document.getElementById("mm-detail-btn").addEventListener("click", () => {
+        switchTab(currentMmTarget);
+      });
+
+      // Render Agency toggle
+      function renderAgency(mode) {
+        const box = document.getElementById("agency-content");
+        box.innerHTML = agencyData[mode].map(item => `
+          <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px;">
+            <div class="quran-text" style="font-size:1.38rem;">${item.ex}</div>
+            <p class="muted" style="font-size:0.86rem; margin-top:4px;">${item.note}</p>
+          </div>
+        `).join("");
+      }
+
+      document.querySelectorAll("#agency-pills .filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#agency-pills .filter-pill").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderAgency(btn.getAttribute("data-agency"));
+        });
+      });
+
+      // Render Parsing Lab
+      function getFilteredLab() {
+        const q = state.labSearch.trim();
+        return labExamples.filter(ex => {
+          const matchFilter = state.labFilter === "all" || ex.tags.includes(state.labFilter);
+          const matchSearch = !q || ex.text.includes(q) || ex.badge.includes(q) ||
+            (ex.note && ex.note.includes(q)) ||
+            ex.words.some(w => w.w.includes(q) || w.r.includes(q));
+          return matchFilter && matchSearch;
+        });
+      }
+
+      function renderLab(forceOpen) {
+        const grid = document.getElementById("lab-grid");
+        const items = getFilteredLab();
+        if (!items.length) {
+          grid.innerHTML = `<div class="card" style="grid-column:1/-1; text-align:center;">لا توجد أمثلة مطابقة لبحثك. جرّب كلمة أخرى مثل «موسى» أو «جاء».</div>`;
+          return;
+        }
+        grid.innerHTML = items.map(ex => {
+          const isParsed = Boolean(state.parsedIds[ex.id]);
+          const chips = ex.words.map((w, idx) => {
+            const cls = w.role === "subject" ? "subject-chip" : (w.role === "warn" ? "warn-chip" : "");
+            return `<button class="word-chip ${cls}" data-ex="${ex.id}" data-wi="${idx}">${w.w}</button>`;
+          }).join("");
+          const rows = ex.words.map(w => `
+            <div class="parse-row"><strong>${w.w}:</strong><span>${w.r}</span></div>
+          `).join("");
+          return `
+            <article class="parse-card ${isParsed ? "parsed" : ""}" id="parse-card-${ex.id}">
+              <div class="parse-card-top">
+                <span class="badge ${ex.tags.includes("warning") ? "badge-amber" : "badge-green"}">${ex.badge}</span>
+                <button class="btn btn-outline btn-sm btn-toggle-parse" data-ex="${ex.id}">
+                  ${forceOpen ? "إخفاء الإعراب" : "الإعراب الكامل"}
+                </button>
+              </div>
+              <div class="quran-text" style="font-size:1.35rem;">${ex.text}</div>
+              <div class="word-chips">${chips}</div>
+              <div class="parse-word-detail" id="pwd-${ex.id}">اضغط على أي كلمة بالأعلى لعرض إعرابها الفوري.</div>
+              <div class="parse-full-list ${forceOpen ? "open" : ""}" id="pfl-${ex.id}">
+                ${rows}
+              </div>
+              ${ex.note ? `<div class="teacher-note"><strong>تنبيه:</strong> ${ex.note}</div>` : ""}
+            </article>
+          `;
+        }).join("");
+
+        grid.querySelectorAll(".word-chip").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const exId = Number(btn.getAttribute("data-ex"));
+            const wi = Number(btn.getAttribute("data-wi"));
+            const ex = labExamples.find(item => item.id === exId);
+            if (!ex) return;
+            const card = document.getElementById("parse-card-" + exId);
+            card.querySelectorAll(".word-chip").forEach(c => c.classList.remove("active"));
+            btn.classList.add("active");
+            const detail = document.getElementById("pwd-" + exId);
+            const wordObj = ex.words[wi];
+            detail.innerHTML = `<strong>${wordObj.w}:</strong> ${wordObj.r}`;
+            state.parsedIds[exId] = true;
+            card.classList.add("parsed");
+            saveState();
+            updateProgress();
+          });
+        });
+
+        grid.querySelectorAll(".btn-toggle-parse").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const exId = Number(btn.getAttribute("data-ex"));
+            const list = document.getElementById("pfl-" + exId);
+            const isOpen = list.classList.toggle("open");
+            btn.textContent = isOpen ? "إخفاء الإعراب" : "الإعراب الكامل";
+            if (isOpen) {
+              state.parsedIds[exId] = true;
+              document.getElementById("parse-card-" + exId).classList.add("parsed");
+              saveState();
+              updateProgress();
+            }
+          });
+        });
+      }
+
+      document.querySelectorAll("#lab-filters .filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#lab-filters .filter-pill").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.labFilter = btn.getAttribute("data-filter");
+          renderLab(false);
+        });
+      });
+
+      document.getElementById("lab-search").addEventListener("input", e => {
+        state.labSearch = e.target.value;
+        renderLab(false);
+      });
+
+      document.getElementById("btn-expand-all").addEventListener("click", () => {
+        labExamples.forEach(ex => { state.parsedIds[ex.id] = true; });
+        saveState();
+        updateProgress();
+        renderLab(true);
+      });
+
+      document.getElementById("btn-collapse-all").addEventListener("click", () => {
+        renderLab(false);
+      });
+
+      // Render Sentence Transformer
+      function renderTxButtons() {
+        const container = document.getElementById("tx-examples");
+        container.innerHTML = txExamples.map((ex, i) => `
+          <button class="filter-pill ${i === state.txIndex ? "active" : ""}" data-tx="${i}">${ex.label}</button>
+        `).join("");
+        container.querySelectorAll(".filter-pill").forEach(btn => {
+          btn.addEventListener("click", () => {
+            state.txIndex = Number(btn.getAttribute("data-tx"));
+            renderTxButtons();
+            renderTxStage();
+          });
+        });
+      }
+
+      function renderTxStage() {
+        const item = txExamples[state.txIndex][state.txMode];
+        const isVerbal = state.txMode === "verbal";
+        document.getElementById("tx-mode-verbal").className = isVerbal ? "btn btn-primary" : "btn btn-outline";
+        document.getElementById("tx-mode-nominal").className = !isVerbal ? "btn btn-primary" : "btn btn-outline";
+
+        const badge = document.getElementById("tx-type-badge");
+        badge.textContent = isVerbal ? "جملة فعلية (الفعل أولاً)" : "جملة اسمية (الاسم مبتدأ أولاً)";
+        badge.className = isVerbal ? "badge badge-green" : "badge badge-amber";
+
+        document.getElementById("tx-sentence").textContent = item.sentence;
+        document.getElementById("tx-tokens").innerHTML = item.tokens.map(t => `
+          <div class="token-box">
+            <div class="tok-word">${t.w}</div>
+            <div class="tok-role">${t.role}</div>
+            <div class="tok-desc">${t.d}</div>
+          </div>
+        `).join("");
+        document.getElementById("tx-explanation").textContent = item.exp;
+        document.getElementById("tx-wrong").textContent = item.wrong;
+      }
+
+      document.getElementById("tx-mode-verbal").addEventListener("click", () => {
+        state.txMode = "verbal";
+        renderTxStage();
+      });
+      document.getElementById("tx-mode-nominal").addEventListener("click", () => {
+        state.txMode = "nominal";
+        renderTxStage();
+      });
+
+      // Maf'ool bihi interactive analyzer
+      function highlightMafool(part) {
+        const v = document.getElementById("mf-verb");
+        const s = document.getElementById("mf-subj");
+        const o = document.getElementById("mf-obj");
+        [v, s, o].forEach(el => { el.style.background = "transparent"; el.style.color = "var(--primary-dark)"; });
+        const ans = document.getElementById("mf-answer");
+        if (part === "verb") {
+          v.style.background = "#dbeafe";
+          ans.textContent = "«كتبَ»: فعل ماضٍ مبني على الفتح (الحدث).";
+        } else if (part === "subj") {
+          s.style.background = "#d1fae5";
+          ans.textContent = "من الذي كتب؟ «محمدٌ» → فاعل مرفوع وعلامة رفعه الضمة (قام بالفعل).";
+        } else {
+          o.style.background = "#fde68a";
+          ans.textContent = "ما الذي كُتب؟ «الدرسَ» → مفعول به منصوب وعلامة نصبه الفتحة (وقع عليه فعل الفاعل).";
+        }
+      }
+      document.getElementById("btn-mf-verb").addEventListener("click", () => highlightMafool("verb"));
+      document.getElementById("btn-mf-subj").addEventListener("click", () => highlightMafool("subj"));
+      document.getElementById("btn-mf-obj").addEventListener("click", () => highlightMafool("obj"));
+
+      // Render Khabar Practice
+      const khabarChoices = ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"];
+      function renderKhabarPractice() {
+        const list = document.getElementById("khabar-practice-list");
+        list.innerHTML = khabarPractice.map(item => `
+          <div class="practice-item">
+            <div class="quran-text" style="font-size:1.32rem; margin-bottom:8px;">${item.id}. ${item.text}</div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              ${khabarChoices.map(ch => `
+                <button class="filter-pill kp-btn" data-id="${item.id}" data-choice="${ch}">${ch}</button>
+              `).join("")}
+            </div>
+            <div class="practice-feedback" id="kp-fb-${item.id}"></div>
+          </div>
+        `).join("");
+
+        list.querySelectorAll(".kp-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const id = Number(btn.getAttribute("data-id"));
+            const ch = btn.getAttribute("data-choice");
+            const item = khabarPractice.find(x => x.id === id);
+            const fb = document.getElementById("kp-fb-" + id);
+            btn.parentElement.querySelectorAll(".kp-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            if (ch === item.answer) {
+              fb.className = "practice-feedback ok";
+              fb.textContent = "أحسنت! الخبر هو «" + item.khabar + "» ونوعه: " + item.answer + ".";
+            } else {
+              fb.className = "practice-feedback err";
+              fb.textContent = "حاول مجدداً — الخبر الصحيح هنا هو «" + item.khabar + "» ونوعه: " + item.answer + ".";
+            }
+          });
+        });
+      }
+
+      // Render Quiz
+      function renderQuiz() {
+        const total = quizQuestions.length;
+        const counter = document.getElementById("quiz-counter");
+        const scoreBadge = document.getElementById("quiz-score-badge");
+        const fill = document.getElementById("quiz-progress-fill");
+        const body = document.getElementById("quiz-body");
+
+        scoreBadge.textContent = "النقاط: " + state.quizScore;
+
+        if (state.quizDone) {
+          counter.textContent = "اكتمل الاختبار!";
+          fill.style.width = "100%";
+          const pct = Math.round((state.quizScore / total) * 100);
+          const msg = pct >= 90
+            ? "ممتاز جداً! استوعبت أدق تفاصيل المحاضرة وتنبيهاتها."
+            : pct >= 70
+              ? "أداء رائع! راجع الأسئلة التي أخطأت فيها لتتقن كل القواعد."
+              : "بداية جيدة! ننصحك بمراجعة مختبر الإعراب ومحول الجمل ثم المحاولة مجدداً.";
+          body.innerHTML = `
+            <div style="text-align:center; padding:18px 8px;">
+              <div class="quran-text" style="font-size:2.4rem; color:var(--primary);">${state.quizScore} / ${total} (${pct}%)</div>
+              <p style="font-size:1.05rem; margin:10px 0 18px; font-weight:600;">${msg}</p>
+              <button class="btn btn-primary" id="btn-quiz-restart">إعادة الاختبار</button>
+            </div>
+          `;
+          document.getElementById("btn-quiz-restart").addEventListener("click", () => {
+            state.quizIndex = 0;
+            state.quizScore = 0;
+            state.quizAnswered = false;
+            state.quizDone = false;
+            renderQuiz();
+          });
+          return;
+        }
+
+        const qObj = quizQuestions[state.quizIndex];
+        counter.textContent = "السؤال " + (state.quizIndex + 1) + " من " + total;
+        fill.style.width = Math.round((state.quizIndex / total) * 100) + "%";
+
+        body.innerHTML = `
+          <h3 style="font-size:1.18rem; color:var(--primary-dark); margin-bottom:14px;">${qObj.q}</h3>
+          <div id="quiz-options">
+            ${qObj.options.map((opt, idx) => `
+              <button class="quiz-option" data-oi="${idx}">${opt}</button>
+            `).join("")}
+          </div>
+          <div id="quiz-explain" style="display:none; margin-top:12px;"></div>
+          <div style="margin-top:14px; text-align:left;">
+            <button class="btn btn-primary" id="btn-quiz-next" style="display:none;">
+              ${state.quizIndex === total - 1 ? "عرض النتيجة النهائية ←" : "السؤال التالي ←"}
+            </button>
+          </div>
+        `;
+
+        state.quizAnswered = false;
+        body.querySelectorAll(".quiz-option").forEach(btn => {
+          btn.addEventListener("click", () => {
+            if (state.quizAnswered) return;
+            state.quizAnswered = true;
+            const chosen = Number(btn.getAttribute("data-oi"));
+            const isRight = chosen === qObj.correct;
+            if (isRight) state.quizScore += 1;
+            scoreBadge.textContent = "النقاط: " + state.quizScore;
+
+            body.querySelectorAll(".quiz-option").forEach((b, idx) => {
+              b.disabled = true;
+              if (idx === qObj.correct) b.classList.add("correct");
+              else if (idx === chosen && !isRight) b.classList.add("wrong");
+            });
+
+            const expEl = document.getElementById("quiz-explain");
+            expEl.style.display = "block";
+            expEl.className = isRight ? "parse-word-detail" : "teacher-note";
+            expEl.innerHTML = (isRight ? "<strong>إجابة صحيحة!</strong> " : "<strong>إجابة غير صحيحة.</strong> ") + qObj.explain;
+
+            document.getElementById("btn-quiz-next").style.display = "inline-flex";
+          });
+        });
+
+        document.getElementById("btn-quiz-next").addEventListener("click", () => {
+          if (state.quizIndex < total - 1) {
+            state.quizIndex += 1;
+          } else {
+            state.quizDone = true;
+            if (state.bestScore === null || state.quizScore > state.bestScore) {
+              state.bestScore = state.quizScore;
+              saveState();
+              updateProgress();
+            }
+          }
+          renderQuiz();
+        });
+      }
+
+      // Bind Nav Tabs & Jump Buttons
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
+      });
+      document.querySelectorAll("[data-jump]").forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.getAttribute("data-jump")));
+      });
+
+      // Init
+      loadState();
+      renderAgency("did");
+      renderLab(false);
+      renderTxButtons();
+      renderTxStage();
+      renderKhabarPractice();
+      renderQuiz();
+      updateProgress();
+    })();
+  </script>
+
+<div id="nahw-chrome-foot"><div class="nf-in">
+<a class="nf-btn" href="lesson-1.html">→ الدرس السابق: الجملة الاسمية</a>
+<a class="nf-btn nf-main" href="index.html">كل الدروس</a>
+<a class="nf-btn" href="lesson-3.html">الدرس التالي: الفاعل والمفعول به والبناء للمجهول ←</a>
+</div><div class="nf-credit">محتوى الدروس من محاضرات م. عزة فكري — مادة النحو، الفرقة الثانية</div></div>
+</body></html>
