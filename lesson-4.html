@@ -204,7 +204,7 @@
     <nav class="bg-emerald-950/70 border-t border-white/10 sticky top-0 z-40 backdrop-blur-md">
       <div class="max-w-6xl mx-auto px-3 sm:px-6">
         <div id="nav-tabs" class="nav-scroll flex items-center gap-1.5 overflow-x-auto py-2.5">
-          <button type="button" data-tab="intro" class="tab-btn active shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-amber-500 text-emerald-950 shadow-sm">
+          <button type="button" data-tab="intro" class="tab-btn shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-amber-500 text-emerald-950 shadow-sm active">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="compass" class="lucide lucide-compass w-4 h-4"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path><circle cx="12" cy="12" r="10"></circle></svg>
             <span>التمهيد والنواسخ</span>
           </button>
@@ -237,7 +237,7 @@
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
     <!-- ==================== TAB 1: INTRO & NAWASIKH ==================== -->
-    <section id="tab-intro" class="tab-panel active space-y-6">
+    <section id="tab-intro" class="tab-panel space-y-6 active">
       <!-- Quick Overview Stats -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <div class="bg-white rounded-2xl p-4 border border-emerald-900/10 shadow-sm card-hover cursor-pointer" onclick="switchTab('exercises')">
@@ -413,7 +413,7 @@
     </section>
 
     <!-- ==================== TAB 2: EXERCISES P.86 ==================== -->
-    <section id="tab-exercises" class="tab-panel space-y-6">
+    <section id="tab-exercises" class="tab-panel space-y-6 hidden">
       <div class="bg-white rounded-3xl p-5 sm:p-6 border border-emerald-900/10 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
           <div>
@@ -936,7 +936,7 @@
     </section>
 
     <!-- ==================== TAB 3: KANA & SISTERS ==================== -->
-    <section id="tab-kana" class="tab-panel space-y-6">
+    <section id="tab-kana" class="tab-panel space-y-6 hidden">
       <!-- Interactive Rule Banner -->
       <div class="bg-gradient-to-l from-emerald-900 via-emerald-800 to-teal-800 text-white rounded-3xl p-5 sm:p-6 shadow-md">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -1324,7 +1324,7 @@
     </section>
 
     <!-- ==================== TAB 4: QURANIC EXAMPLES & IRAB ==================== -->
-    <section id="tab-quran" class="tab-panel space-y-6">
+    <section id="tab-quran" class="tab-panel space-y-6 hidden">
       <!-- 8 Quranic Examples Interactive Section -->
       <div class="bg-white rounded-3xl p-5 sm:p-6 border border-emerald-900/10 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-5">
@@ -1584,7 +1584,7 @@
     </section>
 
     <!-- ==================== TAB 5: EXTRA BAA IN KHABAR LAYSA ==================== -->
-    <section id="tab-baa" class="tab-panel space-y-6">
+    <section id="tab-baa" class="tab-panel space-y-6 hidden">
       <div class="bg-white rounded-3xl p-5 sm:p-6 border border-emerald-900/10 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
           <div>
@@ -1651,7 +1651,7 @@
     </section>
 
     <!-- ==================== TAB 6: COMPREHENSIVE QUIZ ==================== -->
-    <section id="tab-quiz" class="tab-panel space-y-6">
+    <section id="tab-quiz" class="tab-panel space-y-6 hidden">
       <div class="bg-white rounded-3xl p-5 sm:p-6 border border-emerald-900/10 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5 pb-4 border-b border-stone-100">
           <div>
