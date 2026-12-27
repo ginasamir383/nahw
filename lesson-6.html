@@ -1,0 +1,1965 @@
+<html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنّ وأخواتها — دروس النحو</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cairo:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f4c5c;
+      --primary-dark: #0a313c;
+      --gold: #c89b3c;
+      --gold-light: #f4e4bd;
+      --cream: #faf7f0;
+      --surface: #ffffff;
+      --nasb: #b45309;
+      --nasb-bg: #fef3c7;
+      --raf: #047857;
+      --raf-bg: #d1fae5;
+    }
+
+    body {
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      background-color: var(--cream);
+      color: #1f2937;
+      background-image:
+        radial-gradient(circle at 20px 20px, rgba(15, 76, 92, 0.04) 2px, transparent 0),
+        radial-gradient(circle at 60px 60px, rgba(200, 155, 60, 0.05) 2px, transparent 0);
+      background-size: 80px 80px;
+    }
+
+    .quran-text {
+      font-family: 'Amiri', serif;
+      line-height: 2;
+    }
+
+    .hero-pattern {
+      background: linear-gradient(135deg, #0a313c 0%, #0f4c5c 55%, #165e70 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-pattern::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23f4e4bd' stroke-width='1'%3E%3Cpath d='M30 0l30 30-30 30L0 30z'/%3E%3Ccircle cx='30' cy='30' r='12'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .tab-btn {
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .tab-btn.active {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 76, 92, 0.25);
+    }
+
+    .card-lift {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card-lift:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(15, 76, 92, 0.1);
+    }
+
+    .fade-in {
+      animation: fadeIn 0.3s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide-lam {
+      transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .badge-nasb {
+      background-color: var(--nasb-bg);
+      color: var(--nasb);
+      border: 1px solid #fcd34d;
+    }
+
+    .badge-raf {
+      background-color: var(--raf-bg);
+      color: var(--raf);
+      border: 1px solid #6ee7b7;
+    }
+
+    .badge-gold {
+      background-color: #fbf3df;
+      color: #8a6412;
+      border: 1px solid #e6c677;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .toggle-pill.active {
+      background-color: var(--primary);
+      color: white;
+    }
+
+    .word-token {
+      transition: all 0.25s ease;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.z-10{z-index:10}.z-30{z-index:30}.mx-1{margin-left:0.25rem;margin-right:0.25rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-9{height:2.25rem}.h-full{height:100%}.h-6{height:1.5rem}.h-7{height:1.75rem}.min-h-screen{min-height:100vh}.w-2{width:0.5rem}.w-9{width:2.25rem}.w-full{width:100%}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-fit{width:-moz-fit-content;width:fit-content}.min-w-\[210px\]{min-width:210px}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-start{justify-content:flex-start}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-4{border-bottom-width:4px}.border-t{border-top-width:1px}.border-\[\#c89b3c\]{--tw-border-opacity:1;border-color:rgb(200 155 60 / var(--tw-border-opacity, 1))}.border-\[\#c89b3c\]\/40{border-color:rgb(200 155 60 / 0.4)}.border-\[\#dfd2b0\]{--tw-border-opacity:1;border-color:rgb(223 210 176 / var(--tw-border-opacity, 1))}.border-\[\#e6c677\]{--tw-border-opacity:1;border-color:rgb(230 198 119 / var(--tw-border-opacity, 1))}.border-\[\#e8dfc8\]{--tw-border-opacity:1;border-color:rgb(232 223 200 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-rose-100{--tw-border-opacity:1;border-color:rgb(255 228 230 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-teal-100{--tw-border-opacity:1;border-color:rgb(204 251 241 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/25{border-color:rgb(255 255 255 / 0.25)}.border-\[\#0f4c5c\]\/20{border-color:rgb(15 76 92 / 0.2)}.border-\[\#ebe3ce\]{--tw-border-opacity:1;border-color:rgb(235 227 206 / var(--tw-border-opacity, 1))}.bg-\[\#0f4c5c\]{--tw-bg-opacity:1;background-color:rgb(15 76 92 / var(--tw-bg-opacity, 1))}.bg-\[\#c89b3c\]{--tw-bg-opacity:1;background-color:rgb(200 155 60 / var(--tw-bg-opacity, 1))}.bg-\[\#f4efe2\]{--tw-bg-opacity:1;background-color:rgb(244 239 226 / var(--tw-bg-opacity, 1))}.bg-\[\#faf7f0\]{--tw-bg-opacity:1;background-color:rgb(250 247 240 / var(--tw-bg-opacity, 1))}.bg-\[\#fbf3df\]{--tw-bg-opacity:1;background-color:rgb(251 243 223 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/60{background-color:rgb(255 251 235 / 0.6)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50\/50{background-color:rgb(236 253 245 / 0.5)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-rose-50\/50{background-color:rgb(255 241 242 / 0.5)}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-700{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.bg-teal-50\/50{background-color:rgb(240 253 250 / 0.5)}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-\[\#0a313c\]{--tw-gradient-from:#0a313c var(--tw-gradient-from-position);--tw-gradient-to:rgb(10 49 60 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#faf7f0\]{--tw-gradient-from:#faf7f0 var(--tw-gradient-from-position);--tw-gradient-to:rgb(250 247 240 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-\[\#0f4c5c\]{--tw-gradient-to:#0f4c5c var(--tw-gradient-to-position)}.to-\[\#f4efe2\]{--tw-gradient-to:#f4efe2 var(--tw-gradient-to-position)}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-3\.5{padding:0.875rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-4{padding-bottom:1rem}.text-center{text-align:center}.text-right{text-align:right}.align-middle{vertical-align:middle}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-base{font-size:1rem;line-height:1.5rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.text-\[\#047857\]{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-\[\#0a313c\]{--tw-text-opacity:1;color:rgb(10 49 60 / var(--tw-text-opacity, 1))}.text-\[\#0f4c5c\]{--tw-text-opacity:1;color:rgb(15 76 92 / var(--tw-text-opacity, 1))}.text-\[\#8a6412\]{--tw-text-opacity:1;color:rgb(138 100 18 / var(--tw-text-opacity, 1))}.text-\[\#b45309\]{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-\[\#f4e4bd\]{--tw-text-opacity:1;color:rgb(244 228 189 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.decoration-amber-400{-webkit-text-decoration-color:#fbbf24;text-decoration-color:#fbbf24}.decoration-emerald-400{-webkit-text-decoration-color:#34d399;text-decoration-color:#34d399}.opacity-80{opacity:0.8}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-500{transition-duration:500ms}.hover\:border-\[\#0f4c5c\]:hover{--tw-border-opacity:1;border-color:rgb(15 76 92 / var(--tw-border-opacity, 1))}.hover\:bg-\[\#0a313c\]:hover{--tw-bg-opacity:1;background-color:rgb(10 49 60 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#b58a2d\]:hover{--tw-bg-opacity:1;background-color:rgb(181 138 45 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#f4e4bd\]:hover{--tw-bg-opacity:1;background-color:rgb(244 228 189 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-start{align-items:flex-start}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}.md\:self-center{align-self:center}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style><meta name="description" content="الحروف الناسخة الستة ومعانيها، كسر همزة «إنّ» وفتح «أنّ»، ما الكافّة، أنواع الخبر، واللام المزحلقة — مع اختبار شامل."><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230f3b2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27%23c8a24a%27 font-family=%27serif%27%3Eن%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style id="nahw-chrome">
+  :root{--nahw-green:#0f3b2e;--nahw-green-2:#14523f;--nahw-gold:#c8a24a;--nahw-cream:#f7f1e6;--nahw-ink:#1e2a24;}
+  #nahw-chrome-bar,#nahw-chrome-foot,#nahw-chrome-bar *,#nahw-chrome-foot *{box-sizing:border-box;}
+  #nahw-chrome-bar{background:#fffdf8;border-bottom:1px solid #e6dcc8;font-family:Cairo,"Segoe UI",system-ui,sans-serif;direction:rtl;}
+  #nahw-chrome-bar .nb-in{max-width:1180px;margin:0 auto;padding:9px 16px;display:flex;align-items:center;gap:12px;}
+  #nahw-chrome-bar .nb-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--nahw-green);font-weight:800;font-size:15px;line-height:1;}
+  #nahw-chrome-bar .nb-mark{width:28px;height:28px;border-radius:9px;background:var(--nahw-green);color:var(--nahw-gold);display:flex;align-items:center;justify-content:center;font-family:Amiri,serif;font-size:16px;font-weight:700;}
+  #nahw-chrome-bar .nb-sub{color:#7b6f5c;font-size:12px;font-weight:600;margin-inline-start:2px;}
+  #nahw-chrome-bar .nb-spacer{flex:1;}
+  #nahw-chrome-bar .nb-link{text-decoration:none;color:var(--nahw-green);font-size:13px;font-weight:700;border:1px solid #d9cdb4;border-radius:999px;padding:6px 13px;white-space:nowrap;transition:.15s;}
+  #nahw-chrome-bar .nb-link:hover{background:var(--nahw-cream);border-color:var(--nahw-gold);}
+  #nahw-chrome-foot{background:var(--nahw-cream);border-top:1px solid #e6dcc8;font-family:Cairo,"Segoe UI",system-ui,sans-serif;direction:rtl;margin-top:36px;padding:26px 16px 30px;}
+  #nahw-chrome-foot .nf-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;}
+  #nahw-chrome-foot .nf-btn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:14px;font-weight:700;border-radius:12px;padding:11px 18px;border:1px solid #d9cdb4;background:#fffdf8;color:var(--nahw-green);transition:.15s;}
+  #nahw-chrome-foot .nf-btn:hover{border-color:var(--nahw-gold);transform:translateY(-1px);}
+  #nahw-chrome-foot .nf-main{background:var(--nahw-green);color:#f7f1e6;border-color:var(--nahw-green);}
+  #nahw-chrome-foot .nf-main:hover{background:var(--nahw-green-2);}
+  #nahw-chrome-foot .nf-off{opacity:.35;pointer-events:none;}
+  #nahw-chrome-foot .nf-credit{max-width:1180px;margin:16px auto 0;text-align:center;color:#8a7d68;font-size:12px;}
+  @media (max-width:520px){
+    #nahw-chrome-bar .nb-sub{display:none;}
+    #nahw-chrome-foot .nf-btn{font-size:13px;padding:10px 13px;}
+  }
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+<div id="nahw-chrome-bar"><div class="nb-in">
+  <a class="nb-brand" href="index.html"><span class="nb-mark">ن</span><span>دروس النحو</span></a>
+  <span class="nb-sub">م. عزة فكري · الفرقة الثانية</span>
+  <span class="nb-spacer"></span>
+  <a class="nb-link" href="index.html">كل الدروس</a>
+</div></div>
+
+
+  <!-- Header / Hero -->
+  <header class="hero-pattern text-white shadow-lg border-b-4 border-[#c89b3c]">
+    <div class="max-w-6xl mx-auto px-4 py-6 sm:py-8 relative z-10">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur text-[#f4e4bd] text-xs sm:text-sm font-semibold border border-[#c89b3c]/40">
+            <span>نحو</span>
+            <span>•</span>
+            <span>م. عزة فكري</span>
+            <span>•</span>
+            <span>الفرقة الثانية</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+            منصة <span class="text-[#f4e4bd]">إنَّ وأخواتها</span> التفاعلية
+          </h1>
+          <p class="text-sm sm:text-base text-teal-100 max-w-2xl">
+            شرح تفاعلي شامل لكافة نقاط المحاضرة: الحروف الناسخة ومعانيها، التنبيهات، الإعراب المقارن، أنواع الخبر، التقديم، اللام المزحلقة، واختبار تفاعلي فوري.
+          </p>
+        </div>
+
+        <!-- Progress Mini Card -->
+        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-4 min-w-[210px] self-start md:self-center">
+          <div class="flex items-center justify-between text-xs text-teal-100 mb-1.5">
+            <span>تقدّمك في الدرس</span>
+            <span id="progress-label" class="font-bold text-[#f4e4bd]">14%</span>
+          </div>
+          <div class="w-full h-2.5 bg-white/20 rounded-full overflow-hidden">
+            <div id="progress-bar" class="h-full bg-[#c89b3c] rounded-full transition-all duration-500" style="width: 14%;"></div>
+          </div>
+          <div class="mt-2.5 flex items-center justify-between text-xs">
+            <span class="text-teal-100">الأقسام المُستكشَفة:</span>
+            <span id="visited-count" class="font-bold text-white">1 / 7</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-3 sm:px-4">
+      <div class="flex items-center gap-1.5 sm:gap-2 py-2.5 overflow-x-auto no-scrollbar" id="nav-tabs" role="tablist">
+        <button data-tab="overview" class="tab-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ١. القاعدة والمقارنة
+        </button>
+        <button data-tab="sisters" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ٢. الحروف ومعانيها
+        </button>
+        <button data-tab="notes" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ٣. التنبيهات الذهبية
+        </button>
+        <button data-tab="irab" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ٤. مختبر الإعراب
+        </button>
+        <button data-tab="khabar" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ٥. أنواع الخبر والتقديم
+        </button>
+        <button data-tab="lam" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ٦. اللام المزحلقة
+        </button>
+        <button data-tab="quiz" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-gray-700 hover:bg-gray-100">
+          ٧. اختبر نفسك
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- TAB 1: Overview & Comparison -->
+    <section id="tab-overview" class="tab-panel fade-in space-y-6">
+      <!-- Intro Definition -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7">
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0f4c5c] text-white">تعريف الدرس</span>
+          <span class="px-3 py-1 rounded-full text-xs font-bold badge-gold">٦ أحرف ناسخة</span>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mb-2">ما هي إنَّ وأخواتها؟</h2>
+        <p class="text-gray-700 leading-relaxed text-sm sm:text-base mb-5">
+          هي <strong>ستة أحرف ناسخة</strong>:
+          <span class="inline-flex flex-wrap gap-1.5 mx-1 align-middle">
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#fbf3df] text-[#8a6412] font-bold border border-[#e6c677]">إنَّ</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#fbf3df] text-[#8a6412] font-bold border border-[#e6c677]">أنَّ</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#fbf3df] text-[#8a6412] font-bold border border-[#e6c677]">كأنَّ</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#fbf3df] text-[#8a6412] font-bold border border-[#e6c677]">لكنَّ</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#fbf3df] text-[#8a6412] font-bold border border-[#e6c677]">ليتَ</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-[#fbf3df] text-[#8a6412] font-bold border border-[#e6c677]">لعلَّ</span>
+          </span>
+          (لاحظ أن النون مشدّدة في: إنَّ، أنَّ، كأنَّ، لكنَّ). تدخل على <strong>الجملة الاسمية</strong> فـ<span class="font-bold text-[#b45309]">تنصب المبتدأ</span> ويُسمّى اسمها، و<span class="font-bold text-[#047857]">ترفع الخبر</span> ويُسمّى خبرها.
+        </p>
+
+        <!-- Comparison Grid: Kana vs Inna -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/50 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-lg font-extrabold text-emerald-900">كان وأخواتها</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-700 text-white">أفعال ناسخة</span>
+            </div>
+            <ul class="space-y-2 text-sm text-emerald-950">
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-600"></span> تدخل على الجملة الاسمية بكل أنواع خبرها وتقديمه.</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-600"></span> <strong>المبتدأ (اسمها):</strong> يبقى <span class="badge-raf px-1.5 py-0.5 rounded text-xs font-bold">مرفوعًا</span></li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-600"></span> <strong>الخبر (خبرها):</strong> يُصبح <span class="badge-nasb px-1.5 py-0.5 rounded text-xs font-bold">منصوبًا</span></li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border-2 border-amber-300 bg-amber-50/60 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-lg font-extrabold text-amber-900">إنَّ وأخواتها</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-600 text-white">حروف ناسخة</span>
+            </div>
+            <ul class="space-y-2 text-sm text-amber-950">
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-600"></span> عكس كان وأخواتها في العمل تمامًا!</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-600"></span> <strong>المبتدأ (اسمها):</strong> يُصبح <span class="badge-nasb px-1.5 py-0.5 rounded text-xs font-bold">منصوبًا</span></li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-600"></span> <strong>الخبر (خبرها):</strong> يبقى <span class="badge-raf px-1.5 py-0.5 rounded text-xs font-bold">مرفوعًا</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Intro Examples Toggle -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5">
+          <div>
+            <h3 class="text-lg font-extrabold text-[#0f4c5c]">جرّب بنفسك: تأثير دخول «إنَّ» على أمثلة المحاضرة</h3>
+            <p class="text-xs sm:text-sm text-gray-500">انقر على الزر لرؤية كيف تنسخ «إنَّ» حكم المبتدأ مع مختلف علامات الإعراب</p>
+          </div>
+          <button id="toggle-intro-inna" class="px-4 py-2 rounded-xl text-sm font-bold bg-[#0f4c5c] text-white hover:bg-[#0a313c] transition shadow-sm">أدخل «إنَّ» على الجمل</button>
+        </div>
+
+        <div id="intro-examples-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <div class="rounded-2xl border p-4 transition bg-[#faf7f0] border-[#e8dfc8]">
+          <div class="text-xs font-bold text-gray-500 mb-1">
+            جملة اسمية:
+          </div>
+          <div class="quran-text text-xl sm:text-2xl font-bold text-[#0f4c5c] mb-1.5">
+            زيدٌ مجتهدٌ
+          </div>
+          <div class="text-xs text-gray-600 leading-relaxed">اضغط الزر بالأعلى لإدخال «إنَّ» وملاحظة التغيير.</div>
+        </div>
+      
+        <div class="rounded-2xl border p-4 transition bg-[#faf7f0] border-[#e8dfc8]">
+          <div class="text-xs font-bold text-gray-500 mb-1">
+            جملة اسمية:
+          </div>
+          <div class="quran-text text-xl sm:text-2xl font-bold text-[#0f4c5c] mb-1.5">
+            أخوكَ ذو مالٍ
+          </div>
+          <div class="text-xs text-gray-600 leading-relaxed">اضغط الزر بالأعلى لإدخال «إنَّ» وملاحظة التغيير.</div>
+        </div>
+      
+        <div class="rounded-2xl border p-4 transition bg-[#faf7f0] border-[#e8dfc8]">
+          <div class="text-xs font-bold text-gray-500 mb-1">
+            جملة اسمية:
+          </div>
+          <div class="quran-text text-xl sm:text-2xl font-bold text-[#0f4c5c] mb-1.5">
+            المسلمانِ صادقانِ
+          </div>
+          <div class="text-xs text-gray-600 leading-relaxed">اضغط الزر بالأعلى لإدخال «إنَّ» وملاحظة التغيير.</div>
+        </div>
+      
+        <div class="rounded-2xl border p-4 transition bg-[#faf7f0] border-[#e8dfc8]">
+          <div class="text-xs font-bold text-gray-500 mb-1">
+            جملة اسمية:
+          </div>
+          <div class="quran-text text-xl sm:text-2xl font-bold text-[#0f4c5c] mb-1.5">
+            المؤمناتُ قانتاتٌ
+          </div>
+          <div class="text-xs text-gray-600 leading-relaxed">اضغط الزر بالأعلى لإدخال «إنَّ» وملاحظة التغيير.</div>
+        </div>
+      </div>
+      </div>
+
+      <!-- Enrichment note from lecture start -->
+      <div class="rounded-2xl bg-[#f4efe2] border border-[#dfd2b0] p-4 sm:p-5 flex gap-3 items-start">
+        <div class="w-9 h-9 rounded-xl bg-[#0f4c5c] text-[#f4e4bd] flex items-center justify-center shrink-0 font-bold text-lg">؟</div>
+        <div class="text-sm text-gray-700 leading-relaxed">
+          <div class="font-bold text-[#0f4c5c] mb-1">لفتة سريعة ومعلومة إثرائية من مقدمة المحاضرة</div>
+          تذكّرنا بدايةً بما سبق: دخول الباء على خبر ليس مثل <span class="quran-text font-bold text-[#0f4c5c]">«أَلَيْسَ اللَّهُ بِكَافٍ عَبْدَهُ»</span>، كما أشارت المعلمة لمعلومة نحوية إثرائية (غير مطلوبة في الاختبار) وهي جواز حذف نون «كان» المجزومة في القرآن الكريم للتخفيف بشروط مثل: <span class="quran-text font-bold text-[#0f4c5c]">«وَلَمْ يَكُ»</span> و<span class="quran-text font-bold text-[#0f4c5c]">«وَلَمْ أَكُ بَغِيًّا»</span>.
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <button data-goto="sisters" class="goto-btn px-5 py-2.5 rounded-xl bg-[#0f4c5c] text-white font-bold text-sm hover:bg-[#0a313c] transition inline-flex items-center gap-2">
+          <span>التالي: الحروف ومعانيها</span>
+          <span>←</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: Sisters & Meanings -->
+    <section id="tab-sisters" class="tab-panel hidden fade-in space-y-6">
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mb-1">الحروف الناسخة الستة ومعانيها</h2>
+        <p class="text-sm text-gray-500 mb-6">انقر على أي بطاقة لفتح الشاهد القرآني وتحليل الإعراب الكامل كما ورد في الفيديو</p>
+
+        <div id="sisters-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="0">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">إِنَّ</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">تفيد التوكيد</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              «إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ»
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> اللهَ: اسم إنَّ (اسم الجلالة) منصوب وعلامة نصبه الفتحة. غفورٌ رحيمٌ: خبر أول وثانٍ مرفوعان بالضمة.
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="1">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">أَنَّ</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">تفيد التوكيد</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              «اعْلَمُوا أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ»
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> تُفتح همزتها إذا وقعت وسط الكلام (مثل بعد اعلموا). اللهَ: اسم أنَّ منصوب بالفتحة.
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="2">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">كَأَنَّ</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">تفيد التشبيه</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              «الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ»
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> الهاء في (كأنَّها): ضمير متصل مبني في محل نصب اسم كأنَّ. كوكبٌ: خبر كأنَّ مرفوع بالضمة.
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="3">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">لٰكِنَّ</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">تفيد الاستدراك</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              «وَمَا كَفَرَ سُلَيْمَانُ وَلَٰكِنَّ الشَّيَاطِينَ كَفَرُوا»
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> الشياطينَ: اسم لكنَّ منصوب بالفتحة (جمع تكسير وليس جمع مذكر سالم!). كفروا: جملة فعلية في محل رفع خبر لكنَّ.
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="4">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">لَيْتَ</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">تفيد التمنِّي</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              «يَا لَيْتَ لَنَا مِثْلَ مَا أُوتِيَ قَارُونُ»
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> لنا: جار ومجرور شبه جملة في محل رفع خبر ليتَ مقدم. مثلَ: اسم ليتَ مؤخر منصوب بالفتحة.
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="5">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">لَعَلَّ</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">تفيد التَّرجِّي</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              «لَعَلَّ اللَّهَ يُحْدِثُ بَعْدَ ذَٰلِكَ أَمْرًا»
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> اللهَ: اسم لعلَّ منصوب بالفتحة. يُحدثُ بعد ذلك أمرًا: جملة فعلية في محل رفع خبر لعلَّ.
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      </div>
+      </div>
+
+      <!-- Focused Comparison: Tamanni vs Tarajji -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7">
+        <h3 class="text-lg font-extrabold text-[#0f4c5c] mb-4">فرق مهم جداً: ما الفرق بين التمنِّي (ليتَ) والتَّرجِّي (لعلَّ)؟</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-2xl border-2 border-rose-200 bg-rose-50/50 p-5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xl font-extrabold text-rose-800">لَيْتَ</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-700 text-white">تُفيد التمنِّي</span>
+            </div>
+            <p class="text-sm text-gray-800 leading-relaxed">
+              طلب الشيء <strong>المستحيل حدوثه</strong> أو الصعب جدًا (صعوبته قريبة من الاستحالة).
+            </p>
+            <div class="p-3 rounded-xl bg-white border border-rose-100 quran-text text-lg text-center text-[#0f4c5c]">
+              «يَا لَيْتَ لَنَا مِثْلَ مَا أُوتِيَ قَارُونُ»
+            </div>
+          </div>
+
+          <div class="rounded-2xl border-2 border-teal-200 bg-teal-50/50 p-5 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xl font-extrabold text-teal-800">لَعَلَّ</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-700 text-white">تُفيد التَّرجِّي</span>
+            </div>
+            <p class="text-sm text-gray-800 leading-relaxed">
+              انتظار أمر <strong>مرغوب فيه وممكن الحدوث</strong> (ليس مستحيلًا، وقد يُحصل عليه بالجهد والرجاء).
+            </p>
+            <div class="p-3 rounded-xl bg-white border border-teal-100 quran-text text-lg text-center text-[#0f4c5c]">
+              «لَعَلَّ اللَّهَ يُحْدِثُ بَعْدَ ذَٰلِكَ أَمْرًا»
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-between">
+        <button data-goto="overview" class="goto-btn px-4 py-2 rounded-xl border border-gray-300 text-gray-700 font-bold text-sm hover:bg-gray-50 transition">→ السابق</button>
+        <button data-goto="notes" class="goto-btn px-5 py-2.5 rounded-xl bg-[#0f4c5c] text-white font-bold text-sm hover:bg-[#0a313c] transition">التالي: التنبيهات الذهبية ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 3: Golden Notes (Hamza & Ma al-Kaffah) -->
+    <section id="tab-notes" class="tab-panel hidden fade-in space-y-6">
+      <!-- Note 1: Breaking vs Opening Hamza -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-5">
+        <div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold badge-gold">التنبيه الأول</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mt-2">متى تُكسر همزة «إنَّ» ومتى تُفتح «أنَّ»؟</h2>
+          <p class="text-sm text-gray-500 mt-1">اختر أحد المواضع التالية لاستعراض القاعدة والشاهد القرآني</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="hamza-buttons">
+          <button data-hamza="start" class="toggle-pill active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">بدء الكلام (إنَّ)</button>
+          <button data-hamza="qawl" class="toggle-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">بعد القول (إنَّ)</button>
+          <button data-hamza="qasam" class="toggle-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">صدر جواب القسم (إنَّ)</button>
+          <button data-hamza="open" class="toggle-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">في غير ذلك (أنَّ)</button>
+        </div>
+
+        <div id="hamza-display" class="rounded-2xl bg-[#faf7f0] border-2 border-[#e8dfc8] p-5 sm:p-6">
+        <div class="space-y-3">
+          <div class="inline-block px-3 py-1 rounded-full text-xs font-bold badge-raf">مكسورة الهمزة: إِنَّ</div>
+          <p class="text-base font-bold text-gray-800">تُكسر همزة (إِنَّ) وجوبًا في بدء الكلام / أول الجملة.</p>
+          <div class="quran-text text-2xl sm:text-3xl font-bold text-center text-[#0f4c5c] bg-white rounded-2xl p-4 border border-[#e8dfc8]">
+            «إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ»
+          </div>
+          <p class="text-xs sm:text-sm text-gray-600">مثال آخر: «إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ».</p>
+        </div>
+      </div>
+      </div>
+
+      <!-- Note 2: Ma al-Kaffah Interactive Lab -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+          <div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold badge-gold">التنبيه الثاني والثالث</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mt-2">مختبر «ما الكافَّة» وتأثيرها على العمل</h2>
+            <p class="text-sm text-gray-500 mt-1">إذا اتصلت <strong>«ما»</strong> بإنَّ وأخواتها كفّتها عن العمل وأبطلته — <strong>ما عدا (ليتَ)</strong></p>
+          </div>
+        </div>
+
+        <!-- Interactive Switcher -->
+        <div class="flex flex-wrap gap-2">
+          <button id="ma-case-inna-off" class="toggle-pill active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">إنَّ بدون «ما»</button>
+          <button id="ma-case-inna-on" class="toggle-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">إنَّ + ما الكافَّة (إنَّما)</button>
+          <button id="ma-case-layta" class="toggle-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-gray-200 bg-gray-50 text-gray-700">الاستثناء: ليتَ + ما (ليتَما)</button>
+        </div>
+
+        <div id="ma-display" class="rounded-2xl bg-[#faf7f0] border-2 border-[#e8dfc8] p-5 sm:p-6">
+        <div class="space-y-4">
+          <h3 class="text-base sm:text-lg font-extrabold text-[#0f4c5c]">إنَّ عاملة (بدون «ما»)</h3>
+          <div class="quran-text text-2xl sm:text-3xl font-bold text-center text-[#0f4c5c] bg-white rounded-2xl p-4 border border-[#e8dfc8]">
+            إِنَّ <span class="text-amber-700 font-extrabold">الْمُؤْمِنِينَ</span> <span class="text-emerald-700 font-extrabold">إِخْوَةٌ</span>
+          </div>
+          <p class="text-sm text-gray-700">خارج القرآن، عند دخول «إنَّ» دون «ما»، تنصب المبتدأ ويظل الخبر مرفوعًا.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            
+              <div class="bg-white rounded-xl p-3 border border-[#e8dfc8] flex items-start gap-2.5">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold shrink-0 badge-gold">إِنَّ</span>
+                <span class="text-xs sm:text-sm text-gray-700 leading-relaxed">حرف ناسخ توكيد ونصب مبني على الفتح.</span>
+              </div>
+            
+              <div class="bg-white rounded-xl p-3 border border-[#e8dfc8] flex items-start gap-2.5">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold shrink-0 badge-nasb">الْمُؤْمِنِينَ</span>
+                <span class="text-xs sm:text-sm text-gray-700 leading-relaxed">اسم إنَّ منصوب وعلامة نصبه الياء (جمع مذكر سالم).</span>
+              </div>
+            
+              <div class="bg-white rounded-xl p-3 border border-[#e8dfc8] flex items-start gap-2.5">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold shrink-0 badge-raf">إِخْوَةٌ</span>
+                <span class="text-xs sm:text-sm text-gray-700 leading-relaxed">خبر إنَّ مرفوع وعلامة رفعه الضمة الظاهرة.</span>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="flex justify-between">
+        <button data-goto="sisters" class="goto-btn px-4 py-2 rounded-xl border border-gray-300 text-gray-700 font-bold text-sm hover:bg-gray-50 transition">→ السابق</button>
+        <button data-goto="irab" class="goto-btn px-5 py-2.5 rounded-xl bg-[#0f4c5c] text-white font-bold text-sm hover:bg-[#0a313c] transition">التالي: مختبر الإعراب ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 4: Comparative I'rab Lab -->
+    <section id="tab-irab" class="tab-panel hidden fade-in space-y-6">
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-6">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mb-1">مختبر الإعراب المقارن</h2>
+          <p class="text-sm text-gray-500">اختر أحد الأمثلة التطبيقية الثلاثة من المحاضرة، ثم بدّل بين الجملة الأصلية ومع «كان وأخواتها» ومع «إنَّ وأخواتها» لمقارنة التغيير الإعرابي كلمة بكلمة.</p>
+        </div>
+
+        <!-- Example Picker -->
+        <div>
+          <div class="text-xs font-bold text-gray-500 mb-2">١. اختر المثال:</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="irab-example-buttons">
+            <button data-ex="0" class="toggle-pill active p-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-800 font-bold text-sm text-center">
+              اللهُ عزيزٌ حكيمٌ
+              <div class="text-[11px] font-normal opacity-80 mt-0.5">علامات أصلية (الضمة / الفتحة)</div>
+            </button>
+            <button data-ex="1" class="toggle-pill p-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-800 font-bold text-sm text-center">
+              المؤمنونَ صادقونَ
+              <div class="text-[11px] font-normal opacity-80 mt-0.5">جمع مذكر سالم (الواو / الياء)</div>
+            </button>
+            <button data-ex="2" class="toggle-pill p-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-800 font-bold text-sm text-center">
+              أبوكَ ذو مالٍ وفيرٍ
+              <div class="text-[11px] font-normal opacity-80 mt-0.5">الأسماء الخمسة (الواو / الألف)</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mode Picker -->
+        <div>
+          <div class="text-xs font-bold text-gray-500 mb-2">٢. اختر الحالة النحوية:</div>
+          <div class="flex flex-wrap gap-2" id="irab-mode-buttons">
+            <button data-mode="base" class="toggle-pill active px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">الجملة الاسمية الأصلية</button>
+            <button data-mode="kana" class="toggle-pill px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">مع كان وأخواتها</button>
+            <button data-mode="inna" class="toggle-pill px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">مع إنَّ وأخواتها</button>
+          </div>
+        </div>
+
+        <!-- Result Stage -->
+        <div id="irab-stage" class="rounded-2xl bg-[#faf7f0] border-2 border-[#e8dfc8] p-5 sm:p-6 space-y-5">
+        <div class="quran-text text-2xl sm:text-4xl font-bold text-center text-[#0f4c5c] bg-white rounded-2xl py-5 px-3 border border-[#e8dfc8] shadow-sm">
+          <span class="text-emerald-700">اللَّهُ</span> <span class="text-emerald-700">عَزِيزٌ</span> <span class="text-emerald-700">حَكِيمٌ</span>
+        </div>
+        <p class="text-sm text-gray-700 text-center font-semibold">جملة اسمية أصلية: المبتدأ والخبر كلاهما مرفوع بالضمة.</p>
+        <div class="space-y-2.5">
+          
+            <div class="bg-white rounded-xl p-3.5 border border-[#e8dfc8] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+              <span class="px-3 py-1 rounded-lg text-sm font-extrabold w-fit shrink-0 badge-raf">اللَّهُ</span>
+              <span class="text-sm text-gray-800">اسم الجلالة مبتدأ مرفوع وعلامة رفعه الضمة.</span>
+            </div>
+          
+            <div class="bg-white rounded-xl p-3.5 border border-[#e8dfc8] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+              <span class="px-3 py-1 rounded-lg text-sm font-extrabold w-fit shrink-0 badge-raf">عَزِيزٌ</span>
+              <span class="text-sm text-gray-800">خبر مرفوع وعلامة رفعه الضمة الظاهرة.</span>
+            </div>
+          
+            <div class="bg-white rounded-xl p-3.5 border border-[#e8dfc8] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+              <span class="px-3 py-1 rounded-lg text-sm font-extrabold w-fit shrink-0 badge-raf">حَكِيمٌ</span>
+              <span class="text-sm text-gray-800">خبر ثانٍ مرفوع وعلامة رفعه الضمة الظاهرة.</span>
+            </div>
+          
+        </div>
+      </div>
+      </div>
+
+      <div class="flex justify-between">
+        <button data-goto="notes" class="goto-btn px-4 py-2 rounded-xl border border-gray-300 text-gray-700 font-bold text-sm hover:bg-gray-50 transition">→ السابق</button>
+        <button data-goto="khabar" class="goto-btn px-5 py-2.5 rounded-xl bg-[#0f4c5c] text-white font-bold text-sm hover:bg-[#0a313c] transition">التالي: أنواع الخبر والتقديم ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 5: Types of Khabar & Fronting -->
+    <section id="tab-khabar" class="tab-panel hidden fade-in space-y-6">
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-5">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mb-1">أنواع خبر إنَّ وأخواتها</h2>
+          <p class="text-sm text-gray-500">تمامًا مثل المبتدأ وكان وأخواتها، يأتي خبر إنَّ على ٣ أنواع رئيسية (و5 صور فرعية). اختر نوعًا لاستعراض المثال المبسّط والشاهد القرآني وإعرابه:</p>
+        </div>
+
+        <!-- Type Filter -->
+        <div class="flex flex-wrap gap-2" id="khabar-filter-btns">
+          <button data-khabar="mufrad" class="toggle-pill active px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">١. خبر مفرد</button>
+          <button data-khabar="ismiyya" class="toggle-pill px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">٢. جملة اسمية</button>
+          <button data-khabar="filiyya" class="toggle-pill px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">٣. جملة فعلية</button>
+          <button data-khabar="zarf" class="toggle-pill px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">٤. شبه جملة (ظرف)</button>
+          <button data-khabar="jarr" class="toggle-pill px-4 py-2 rounded-xl border border-gray-200 bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm">٥. شبه جملة (جار ومجرور)</button>
+        </div>
+
+        <div id="khabar-display" class="rounded-2xl bg-[#faf7f0] border-2 border-[#e8dfc8] p-5 sm:p-6">
+        <div class="space-y-4">
+          <h3 class="text-lg font-extrabold text-[#0f4c5c]">الخبر المفرد (ما ليس جملة ولا شبه جملة)</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="bg-white rounded-2xl p-4 border border-[#e8dfc8] text-center">
+              <div class="text-xs font-bold text-gray-400 mb-1">مثال مبسّط</div>
+              <div class="quran-text text-xl font-bold text-[#0f4c5c]">إنَّ محمدًا <span class="text-emerald-700 font-extrabold">مجتهدٌ</span></div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-[#e8dfc8] text-center">
+              <div class="text-xs font-bold text-gray-400 mb-1">شاهد قرآني من المحاضرة</div>
+              <div class="quran-text text-xl font-bold text-[#0f4c5c]">«إِنَّ اللَّهَ <span class="text-emerald-700">غَفُورٌ رَّحِيمٌ</span>»</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-4 border border-[#e8dfc8]">
+            <div class="text-xs font-bold text-[#0f4c5c] mb-2">الإعراب التفصيلي:</div>
+            <ul class="space-y-1.5 text-sm text-gray-800 list-disc list-inside">
+              <li><strong>إنَّ:</strong> حرف توكيد ونصب ناسخ مبني على الفتح.</li><li><strong>اللهَ:</strong> اسم إنَّ منصوب وعلامة نصبه الفتحة.</li><li><strong>غفورٌ:</strong> خبر إنَّ مرفوع وعلامة رفعه الضمة.</li><li><strong>رحيمٌ:</strong> خبر ثانٍ مرفوع وعلامة رفعه الضمة.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <!-- Fronting Khabar -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-5">
+        <div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold badge-gold">قاعدة التقديم والتأخير</span>
+          <h3 class="text-xl font-extrabold text-[#0f4c5c] mt-2">تقدُّم خبر إنَّ على اسمها</h3>
+          <p class="text-sm text-gray-600 mt-1">يتقدّم خبر إنَّ (إذا كان شبه جملة: جار ومجرور أو ظرف) على اسمها المؤخر، تمامًا كما في «لقد كان في قصصهم عبرةٌ».</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-2xl bg-gradient-to-br from-[#faf7f0] to-[#f4efe2] border border-[#e8dfc8] p-5 space-y-3">
+            <div class="quran-text text-2xl font-bold text-center text-[#0f4c5c] bg-white rounded-xl py-3 px-2 border border-[#e8dfc8]">
+              «إِنَّ <span class="text-emerald-700 underline decoration-emerald-400">فِي ذَٰلِكَ</span> لَـ<span class="text-amber-700 underline decoration-amber-400">عِبْرَةً</span>»
+            </div>
+            <div class="space-y-2 text-sm">
+              <div class="flex items-start gap-2"><span class="badge-raf px-2 py-0.5 rounded font-bold text-xs shrink-0">خبر مقدم</span><span><strong>في ذلك:</strong> جار ومجرور (شبه جملة) في محل رفع خبر إنَّ مقدم.</span></div>
+              <div class="flex items-start gap-2"><span class="badge-gold px-2 py-0.5 rounded font-bold text-xs shrink-0">لـ</span><span><strong>اللام:</strong> للتوكيد (مزحلقة / لام الابتداء) وليست حرف جر!</span></div>
+              <div class="flex items-start gap-2"><span class="badge-nasb px-2 py-0.5 rounded font-bold text-xs shrink-0">اسم مؤخر</span><span><strong>عبرةً:</strong> اسم إنَّ مؤخر منصوب وعلامة نصبه الفتحة.</span></div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#faf7f0] to-[#f4efe2] border border-[#e8dfc8] p-5 space-y-3">
+            <div class="quran-text text-2xl font-bold text-center text-[#0f4c5c] bg-white rounded-xl py-3 px-2 border border-[#e8dfc8]">
+              «لَوْ أَنَّ <span class="text-emerald-700 underline decoration-emerald-400">عِندَنَا</span> <span class="text-amber-700 underline decoration-amber-400">ذِكْرًا</span> مِّنَ الْأَوَّلِينَ»
+            </div>
+            <div class="space-y-2 text-sm">
+              <div class="flex items-start gap-2"><span class="badge-raf px-2 py-0.5 rounded font-bold text-xs shrink-0">خبر مقدم</span><span><strong>عندنا:</strong> عند (ظرف مكان منصوب) + نا (ضمير في محل جر مضاف إليه)، وشبه الجملة في محل رفع خبر أنَّ مقدم.</span></div>
+              <div class="flex items-start gap-2"><span class="badge-nasb px-2 py-0.5 rounded font-bold text-xs shrink-0">اسم مؤخر</span><span><strong>ذكرًا:</strong> اسم أنَّ مؤخر منصوب وعلامة نصبه الفتحة.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-between">
+        <button data-goto="irab" class="goto-btn px-4 py-2 rounded-xl border border-gray-300 text-gray-700 font-bold text-sm hover:bg-gray-50 transition">→ السابق</button>
+        <button data-goto="lam" class="goto-btn px-5 py-2.5 rounded-xl bg-[#0f4c5c] text-white font-bold text-sm hover:bg-[#0a313c] transition">التالي: اللام المزحلقة ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 6: Lam al-Ibtida / Muzahlaqa -->
+    <section id="tab-lam" class="tab-panel hidden fade-in space-y-6">
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-5">
+        <div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0f4c5c] text-white">تختص بها «إنَّ» فقط</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c] mt-2">لام الابتداء (اللام المزحلقة)</h2>
+          <p class="text-sm text-gray-600 mt-1 leading-relaxed">
+            تُسمَّى <strong>لام الابتداء</strong> لأن لها حق الصدارة، وتُسمَّى <strong>اللام المزحلقة</strong> لأنها زُحلقت عن صدر الجملة عند دخول <strong>«إنَّ»</strong> كراهيةً لابتداء الكلام بمؤكِّدَين (إنَّ + اللام)، ولأن «إنَّ» ثلاثية الأحرف فغَلَبت اللام الأحادية في الصدارة.
+          </p>
+        </div>
+
+        <!-- Visual Slide Simulator -->
+        <div class="rounded-2xl bg-gradient-to-br from-[#0a313c] to-[#0f4c5c] text-white p-6 space-y-5 shadow-md">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div class="text-sm font-semibold text-[#f4e4bd]">محاكي «الزحلقة» التفاعلي — شاهد انتقال اللام!</div>
+            <button id="toggle-lam-sim" class="px-4 py-2 rounded-xl bg-[#c89b3c] hover:bg-[#b58a2d] text-[#0a313c] font-extrabold text-sm transition shadow">
+              أدخل «إنَّ» لترى الزحلقة
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 py-4 text-2xl sm:text-4xl font-bold quran-text">
+            <span id="sim-inna" class="hidden px-4 py-2 rounded-xl bg-[#c89b3c] text-[#0a313c] shadow-lg fade-in">إِنَّ</span>
+            <span id="sim-lam-start" class="slide-lam px-3 py-2 rounded-xl bg-rose-500 text-white shadow-lg">لَـ</span>
+            <span id="sim-subject" class="px-4 py-2 rounded-xl bg-white/15 border border-white/25">مُحَمَّدٌ</span>
+            <span id="sim-lam-end" class="hidden slide-lam px-3 py-2 rounded-xl bg-rose-500 text-white shadow-lg fade-in">لَـ</span>
+            <span class="px-4 py-2 rounded-xl bg-white/15 border border-white/25">مُجْتَهِدٌ</span>
+          </div>
+
+          <p id="sim-caption" class="text-center text-sm text-teal-100 bg-white/10 rounded-xl px-4 py-2.5">
+            الوضع الأصلي بدون «إنَّ»: <strong class="text-white">«لَمُحَمَّدٌ مُجْتَهِدٌ»</strong> — اللام هنا تُسمَّى <strong>لام الابتداء</strong> وتتصدر الجملة للتوكيد.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-amber-50 border border-amber-200 p-4 text-sm text-amber-950">
+          <strong>انتبه لتشكيلها:</strong> اللام المزحلقة دائمًا <strong>مفتوحة (لَـ)</strong> وتفيد التوكيد، وليست حرف جر مكسور (لِـ). تدخل إمّا على <strong>خبر إنَّ</strong> أو على <strong>اسم إنَّ المؤخّر</strong>.
+        </div>
+      </div>
+
+      <!-- 6 Quranic Verses from Video -->
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7 space-y-4">
+        <h3 class="text-lg font-extrabold text-[#0f4c5c]">الشواهد القرآنية الستة من المحاضرة</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5" id="lam-verses-grid">
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">1</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            «وَإِنَّكَ <span class="text-rose-700">لَ</span>عَلَىٰ خُلُقٍ عَظِيمٍ»
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">دخلت على خبر إنَّ (شبه الجملة: على خلقٍ)</p>
+        </div>
+      
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">2</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            «إِنَّ الْإِنسَانَ <span class="text-rose-700">لَ</span>فِي خُسْرٍ»
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">دخلت على خبر إنَّ (شبه الجملة: في خسرٍ)</p>
+        </div>
+      
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">3</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            «إِنَّ فِي ذَٰلِكَ <span class="text-rose-700">لَ</span>عِبْرَةً لِّمَن يَخْشَىٰ»
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">دخلت على اسم إنَّ المؤخّر (عبرةً)</p>
+        </div>
+      
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">4</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            «إِنَّ فِي السَّمَاوَاتِ وَالْأَرْضِ <span class="text-rose-700">لَ</span>آيَاتٍ لِّلْمُؤْمِنِينَ»
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">دخلت على اسم إنَّ المؤخّر (آياتٍ — منصوب بالكسرة)</p>
+        </div>
+      
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">5</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            «إِنَّ فِي هَٰذَا <span class="text-rose-700">لَ</span>بَلَاغًا لِّقَوْمٍ عَابِدِينَ»
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">دخلت على اسم إنَّ المؤخّر (بلاغًا)</p>
+        </div>
+      
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">6</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            «إِنَّ الْإِنسَانَ لِرَبِّهِ <span class="text-rose-700">لَ</span>كَنُودٌ»
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">مثال ختام المحاضرة: (لربِّه) لام حرف جر مكسورة، أما (لَـكنودٌ) فهي اللام المزحلقة المفتوحة دخلت على خبر إنَّ!</p>
+        </div>
+      </div>
+      </div>
+
+      <div class="flex justify-between">
+        <button data-goto="khabar" class="goto-btn px-4 py-2 rounded-xl border border-gray-300 text-gray-700 font-bold text-sm hover:bg-gray-50 transition">→ السابق</button>
+        <button data-goto="quiz" class="goto-btn px-5 py-2.5 rounded-xl bg-[#c89b3c] text-[#0a313c] font-extrabold text-sm hover:bg-[#b58a2d] transition">ابدأ الاختبار التفاعلي ←</button>
+      </div>
+    </section>
+
+    <!-- TAB 7: Interactive Quiz -->
+    <section id="tab-quiz" class="tab-panel hidden fade-in space-y-6">
+      <div class="bg-white rounded-3xl shadow-sm border border-[#e8dfc8] p-5 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5 pb-4 border-b border-gray-100">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f4c5c]">اختبر نفسك (١٢ سؤالًا شاملًا)</h2>
+            <p class="text-xs sm:text-sm text-gray-500">أسئلة مُصاغة من كل نقاط المحاضرة مع تصحيح فوري وشرح السبب</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="px-3.5 py-1.5 rounded-xl bg-[#faf7f0] border border-[#e8dfc8] text-sm font-bold text-[#0f4c5c]">
+              النتيجة: <span id="quiz-score">0</span> / <span id="quiz-total">12</span>
+            </div>
+            <button id="quiz-restart-top" class="px-3 py-1.5 rounded-xl border border-gray-300 text-xs font-bold text-gray-700 hover:bg-gray-50">إعادة</button>
+          </div>
+        </div>
+
+        <div id="quiz-container" class="space-y-5">
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما هو عمل «إنَّ وأخواتها» عند دخولها على الجملة الاسمية؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="0" data-o="0">
+                    ترفع المبتدأ وتنصب الخبر
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="0" data-o="1">
+                    تنصب المبتدأ وترفع الخبر
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="0" data-o="2">
+                    تنصب المبتدأ والخبر معًا
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="0" data-o="3">
+                    ترفع المبتدأ والخبر معًا
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما المعنى الذي يفيده الحرف الناسخ «لَكِنَّ»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="1" data-o="0">
+                    التشبيه
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="1" data-o="1">
+                    التمنِّي
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="1" data-o="2">
+                    الاستدراك
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="1" data-o="3">
+                    التَّرجِّي
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما الفرق بين «ليتَ» و«لعلَّ»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="2" data-o="0">
+                    ليتَ للتَّرجِّي ولعلَّ للتمنِّي
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="2" data-o="1">
+                    ليتَ لطلب المستحيل أو العسير جدًا، ولعلَّ لأمر ممكن مرغوب فيه
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="2" data-o="2">
+                    كلاهما يفيد التشبيه
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="2" data-o="3">
+                    ليتَ حرف جر ولعلَّ فعل ناسخ
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">أيٌّ من المواضع التالية يجب فيه فتح همزة «أَنَّ»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="3" data-o="0">
+                    في بدء الكلام
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="3" data-o="1">
+                    بعد القول
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="3" data-o="2">
+                    في صدر جواب القسم
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="3" data-o="3">
+                    بعد الفعل «اعلموا»
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما إعراب كلمة «المؤمنونَ» في قوله تعالى: «إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="4" data-o="0">
+                    اسم إنَّ منصوب
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="4" data-o="1">
+                    مبتدأ مرفوع وعلامة رفعه الواو
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="4" data-o="2">
+                    خبر مرفوع بالواو
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="4" data-o="3">
+                    فاعل مرفوع بالواو
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">6</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما الحرف الناسخ الوحيد الذي يجوز فيه الإعمال والإهمال إذا اتصلت به «ما»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="5" data-o="0">
+                    إِنَّ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="5" data-o="1">
+                    كَأَنَّ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="5" data-o="2">
+                    لَيْتَ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="5" data-o="3">
+                    لَعَلَّ
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">7</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">عند إدخال «إنَّ» على جملة «أبوكَ ذو مالٍ وفيرٍ»، تصبح:</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="6" data-o="0">
+                    إنَّ أبوكَ ذا مالٍ وفيرٍ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="6" data-o="1">
+                    إنَّ أباكَ ذا مالٍ وفيرٍ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="6" data-o="2">
+                    إنَّ أباكَ ذو مالٍ وفيرٍ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="6" data-o="3">
+                    إنَّ أبيكَ ذو مالٍ وفيرٍ
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">8</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما علامة نصب كلمة «الشياطينَ» في: «ولكنَّ الشياطينَ كفروا»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="7" data-o="0">
+                    الياء لأنه جمع مذكر سالم
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="7" data-o="1">
+                    الفتحة لأنه جمع تكسير
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="7" data-o="2">
+                    الكسرة لأنه جمع مؤنث سالم
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="7" data-o="3">
+                    الألف لأنه من الأسماء الخمسة
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">9</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما نوع خبر «إنَّ» في قوله تعالى: «وَإِنَّ الظَّالِمِينَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="8" data-o="0">
+                    مفرد
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="8" data-o="1">
+                    جملة اسمية
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="8" data-o="2">
+                    جملة فعلية
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="8" data-o="3">
+                    شبه جملة
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">10</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">ما إعراب «عبرةً» في قوله تعالى: «إِنَّ فِي ذَٰلِكَ لَعِبْرَةً»؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="9" data-o="0">
+                    اسم مجرور باللام
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="9" data-o="1">
+                    خبر إنَّ مرفوع
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="9" data-o="2">
+                    اسم إنَّ مؤخر منصوب بالفتحة
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="9" data-o="3">
+                    مفعول به منصوب
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">11</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">لماذا سُمِّيت لام الابتداء مع «إنَّ» باللام المزحلقة؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="10" data-o="0">
+                    لأنها حرف جر يفيد الملك
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="10" data-o="1">
+                    لأنها زُحلقت عن صدر الجملة كراهية اجتماع مؤكِّدَين (إنَّ واللام)
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="10" data-o="2">
+                    لأنها تأتي دائمًا قبل إنَّ
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="10" data-o="3">
+                    لأنها تتصل بكان وأخواتها
+                  </button>
+                
+            </div>
+            
+          </div>
+        
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">12</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">في قوله تعالى: «إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ»، أين اللام المزحلقة؟</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="11" data-o="0">
+                    في «لِرَبِّهِ»
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="11" data-o="1">
+                    في «لَكَنُودٌ»
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="11" data-o="2">
+                    في الكلمتين معًا
+                  </button>
+                
+                  <button class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]" data-q="11" data-o="3">
+                    لا توجد لام مزحلقة
+                  </button>
+                
+            </div>
+            
+          </div>
+        </div>
+
+        <div id="quiz-summary" class="hidden mt-6 rounded-2xl bg-gradient-to-br from-[#0a313c] to-[#0f4c5c] text-white p-6 text-center space-y-3">
+          <div id="summary-badge" class="inline-block px-4 py-1 rounded-full bg-[#c89b3c] text-[#0a313c] font-extrabold text-sm"></div>
+          <h3 id="summary-title" class="text-2xl font-extrabold"></h3>
+          <p id="summary-text" class="text-teal-100 text-sm"></p>
+          <button id="quiz-restart-bottom" class="mt-2 px-6 py-2.5 rounded-xl bg-white text-[#0f4c5c] font-extrabold text-sm hover:bg-[#f4e4bd] transition">إعادة الاختبار</button>
+        </div>
+      </div>
+
+      <div class="flex justify-start">
+        <button data-goto="lam" class="goto-btn px-4 py-2 rounded-xl border border-gray-300 text-gray-700 font-bold text-sm hover:bg-gray-50 transition">→ السابق: اللام المزحلقة</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-4 mt-8">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
+      <div>مادة النحو — شرح م. عزة فكري (الفرقة الثانية)</div>
+      <div>تم تحويل جميع نقاط المحاضرة إلى تجربة تعلّم تفاعلية</div>
+    </div>
+  </footer>
+
+  <script>
+    // ---------- Data from Video ----------
+    const introExamples = [
+      {
+        before: "زيدٌ مجتهدٌ",
+        after: "إنَّ زيدًا مجتهدٌ",
+        note: "نُصب اسم إنَّ (زيدًا) بالفتحة لأنه مفرد، وبقي الخبر (مجتهدٌ) مرفوعًا بالضمة."
+      },
+      {
+        before: "أخوكَ ذو مالٍ",
+        after: "إنَّ أخاكَ ذو مالٍ",
+        note: "نُصب اسم إنَّ (أخاكَ) بالألف لأنه من الأسماء الخمسة، وبقي الخبر (ذو) مرفوعًا بالواو."
+      },
+      {
+        before: "المسلمانِ صادقانِ",
+        after: "إنَّ المسلمينِ صادقانِ",
+        note: "نُصب اسم إنَّ (المسلمينِ) بالياء لأنه مثنى، وبقي الخبر (صادقانِ) مرفوعًا بالألف."
+      },
+      {
+        before: "المؤمناتُ قانتاتٌ",
+        after: "إنَّ المؤمناتِ قانتاتٌ",
+        note: "نُصب اسم إنَّ (المؤمناتِ) بالكسرة نيابةً عن الفتحة لأنه جمع مؤنث سالم."
+      }
+    ];
+
+    const sistersData = [
+      {
+        word: "إِنَّ",
+        meaning: "تفيد التوكيد",
+        color: "teal",
+        verse: "«إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ»",
+        irab: "اللهَ: اسم إنَّ (اسم الجلالة) منصوب وعلامة نصبه الفتحة. غفورٌ رحيمٌ: خبر أول وثانٍ مرفوعان بالضمة."
+      },
+      {
+        word: "أَنَّ",
+        meaning: "تفيد التوكيد",
+        color: "cyan",
+        verse: "«اعْلَمُوا أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ»",
+        irab: "تُفتح همزتها إذا وقعت وسط الكلام (مثل بعد اعلموا). اللهَ: اسم أنَّ منصوب بالفتحة."
+      },
+      {
+        word: "كَأَنَّ",
+        meaning: "تفيد التشبيه",
+        color: "amber",
+        verse: "«الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ»",
+        irab: "الهاء في (كأنَّها): ضمير متصل مبني في محل نصب اسم كأنَّ. كوكبٌ: خبر كأنَّ مرفوع بالضمة."
+      },
+      {
+        word: "لٰكِنَّ",
+        meaning: "تفيد الاستدراك",
+        color: "emerald",
+        verse: "«وَمَا كَفَرَ سُلَيْمَانُ وَلَٰكِنَّ الشَّيَاطِينَ كَفَرُوا»",
+        irab: "الشياطينَ: اسم لكنَّ منصوب بالفتحة (جمع تكسير وليس جمع مذكر سالم!). كفروا: جملة فعلية في محل رفع خبر لكنَّ."
+      },
+      {
+        word: "لَيْتَ",
+        meaning: "تفيد التمنِّي",
+        color: "rose",
+        verse: "«يَا لَيْتَ لَنَا مِثْلَ مَا أُوتِيَ قَارُونُ»",
+        irab: "لنا: جار ومجرور شبه جملة في محل رفع خبر ليتَ مقدم. مثلَ: اسم ليتَ مؤخر منصوب بالفتحة."
+      },
+      {
+        word: "لَعَلَّ",
+        meaning: "تفيد التَّرجِّي",
+        color: "sky",
+        verse: "«لَعَلَّ اللَّهَ يُحْدِثُ بَعْدَ ذَٰلِكَ أَمْرًا»",
+        irab: "اللهَ: اسم لعلَّ منصوب بالفتحة. يُحدثُ بعد ذلك أمرًا: جملة فعلية في محل رفع خبر لعلَّ."
+      }
+    ];
+
+    const hamzaData = {
+      start: {
+        rule: "تُكسر همزة (إِنَّ) وجوبًا في بدء الكلام / أول الجملة.",
+        badge: "مكسورة الهمزة: إِنَّ",
+        badgeClass: "badge-raf",
+        verse: "«إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ»",
+        extra: "مثال آخر: «إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ»."
+      },
+      qawl: {
+        rule: "تُكسر همزة (إِنَّ) بعد القول (أول جملة مقول القول).",
+        badge: "مكسورة الهمزة: إِنَّ",
+        badgeClass: "badge-raf",
+        verse: "«قَالَ إِنِّي عَبْدُ اللَّهِ»",
+        extra: "الياء في (إنِّي) ضمير متصل مبني في محل نصب اسم إنَّ."
+      },
+      qasam: {
+        rule: "تُكسر همزة (إِنَّ) في صدر جملة جواب القسم.",
+        badge: "مكسورة الهمزة: إِنَّ",
+        badgeClass: "badge-raf",
+        verse: "«وَاللَّهِ إِنَّ الْحَقَّ مُنْتَصِرٌ»",
+        extra: "وقعت (إنَّ) مباشرةً في أول الجواب بعد القسم (واللهِ)."
+      },
+      open: {
+        rule: "تُفتح همزة (أَنَّ) في غير مواضع الكسر، مثل ما بعد فعل (اعلموا).",
+        badge: "مفتوحة الهمزة: أَنَّ",
+        badgeClass: "badge-nasb",
+        verse: "«اعْلَمُوا أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ»",
+        extra: "لا نقول «اعلموا إنَّ»، بل «اعلموا أنَّ» دائمًا."
+      }
+    };
+
+    const maData = {
+      off: {
+        title: "إنَّ عاملة (بدون «ما»)",
+        sentence: "إِنَّ <span class='text-amber-700 font-extrabold'>الْمُؤْمِنِينَ</span> <span class='text-emerald-700 font-extrabold'>إِخْوَةٌ</span>",
+        note: "خارج القرآن، عند دخول «إنَّ» دون «ما»، تنصب المبتدأ ويظل الخبر مرفوعًا.",
+        tokens: [
+          { word: "إِنَّ", role: "حرف ناسخ توكيد ونصب مبني على الفتح.", cls: "badge-gold" },
+          { word: "الْمُؤْمِنِينَ", role: "اسم إنَّ منصوب وعلامة نصبه الياء (جمع مذكر سالم).", cls: "badge-nasb" },
+          { word: "إِخْوَةٌ", role: "خبر إنَّ مرفوع وعلامة رفعه الضمة الظاهرة.", cls: "badge-raf" }
+        ]
+      },
+      on: {
+        title: "اتصلت بها «ما» الكافَّة فأبطلت عملها",
+        sentence: "«إِنَّمَا <span class='text-emerald-700 font-extrabold'>الْمُؤْمِنُونَ</span> <span class='text-emerald-700 font-extrabold'>إِخْوَةٌ</span>»",
+        note: "جاءت «ما» فكفّت «إنَّ» عن العمل ولم تعد ناسخة، وبقي ما بعدها مبتدأ وخبرًا مرفوعين!",
+        tokens: [
+          { word: "إِنَّ", role: "حرف توكيد ونصب مبني على الفتح (مكفوف عن العمل).", cls: "badge-gold" },
+          { word: "مَا", role: "حرف مبني على السكون (ما الكافَّة عن العمل).", cls: "badge-gold" },
+          { word: "الْمُؤْمِنُونَ", role: "مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.", cls: "badge-raf" },
+          { word: "إِخْوَةٌ", role: "خبر مرفوع وعلامة رفعه الضمة الظاهرة.", cls: "badge-raf" }
+        ]
+      },
+      layta: {
+        title: "حالة خاصة: إذا اتصلت «ما» بـ «لَيْتَ» (لَيْتَمَا)",
+        sentence: "لَيْتَمَا <span class='text-amber-700 font-extrabold'>الشَّبَابَ</span> / <span class='text-emerald-700 font-extrabold'>الشَّبَابُ</span> يَعُودُ",
+        note: "تنفرد (ليتَ) عن باقي أخواتها بأنه إذا اتصلت بها «ما» جاز فيها وجهان: الإعمال (النصب على أنه اسم ليتَ) والإهمال (الرفع على أنه مبتدأ).",
+        tokens: [
+          { word: "وجه الإعمال", role: "اعتبار «ما» زائدة غير كافة، فتبقى «ليتَ» عاملة وتنصب ما بعدها اسمًا لها.", cls: "badge-nasb" },
+          { word: "وجه الإهمال", role: "اعتبار «ما» كافة عن العمل، فيُرفع ما بعدها على أنه مبتدأ.", cls: "badge-raf" }
+        ]
+      }
+    };
+
+    const irabExamples = [
+      {
+        label: "اللهُ عزيزٌ حكيمٌ",
+        base: {
+          sentence: "<span class='text-emerald-700'>اللَّهُ</span> <span class='text-emerald-700'>عَزِيزٌ</span> <span class='text-emerald-700'>حَكِيمٌ</span>",
+          desc: "جملة اسمية أصلية: المبتدأ والخبر كلاهما مرفوع بالضمة.",
+          rows: [
+            { w: "اللَّهُ", r: "اسم الجلالة مبتدأ مرفوع وعلامة رفعه الضمة.", c: "raf" },
+            { w: "عَزِيزٌ", r: "خبر مرفوع وعلامة رفعه الضمة الظاهرة.", c: "raf" },
+            { w: "حَكِيمٌ", r: "خبر ثانٍ مرفوع وعلامة رفعه الضمة الظاهرة.", c: "raf" }
+          ]
+        },
+        kana: {
+          sentence: "وَكَانَ <span class='text-emerald-700'>اللَّهُ</span> <span class='text-amber-700'>عَزِيزًا</span> <span class='text-amber-700'>حَكِيمًا</span>",
+          desc: "مع «كان»: بقي اسم الجلالة مرفوعًا ونُصب الخبر الأول والثاني بالفتحة.",
+          rows: [
+            { w: "كَانَ", r: "فعل ماضٍ ناقص ناسخ مبني على الفتح.", c: "gold" },
+            { w: "اللَّهُ", r: "اسم كان مرفوع وعلامة رفعه الضمة الظاهرة.", c: "raf" },
+            { w: "عَزِيزًا", r: "خبر كان منصوب وعلامة نصبه الفتحة الظاهرة.", c: "nasb" },
+            { w: "حَكِيمًا", r: "خبر ثانٍ منصوب وعلامة نصبه الفتحة الظاهرة.", c: "nasb" }
+          ]
+        },
+        inna: {
+          sentence: "إِنَّ <span class='text-amber-700'>اللَّهَ</span> <span class='text-emerald-700'>عَزِيزٌ</span> <span class='text-emerald-700'>حَكِيمٌ</span>",
+          desc: "مع «إنَّ»: نُصب اسم الجلالة بالفتحة وبقي الخبر الأول والثاني مرفوعين بالضمة.",
+          rows: [
+            { w: "إِنَّ", r: "حرف ناسخ توكيد ونصب مبني على الفتح.", c: "gold" },
+            { w: "اللَّهَ", r: "اسم إنَّ منصوب وعلامة نصبه الفتحة الظاهرة.", c: "nasb" },
+            { w: "عَزِيزٌ", r: "خبر إنَّ مرفوع وعلامة رفعه الضمة الظاهرة.", c: "raf" },
+            { w: "حَكِيمٌ", r: "خبر ثانٍ مرفوع وعلامة رفعه الضمة الظاهرة.", c: "raf" }
+          ]
+        }
+      },
+      {
+        label: "المؤمنونَ صادقونَ",
+        base: {
+          sentence: "<span class='text-emerald-700'>الْمُؤْمِنُونَ</span> <span class='text-emerald-700'>صَادِقُونَ</span>",
+          desc: "جمع مذكر سالم: يُرفع بالواو ويُنصب بالياء.",
+          rows: [
+            { w: "الْمُؤْمِنُونَ", r: "مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.", c: "raf" },
+            { w: "صَادِقُونَ", r: "خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.", c: "raf" }
+          ]
+        },
+        kana: {
+          sentence: "مَا زَالَ <span class='text-emerald-700'>الْمُؤْمِنُونَ</span> <span class='text-amber-700'>صَادِقِينَ</span>",
+          desc: "مع إحدى أخوات كان (ما زالَ): تغيّر الخبر من «صادقونَ» إلى «صادقينَ».",
+          rows: [
+            { w: "مَا زَالَ", r: "فعل ماضٍ ناقص ناسخ من أخوات كان.", c: "gold" },
+            { w: "الْمُؤْمِنُونَ", r: "اسم ما زال مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.", c: "raf" },
+            { w: "صَادِقِينَ", r: "خبر ما زال منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم.", c: "nasb" }
+          ]
+        },
+        inna: {
+          sentence: "إِنَّ <span class='text-amber-700'>الْمُؤْمِنِينَ</span> <span class='text-emerald-700'>صَادِقُونَ</span>",
+          desc: "مع «إنَّ»: تغيّر المبتدأ من «المؤمنونَ» إلى «المؤمنينَ» وبقي الخبر مرفوعًا بالواو.",
+          rows: [
+            { w: "إِنَّ", r: "حرف ناسخ توكيد ونصب مبني على الفتح.", c: "gold" },
+            { w: "الْمُؤْمِنِينَ", r: "اسم إنَّ منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم.", c: "nasb" },
+            { w: "صَادِقُونَ", r: "خبر إنَّ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.", c: "raf" }
+          ]
+        }
+      },
+      {
+        label: "أبوكَ ذو مالٍ وفيرٍ",
+        base: {
+          sentence: "<span class='text-emerald-700'>أَبُوكَ</span> <span class='text-emerald-700'>ذُو</span> مَالٍ وَفِيرٍ",
+          desc: "الأسماء الخمسة: تُرفع بالواو وتُنصب بالألف وتُجر بالياء.",
+          rows: [
+            { w: "أَبُوكَ", r: "مبتدأ مرفوع وعلامة رفعه الواو (من الأسماء الخمسة)، والكاف ضمير مبني في محل جر مضاف إليه.", c: "raf" },
+            { w: "ذُو", r: "خبر مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة.", c: "raf" },
+            { w: "مَالٍ", r: "مضاف إليه مجرور وعلامة جره الكسرة.", c: "gold" }
+          ]
+        },
+        kana: {
+          sentence: "صَارَ <span class='text-emerald-700'>أَبُوكَ</span> <span class='text-amber-700'>ذَا</span> مَالٍ وَفِيرٍ",
+          desc: "مع «صارَ»: نُصب الخبر فتحوّل من «ذو» إلى «ذا» بالألف.",
+          rows: [
+            { w: "صَارَ", r: "فعل ماضٍ ناقص ناسخ مبني على الفتح.", c: "gold" },
+            { w: "أَبُوكَ", r: "اسم صار مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة.", c: "raf" },
+            { w: "ذَا", r: "خبر صار منصوب وعلامة نصبه الألف لأنه من الأسماء الخمسة.", c: "nasb" }
+          ]
+        },
+        inna: {
+          sentence: "إِنَّ <span class='text-amber-700'>أَبَاكَ</span> <span class='text-emerald-700'>ذُو</span> مَالٍ وَفِيرٍ",
+          desc: "مع «إنَّ»: نُصب الاسم فتحوّل من «أبوكَ» إلى «أباكَ» بالألف، وبقي الخبر «ذو» مرفوعًا بالواو.",
+          rows: [
+            { w: "إِنَّ", r: "حرف ناسخ توكيد ونصب مبني على الفتح.", c: "gold" },
+            { w: "أَبَاكَ", r: "اسم إنَّ منصوب وعلامة نصبه الألف (من الأسماء الخمسة)، والكاف مضاف إليه.", c: "nasb" },
+            { w: "ذُو", r: "خبر إنَّ مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة.", c: "raf" }
+          ]
+        }
+      }
+    ];
+
+    const khabarData = {
+      mufrad: {
+        title: "الخبر المفرد (ما ليس جملة ولا شبه جملة)",
+        simple: "إنَّ محمدًا <span class='text-emerald-700 font-extrabold'>مجتهدٌ</span>",
+        verse: "«إِنَّ اللَّهَ <span class='text-emerald-700'>غَفُورٌ رَّحِيمٌ</span>»",
+        details: [
+          "<strong>إنَّ:</strong> حرف توكيد ونصب ناسخ مبني على الفتح.",
+          "<strong>اللهَ:</strong> اسم إنَّ منصوب وعلامة نصبه الفتحة.",
+          "<strong>غفورٌ:</strong> خبر إنَّ مرفوع وعلامة رفعه الضمة.",
+          "<strong>رحيمٌ:</strong> خبر ثانٍ مرفوع وعلامة رفعه الضمة."
+        ]
+      },
+      ismiyya: {
+        title: "خبر الجملة الاسمية",
+        simple: "إنَّ محمدًا <span class='text-emerald-700 font-extrabold'>أبوهُ كريمٌ</span>",
+        verse: "«وَإِنَّ الظَّالِمِينَ <span class='text-emerald-700'>بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ</span>»",
+        details: [
+          "<strong>الظالمينَ:</strong> اسم إنَّ منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم.",
+          "<strong>بعضُهم:</strong> مبتدأ مرفوع وعلامة رفعه الضمة، و(هم) ضمير مبني في محل جر مضاف إليه.",
+          "<strong>أولياءُ:</strong> خبر المبتدأ مرفوع وعلامة رفعه الضمة.",
+          "<strong>الجملة الاسمية (بعضُهم أولياءُ):</strong> في محل رفع خبر إنَّ."
+        ]
+      },
+      filiyya: {
+        title: "خبر الجملة الفعلية",
+        simple: "إنَّ محمدًا <span class='text-emerald-700 font-extrabold'>يحبُّ العلمَ</span>",
+        verse: "«وَمَا كَفَرَ سُلَيْمَانُ وَلَٰكِنَّ الشَّيَاطِينَ <span class='text-emerald-700'>كَفَرُوا</span>»",
+        details: [
+          "<strong>لكنَّ:</strong> حرف ناسخ يفيد الاستدراك.",
+          "<strong>الشياطينَ:</strong> اسم لكنَّ منصوب وعلامة نصبه الفتحة (جمع تكسير — احذر أن تظنه جمع مذكر سالم!).",
+          "<strong>كفروا:</strong> فعل ماضٍ مبني على الضم، وواو الجماعة ضمير في محل رفع فاعل.",
+          "<strong>الجملة الفعلية (كفروا):</strong> في محل رفع خبر لكنَّ."
+        ]
+      },
+      zarf: {
+        title: "خبر شبه الجملة (ظرف)",
+        simple: "إنَّ الكتابَ <span class='text-emerald-700 font-extrabold'>فوقَ المكتبِ</span>",
+        verse: "«إِنَّ اللَّهَ <span class='text-emerald-700'>مَعَ الصَّابِرِينَ</span>»",
+        details: [
+          "<strong>اللهَ:</strong> اسم إنَّ منصوب وعلامة نصبه الفتحة.",
+          "<strong>معَ:</strong> ظرف مكان منصوب وعلامة نصبه الفتحة.",
+          "<strong>الصابرينَ:</strong> مضاف إليه مجرور وعلامة جره الياء (بعد الظرف مضاف إليه).",
+          "<strong>شبه الجملة (مع الصابرين):</strong> في محل رفع خبر إنَّ."
+        ]
+      },
+      jarr: {
+        title: "خبر شبه الجملة (جار ومجرور)",
+        simple: "إنَّ الطلابَ <span class='text-emerald-700 font-extrabold'>في الفصلِ</span>",
+        verse: "«إِنَّ الْمُجْرِمِينَ <span class='text-emerald-700'>فِي ضَلَالٍ</span> وَسُعُرٍ»",
+        details: [
+          "<strong>المجرمينَ:</strong> اسم إنَّ منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم.",
+          "<strong>في ضلالٍ:</strong> حرف جر واسم مجرور.",
+          "<strong>شبه الجملة (في ضلالٍ):</strong> في محل رفع خبر إنَّ."
+        ]
+      }
+    };
+
+    const lamVerses = [
+      { verse: "«وَإِنَّكَ <span class='text-rose-700'>لَ</span>عَلَىٰ خُلُقٍ عَظِيمٍ»", target: "دخلت على خبر إنَّ (شبه الجملة: على خلقٍ)" },
+      { verse: "«إِنَّ الْإِنسَانَ <span class='text-rose-700'>لَ</span>فِي خُسْرٍ»", target: "دخلت على خبر إنَّ (شبه الجملة: في خسرٍ)" },
+      { verse: "«إِنَّ فِي ذَٰلِكَ <span class='text-rose-700'>لَ</span>عِبْرَةً لِّمَن يَخْشَىٰ»", target: "دخلت على اسم إنَّ المؤخّر (عبرةً)" },
+      { verse: "«إِنَّ فِي السَّمَاوَاتِ وَالْأَرْضِ <span class='text-rose-700'>لَ</span>آيَاتٍ لِّلْمُؤْمِنِينَ»", target: "دخلت على اسم إنَّ المؤخّر (آياتٍ — منصوب بالكسرة)" },
+      { verse: "«إِنَّ فِي هَٰذَا <span class='text-rose-700'>لَ</span>بَلَاغًا لِّقَوْمٍ عَابِدِينَ»", target: "دخلت على اسم إنَّ المؤخّر (بلاغًا)" },
+      { verse: "«إِنَّ الْإِنسَانَ لِرَبِّهِ <span class='text-rose-700'>لَ</span>كَنُودٌ»", target: "مثال ختام المحاضرة: (لربِّه) لام حرف جر مكسورة، أما (لَـكنودٌ) فهي اللام المزحلقة المفتوحة دخلت على خبر إنَّ!" }
+    ];
+
+    const quizQuestions = [
+      {
+        q: "ما هو عمل «إنَّ وأخواتها» عند دخولها على الجملة الاسمية؟",
+        options: ["ترفع المبتدأ وتنصب الخبر", "تنصب المبتدأ وترفع الخبر", "تنصب المبتدأ والخبر معًا", "ترفع المبتدأ والخبر معًا"],
+        correct: 1,
+        explain: "إنَّ وأخواتها حروف ناسخة تعمل عكس كان: تنصب المبتدأ (اسمها) وترفع الخبر (خبرها)."
+      },
+      {
+        q: "ما المعنى الذي يفيده الحرف الناسخ «لَكِنَّ»؟",
+        options: ["التشبيه", "التمنِّي", "الاستدراك", "التَّرجِّي"],
+        correct: 2,
+        explain: "لكنَّ تفيد الاستدراك كما في قوله تعالى: «وما كفر سليمانُ ولكنَّ الشياطينَ كفروا»."
+      },
+      {
+        q: "ما الفرق بين «ليتَ» و«لعلَّ»؟",
+        options: [
+          "ليتَ للتَّرجِّي ولعلَّ للتمنِّي",
+          "ليتَ لطلب المستحيل أو العسير جدًا، ولعلَّ لأمر ممكن مرغوب فيه",
+          "كلاهما يفيد التشبيه",
+          "ليتَ حرف جر ولعلَّ فعل ناسخ"
+        ],
+        correct: 1,
+        explain: "ليتَ تفيد التمنِّي (طلب المستحيل أو صعب الحدوث)، ولعلَّ تفيد التَّرجِّي (انتظار أمر مرغوب فيه ممكن الحدوث)."
+      },
+      {
+        q: "أيٌّ من المواضع التالية يجب فيه فتح همزة «أَنَّ»؟",
+        options: ["في بدء الكلام", "بعد القول", "في صدر جواب القسم", "بعد الفعل «اعلموا»"],
+        correct: 3,
+        explain: "تُكسر همزة إنَّ في بدء الكلام وبعد القول وفي جواب القسم، وتُفتح في غير ذلك مثل «اعلموا أنَّ اللهَ شديدُ العقاب»."
+      },
+      {
+        q: "ما إعراب كلمة «المؤمنونَ» في قوله تعالى: «إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ»؟",
+        options: ["اسم إنَّ منصوب", "مبتدأ مرفوع وعلامة رفعه الواو", "خبر مرفوع بالواو", "فاعل مرفوع بالواو"],
+        correct: 1,
+        explain: "اتصلت «ما الكافَّة» بإنَّ فكفّتها عن العمل، لذا تُعرب «المؤمنون» مبتدأ مرفوعًا بالواو."
+      },
+      {
+        q: "ما الحرف الناسخ الوحيد الذي يجوز فيه الإعمال والإهمال إذا اتصلت به «ما»؟",
+        options: ["إِنَّ", "كَأَنَّ", "لَيْتَ", "لَعَلَّ"],
+        correct: 2,
+        explain: "إذا اتصلت «ما» بـ (ليتَ) جاز فيها الإعمال (النصب) والإهمال (الرفع على أنه مبتدأ)."
+      },
+      {
+        q: "عند إدخال «إنَّ» على جملة «أبوكَ ذو مالٍ وفيرٍ»، تصبح:",
+        options: ["إنَّ أبوكَ ذا مالٍ وفيرٍ", "إنَّ أباكَ ذا مالٍ وفيرٍ", "إنَّ أباكَ ذو مالٍ وفيرٍ", "إنَّ أبيكَ ذو مالٍ وفيرٍ"],
+        correct: 2,
+        explain: "الأسماء الخمسة تُنصب بالألف (أباكَ) وتُرفع بالواو (ذو)، و«إنَّ» تنصب الاسم وترفع الخبر."
+      },
+      {
+        q: "ما علامة نصب كلمة «الشياطينَ» في: «ولكنَّ الشياطينَ كفروا»؟",
+        options: ["الياء لأنه جمع مذكر سالم", "الفتحة لأنه جمع تكسير", "الكسرة لأنه جمع مؤنث سالم", "الألف لأنه من الأسماء الخمسة"],
+        correct: 1,
+        explain: "كلمة «الشياطين» جمع تكسير وليست جمع مذكر سالم، فتُنصب بالفتحة الظاهرة."
+      },
+      {
+        q: "ما نوع خبر «إنَّ» في قوله تعالى: «وَإِنَّ الظَّالِمِينَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ»؟",
+        options: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"],
+        correct: 1,
+        explain: "الخبر هو «بعضهم أولياءُ»، وهو جملة اسمية مكوّنة من مبتدأ وخبر في محل رفع خبر إنَّ."
+      },
+      {
+        q: "ما إعراب «عبرةً» في قوله تعالى: «إِنَّ فِي ذَٰلِكَ لَعِبْرَةً»؟",
+        options: ["اسم مجرور باللام", "خبر إنَّ مرفوع", "اسم إنَّ مؤخر منصوب بالفتحة", "مفعول به منصوب"],
+        correct: 2,
+        explain: "«في ذلك» خبر إنَّ مقدم، واللام هي اللام المزحلقة المفتوحة للتوكيد، و«عبرةً» اسم إنَّ مؤخر منصوب."
+      },
+      {
+        q: "لماذا سُمِّيت لام الابتداء مع «إنَّ» باللام المزحلقة؟",
+        options: [
+          "لأنها حرف جر يفيد الملك",
+          "لأنها زُحلقت عن صدر الجملة كراهية اجتماع مؤكِّدَين (إنَّ واللام)",
+          "لأنها تأتي دائمًا قبل إنَّ",
+          "لأنها تتصل بكان وأخواتها"
+        ],
+        correct: 1,
+        explain: "الأصل في لام الابتداء الصدارة، وعند دخول «إنَّ» زُحلقت إلى الخبر أو اسم إنَّ المؤخر كراهيةً لبدء الكلام بمؤكِّدَين."
+      },
+      {
+        q: "في قوله تعالى: «إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ»، أين اللام المزحلقة؟",
+        options: ["في «لِرَبِّهِ»", "في «لَكَنُودٌ»", "في الكلمتين معًا", "لا توجد لام مزحلقة"],
+        correct: 1,
+        explain: "اللام في «لِرَبِّهِ» مكسورة وهي حرف جر، أما اللام المفتوحة في «لَكَنُودٌ» فهي اللام المزحلقة للتوكيد ودخلت على خبر إنَّ."
+      }
+    ];
+
+    // ---------- App State ----------
+    const visitedTabs = new Set(['overview']);
+    let introInnaOn = false;
+    let currentIrabEx = 0;
+    let currentIrabMode = 'base';
+    let lamSimOn = false;
+    let quizAnswers = {};
+
+    // ---------- Navigation ----------
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tabId}`).classList.remove('hidden');
+
+      document.querySelectorAll('#nav-tabs .tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tabId);
+      });
+
+      visitedTabs.add(tabId);
+      updateProgress();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateProgress() {
+      const count = visitedTabs.size;
+      const pct = Math.round((count / 7) * 100);
+      document.getElementById('progress-bar').style.width = `${pct}%`;
+      document.getElementById('progress-label').textContent = `${pct}%`;
+      document.getElementById('visited-count').textContent = `${count} / 7`;
+    }
+
+    document.querySelectorAll('#nav-tabs .tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+    document.querySelectorAll('.goto-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.goto));
+    });
+
+    // ---------- Tab 1: Intro Examples ----------
+    function renderIntroExamples() {
+      const grid = document.getElementById('intro-examples-grid');
+      grid.innerHTML = introExamples.map(item => `
+        <div class="rounded-2xl border p-4 transition ${introInnaOn ? 'bg-amber-50/60 border-amber-300' : 'bg-[#faf7f0] border-[#e8dfc8]'}">
+          <div class="text-xs font-bold ${introInnaOn ? 'text-amber-700' : 'text-gray-500'} mb-1">
+            ${introInnaOn ? 'بعد دخول «إنَّ»:' : 'جملة اسمية:'}
+          </div>
+          <div class="quran-text text-xl sm:text-2xl font-bold text-[#0f4c5c] mb-1.5">
+            ${introInnaOn ? item.after : item.before}
+          </div>
+          <div class="text-xs text-gray-600 leading-relaxed">${introInnaOn ? item.note : 'اضغط الزر بالأعلى لإدخال «إنَّ» وملاحظة التغيير.'}</div>
+        </div>
+      `).join('');
+      const btn = document.getElementById('toggle-intro-inna');
+      btn.textContent = introInnaOn ? 'العودة للجملة الأصلية' : 'أدخل «إنَّ» على الجمل';
+    }
+
+    document.getElementById('toggle-intro-inna').addEventListener('click', () => {
+      introInnaOn = !introInnaOn;
+      renderIntroExamples();
+    });
+
+    // ---------- Tab 2: Sisters Cards ----------
+    function renderSisters() {
+      const grid = document.getElementById('sisters-grid');
+      grid.innerHTML = sistersData.map((s, idx) => `
+        <div class="card-lift rounded-2xl border border-[#e8dfc8] bg-[#faf7f0] p-4 flex flex-col justify-between gap-3 cursor-pointer sister-card" data-idx="${idx}">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="quran-text text-3xl font-bold text-[#0f4c5c]">${s.word}</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold badge-gold">${s.meaning}</span>
+            </div>
+            <div class="quran-text text-lg text-gray-800 bg-white rounded-xl p-3 border border-[#ebe3ce] text-center">
+              ${s.verse}
+            </div>
+          </div>
+          <div class="sister-detail hidden text-xs text-gray-700 bg-white/90 rounded-xl p-3 border border-[#0f4c5c]/20 leading-relaxed">
+            <strong class="text-[#0f4c5c]">الإعراب:</strong> ${s.irab}
+          </div>
+          <div class="text-[11px] font-bold text-[#0f4c5c] text-center toggle-hint">انقر لإظهار الإعراب ▾</div>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.sister-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const detail = card.querySelector('.sister-detail');
+          const hint = card.querySelector('.toggle-hint');
+          const isHidden = detail.classList.contains('hidden');
+          detail.classList.toggle('hidden');
+          hint.textContent = isHidden ? 'إخفاء الإعراب ▴' : 'انقر لإظهار الإعراب ▾';
+        });
+      });
+    }
+
+    // ---------- Tab 3: Hamza & Ma ----------
+    function renderHamza(key) {
+      const d = hamzaData[key];
+      document.getElementById('hamza-display').innerHTML = `
+        <div class="space-y-3">
+          <div class="inline-block px-3 py-1 rounded-full text-xs font-bold ${d.badgeClass}">${d.badge}</div>
+          <p class="text-base font-bold text-gray-800">${d.rule}</p>
+          <div class="quran-text text-2xl sm:text-3xl font-bold text-center text-[#0f4c5c] bg-white rounded-2xl p-4 border border-[#e8dfc8]">
+            ${d.verse}
+          </div>
+          <p class="text-xs sm:text-sm text-gray-600">${d.extra}</p>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('#hamza-buttons .toggle-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#hamza-buttons .toggle-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderHamza(btn.dataset.hamza);
+      });
+    });
+
+    function renderMa(key) {
+      const d = maData[key];
+      document.getElementById('ma-display').innerHTML = `
+        <div class="space-y-4">
+          <h3 class="text-base sm:text-lg font-extrabold text-[#0f4c5c]">${d.title}</h3>
+          <div class="quran-text text-2xl sm:text-3xl font-bold text-center text-[#0f4c5c] bg-white rounded-2xl p-4 border border-[#e8dfc8]">
+            ${d.sentence}
+          </div>
+          <p class="text-sm text-gray-700">${d.note}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${d.tokens.map(t => `
+              <div class="bg-white rounded-xl p-3 border border-[#e8dfc8] flex items-start gap-2.5">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold shrink-0 ${t.cls}">${t.word}</span>
+                <span class="text-xs sm:text-sm text-gray-700 leading-relaxed">${t.role}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    const maBtns = [
+      { id: 'ma-case-inna-off', key: 'off' },
+      { id: 'ma-case-inna-on', key: 'on' },
+      { id: 'ma-case-layta', key: 'layta' }
+    ];
+    maBtns.forEach(item => {
+      document.getElementById(item.id).addEventListener('click', () => {
+        maBtns.forEach(x => document.getElementById(x.id).classList.remove('active'));
+        document.getElementById(item.id).classList.add('active');
+        renderMa(item.key);
+      });
+    });
+
+    // ---------- Tab 4: Comparative I'rab ----------
+    function renderIrab() {
+      const data = irabExamples[currentIrabEx][currentIrabMode];
+      const badgeClass = c => c === 'nasb' ? 'badge-nasb' : c === 'raf' ? 'badge-raf' : 'badge-gold';
+
+      document.getElementById('irab-stage').innerHTML = `
+        <div class="quran-text text-2xl sm:text-4xl font-bold text-center text-[#0f4c5c] bg-white rounded-2xl py-5 px-3 border border-[#e8dfc8] shadow-sm">
+          ${data.sentence}
+        </div>
+        <p class="text-sm text-gray-700 text-center font-semibold">${data.desc}</p>
+        <div class="space-y-2.5">
+          ${data.rows.map(row => `
+            <div class="bg-white rounded-xl p-3.5 border border-[#e8dfc8] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+              <span class="px-3 py-1 rounded-lg text-sm font-extrabold w-fit shrink-0 ${badgeClass(row.c)}">${row.w}</span>
+              <span class="text-sm text-gray-800">${row.r}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('#irab-example-buttons .toggle-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#irab-example-buttons .toggle-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentIrabEx = Number(btn.dataset.ex);
+        renderIrab();
+      });
+    });
+
+    document.querySelectorAll('#irab-mode-buttons .toggle-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#irab-mode-buttons .toggle-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentIrabMode = btn.dataset.mode;
+        renderIrab();
+      });
+    });
+
+    // ---------- Tab 5: Khabar Types ----------
+    function renderKhabar(type) {
+      const k = khabarData[type];
+      document.getElementById('khabar-display').innerHTML = `
+        <div class="space-y-4">
+          <h3 class="text-lg font-extrabold text-[#0f4c5c]">${k.title}</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="bg-white rounded-2xl p-4 border border-[#e8dfc8] text-center">
+              <div class="text-xs font-bold text-gray-400 mb-1">مثال مبسّط</div>
+              <div class="quran-text text-xl font-bold text-[#0f4c5c]">${k.simple}</div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-[#e8dfc8] text-center">
+              <div class="text-xs font-bold text-gray-400 mb-1">شاهد قرآني من المحاضرة</div>
+              <div class="quran-text text-xl font-bold text-[#0f4c5c]">${k.verse}</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-4 border border-[#e8dfc8]">
+            <div class="text-xs font-bold text-[#0f4c5c] mb-2">الإعراب التفصيلي:</div>
+            <ul class="space-y-1.5 text-sm text-gray-800 list-disc list-inside">
+              ${k.details.map(d => `<li>${d}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('#khabar-filter-btns .toggle-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#khabar-filter-btns .toggle-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderKhabar(btn.dataset.khabar);
+      });
+    });
+
+    // ---------- Tab 6: Lam Simulator & Verses ----------
+    function renderLamSim() {
+      const innaEl = document.getElementById('sim-inna');
+      const lamStart = document.getElementById('sim-lam-start');
+      const lamEnd = document.getElementById('sim-lam-end');
+      const subj = document.getElementById('sim-subject');
+      const cap = document.getElementById('sim-caption');
+      const btn = document.getElementById('toggle-lam-sim');
+
+      if (lamSimOn) {
+        innaEl.classList.remove('hidden');
+        lamStart.classList.add('hidden');
+        lamEnd.classList.remove('hidden');
+        subj.textContent = 'مُحَمَّدًا';
+        cap.innerHTML = 'بعد دخول «إنَّ»: <strong class="text-white">«إِنَّ مُحَمَّدًا لَمُجْتَهِدٌ»</strong> — زُحلقت اللام عن صدر الجملة إلى الخبر كراهية اجتماع مؤكِّدَين (إنَّ + اللام)!';
+        btn.textContent = 'إزالة «إنَّ» والعودة للأصل';
+      } else {
+        innaEl.classList.add('hidden');
+        lamStart.classList.remove('hidden');
+        lamEnd.classList.add('hidden');
+        subj.textContent = 'مُحَمَّدٌ';
+        cap.innerHTML = 'الوضع الأصلي بدون «إنَّ»: <strong class="text-white">«لَمُحَمَّدٌ مُجْتَهِدٌ»</strong> — اللام هنا تُسمَّى <strong>لام الابتداء</strong> وتتصدر الجملة للتوكيد.';
+        btn.textContent = 'أدخل «إنَّ» لترى الزحلقة';
+      }
+    }
+
+    document.getElementById('toggle-lam-sim').addEventListener('click', () => {
+      lamSimOn = !lamSimOn;
+      renderLamSim();
+    });
+
+    function renderLamVerses() {
+      document.getElementById('lam-verses-grid').innerHTML = lamVerses.map((v, i) => `
+        <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="w-6 h-6 rounded-full bg-[#0f4c5c] text-[#f4e4bd] text-xs font-bold flex items-center justify-center">${i + 1}</span>
+            <span class="text-[11px] font-bold badge-gold px-2 py-0.5 rounded-full">شاهد قرآني</span>
+          </div>
+          <div class="quran-text text-xl font-bold text-[#0f4c5c] text-center bg-white rounded-xl py-2.5 px-2 border border-[#ebe3ce]">
+            ${v.verse}
+          </div>
+          <p class="text-xs text-gray-700 leading-relaxed">${v.target}</p>
+        </div>
+      `).join('');
+    }
+
+    // ---------- Tab 7: Quiz ----------
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      document.getElementById('quiz-total').textContent = quizQuestions.length;
+
+      container.innerHTML = quizQuestions.map((q, qIdx) => {
+        const chosen = quizAnswers[qIdx];
+        const answered = chosen !== undefined;
+        return `
+          <div class="rounded-2xl bg-[#faf7f0] border border-[#e8dfc8] p-4 sm:p-5 space-y-3">
+            <div class="flex items-start gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${qIdx + 1}</span>
+              <h4 class="font-bold text-gray-900 text-sm sm:text-base leading-relaxed">${q.q}</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${q.options.map((opt, oIdx) => {
+                let cls = "bg-white border-gray-200 text-gray-800 hover:border-[#0f4c5c]";
+                if (answered) {
+                  if (oIdx === q.correct) {
+                    cls = "bg-emerald-50 border-emerald-500 text-emerald-900 font-bold";
+                  } else if (oIdx === chosen && oIdx !== q.correct) {
+                    cls = "bg-rose-50 border-rose-500 text-rose-900";
+                  } else {
+                    cls = "bg-white/60 border-gray-200 text-gray-400";
+                  }
+                }
+                return `
+                  <button
+                    class="quiz-opt text-right p-3 rounded-xl border-2 text-xs sm:text-sm transition ${cls}"
+                    data-q="${qIdx}"
+                    data-o="${oIdx}"
+                    ${answered ? 'disabled' : ''}
+                  >
+                    ${opt}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+            ${answered ? `
+              <div class="text-xs sm:text-sm rounded-xl p-3 ${chosen === q.correct ? 'bg-emerald-100/70 text-emerald-900' : 'bg-rose-100/70 text-rose-900'}">
+                <strong>${chosen === q.correct ? 'إجابة صحيحة! ' : 'إجابة غير دقيقة: '}</strong>${q.explain}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.quiz-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qIdx = Number(btn.dataset.q);
+          const oIdx = Number(btn.dataset.o);
+          if (quizAnswers[qIdx] !== undefined) return;
+          quizAnswers[qIdx] = oIdx;
+          updateQuizScore();
+          renderQuiz();
+        });
+      });
+    }
+
+    function updateQuizScore() {
+      let score = 0;
+      let count = 0;
+      quizQuestions.forEach((q, idx) => {
+        if (quizAnswers[idx] !== undefined) {
+          count++;
+          if (quizAnswers[idx] === q.correct) score++;
+        }
+      });
+      document.getElementById('quiz-score').textContent = score;
+
+      const summary = document.getElementById('quiz-summary');
+      if (count === quizQuestions.length) {
+        summary.classList.remove('hidden');
+        const badge = document.getElementById('summary-badge');
+        const title = document.getElementById('summary-title');
+        const text = document.getElementById('summary-text');
+        const pct = Math.round((score / quizQuestions.length) * 100);
+        badge.textContent = `نتيجتك: ${score} / ${quizQuestions.length} (${pct}%)`;
+        if (pct >= 90) {
+          title.textContent = "ممتاز! إتقان رائع للدرس";
+          text.textContent = "لقد ألممتَ بجميع قواعد إنَّ وأخواتها، التنبيهات، أنواع الخبر، واللام المزحلقة.";
+        } else if (pct >= 70) {
+          title.textContent = "أداء جيد جدًا!";
+          text.textContent = "راجع الأسئلة التي أخطأت فيها بالأعلى لتثبيت القاعدة بنسبة ١٠٠٪.";
+        } else {
+          title.textContent = "بداية طيبة — جرّب مراجعة الأقسام";
+          text.textContent = "يمكنك الرجوع لمختبر الإعراب والتنبيهات ثم إعادة الاختبار لتحقيق درجة أعلى.";
+        }
+      } else {
+        summary.classList.add('hidden');
+      }
+    }
+
+    function restartQuiz() {
+      quizAnswers = {};
+      updateQuizScore();
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('quiz-restart-top').addEventListener('click', restartQuiz);
+    document.getElementById('quiz-restart-bottom').addEventListener('click', restartQuiz);
+
+    // ---------- Initial Render ----------
+    renderIntroExamples();
+    renderSisters();
+    renderHamza('start');
+    renderMa('off');
+    renderIrab();
+    renderKhabar('mufrad');
+    renderLamVerses();
+    renderQuiz();
+    updateProgress();
+  </script>
+
+<div id="nahw-chrome-foot"><div class="nf-in">
+<a class="nf-btn" href="lesson-5.html">→ الدرس السابق: النواسخ</a>
+<a class="nf-btn nf-main" href="index.html">كل الدروس</a>
+<span class="nf-btn nf-off">الدرس التالي ←</span>
+</div><div class="nf-credit">محتوى الدروس من محاضرات م. عزة فكري — مادة النحو، الفرقة الثانية</div></div>
+</body></html>
